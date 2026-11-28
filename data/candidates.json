@@ -1,17 +1,17 @@
 {
- "generated": "2026-11-28T13:10:07Z",
+ "generated": "2026-11-28T20:37:15Z",
  "candidates": [
   {
    "full_name": "xcl-dev/xcl",
    "url": "https://github.com/xcl-dev/xcl",
-   "stars": 8781,
+   "stars": 8799,
    "created_at": "2026-11-20T20:03:21Z",
-   "pushed_at": "2026-11-28T04:12:53Z",
-   "age_days": 7,
+   "pushed_at": "2026-11-28T19:48:19Z",
+   "age_days": 8,
    "language": "Rust",
-   "size_kb": 11605,
+   "size_kb": 12619,
    "has_code": true,
-   "commits": 1731,
+   "commits": 2270,
    "first_seen": "2026-11-24T22:03:10Z",
    "flagged": true,
    "inspected": true,
@@ -27,31 +27,31 @@
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 7040,
+   "stars": 7235,
    "created_at": "2026-11-21T23:16:41Z",
-   "pushed_at": "2026-11-28T10:04:29Z",
+   "pushed_at": "2026-11-28T19:09:14Z",
    "age_days": 6,
    "language": "JavaScript",
-   "size_kb": 5622,
+   "size_kb": 6016,
    "has_code": true,
-   "commits": 258,
+   "commits": 268,
    "first_seen": "2026-11-24T13:01:19Z",
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.029
+   "similarity": 0.028
   },
   {
    "full_name": "ProjectLeonida/mandy",
    "url": "https://github.com/ProjectLeonida/mandy",
-   "stars": 3120,
+   "stars": 3232,
    "created_at": "2026-11-23T23:54:39Z",
-   "pushed_at": "2026-11-28T13:10:28Z",
+   "pushed_at": "2026-11-28T20:21:10Z",
    "age_days": 4,
    "language": "Python",
-   "size_kb": 383413,
+   "size_kb": 385293,
    "has_code": true,
-   "commits": 15734,
+   "commits": 16336,
    "first_seen": "2026-11-27T20:23:31Z",
    "flagged": true,
    "inspected": true,
@@ -65,16 +65,33 @@
    "similarity": 1.0
   },
   {
+   "full_name": "DoubleGhosty/cool_fox",
+   "url": "https://github.com/DoubleGhosty/cool_fox",
+   "stars": 1088,
+   "created_at": "2026-11-26T08:48:31Z",
+   "pushed_at": "2026-11-28T20:14:54Z",
+   "age_days": 2,
+   "language": "Rust",
+   "size_kb": 2554,
+   "has_code": true,
+   "commits": 925,
+   "first_seen": "2026-11-28T20:39:14Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.054
+  },
+  {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 964,
+   "stars": 1031,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-11-28T06:33:29Z",
+   "pushed_at": "2026-11-28T20:36:29Z",
    "age_days": 5,
    "language": "Rust",
-   "size_kb": 6784,
+   "size_kb": 9385,
    "has_code": true,
-   "commits": 49,
+   "commits": 61,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -83,19 +100,19 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.071
+   "similarity": 0.063
   },
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 857,
+   "stars": 868,
    "created_at": "2026-11-21T17:08:48Z",
-   "pushed_at": "2026-11-27T20:31:09Z",
-   "age_days": 6,
+   "pushed_at": "2026-11-28T17:59:19Z",
+   "age_days": 7,
    "language": "HTML",
-   "size_kb": 7112,
+   "size_kb": 7281,
    "has_code": true,
-   "commits": 47,
+   "commits": 48,
    "first_seen": "2026-11-24T13:01:19Z",
    "flagged": true,
    "inspected": true,
@@ -104,12 +121,12 @@
      "code": "password"
     }
    ],
-   "similarity": 0.065
+   "similarity": 0.064
   },
   {
    "full_name": "Shagg88/COGBox",
    "url": "https://github.com/Shagg88/COGBox",
-   "stars": 626,
+   "stars": 627,
    "created_at": "2026-10-27T04:28:46Z",
    "pushed_at": "2026-11-25T03:26:40Z",
    "age_days": 32,
@@ -136,14 +153,14 @@
   {
    "full_name": "ProjectLeonidaL/leonida",
    "url": "https://github.com/ProjectLeonidaL/leonida",
-   "stars": 568,
+   "stars": 577,
    "created_at": "2026-11-24T02:20:14Z",
-   "pushed_at": "2026-11-28T12:59:27Z",
+   "pushed_at": "2026-11-28T20:22:05Z",
    "age_days": 4,
    "language": "Rust",
-   "size_kb": 13394,
+   "size_kb": 13979,
    "has_code": true,
-   "commits": 627,
+   "commits": 729,
    "first_seen": "2026-11-24T13:01:19Z",
    "flagged": true,
    "inspected": true,
@@ -157,14 +174,14 @@
   {
    "full_name": "PastiiJay/klbf-lab",
    "url": "https://github.com/PastiiJay/klbf-lab",
-   "stars": 266,
+   "stars": 319,
    "created_at": "2026-11-25T08:33:02Z",
-   "pushed_at": "2026-11-28T11:13:49Z",
+   "pushed_at": "2026-11-28T19:41:37Z",
    "age_days": 3,
    "language": "Rust",
-   "size_kb": 6981,
+   "size_kb": 8171,
    "has_code": true,
-   "commits": 350,
+   "commits": 359,
    "first_seen": "2026-11-25T16:12:59Z",
    "flagged": true,
    "inspected": true,
@@ -173,19 +190,19 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.053
+   "similarity": 0.064
   },
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 259,
+   "stars": 289,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-11-28T12:07:46Z",
+   "pushed_at": "2026-11-28T15:00:08Z",
    "age_days": 3,
    "language": "C#",
-   "size_kb": 1658,
+   "size_kb": 1700,
    "has_code": true,
-   "commits": 122,
+   "commits": 123,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -194,19 +211,19 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.065
+   "similarity": 0.068
   },
   {
    "full_name": "PlutonusDev/OpenEra",
    "url": "https://github.com/PlutonusDev/OpenEra",
-   "stars": 232,
+   "stars": 233,
    "created_at": "2026-11-24T12:49:30Z",
-   "pushed_at": "2026-11-28T06:15:19Z",
+   "pushed_at": "2026-11-28T15:22:40Z",
    "age_days": 4,
    "language": "C++",
-   "size_kb": 9853,
+   "size_kb": 9915,
    "has_code": true,
-   "commits": 113,
+   "commits": 127,
    "first_seen": "2026-11-26T00:45:24Z",
    "flagged": true,
    "inspected": true,
@@ -220,14 +237,14 @@
   {
    "full_name": "edsuuu/VI-BR-PORT",
    "url": "https://github.com/edsuuu/VI-BR-PORT",
-   "stars": 211,
+   "stars": 227,
    "created_at": "2026-11-24T03:07:05Z",
-   "pushed_at": "2026-11-27T23:30:24Z",
+   "pushed_at": "2026-11-28T20:24:28Z",
    "age_days": 4,
    "language": "Rust",
-   "size_kb": 9142,
+   "size_kb": 12769,
    "has_code": true,
-   "commits": 1832,
+   "commits": 1867,
    "first_seen": "2026-11-26T01:50:38Z",
    "flagged": false,
    "inspected": true,
@@ -237,14 +254,14 @@
   {
    "full_name": "3bdalra7manm2o-hub/leonida-gta-vi-recompilation",
    "url": "https://github.com/3bdalra7manm2o-hub/leonida-gta-vi-recompilation",
-   "stars": 180,
+   "stars": 212,
    "created_at": "2026-11-26T22:26:48Z",
-   "pushed_at": "2026-11-28T12:52:37Z",
+   "pushed_at": "2026-11-28T19:48:28Z",
    "age_days": 1,
    "language": "HTML",
-   "size_kb": 749,
+   "size_kb": 763,
    "has_code": true,
-   "commits": 43,
+   "commits": 50,
    "first_seen": "2026-11-27T22:05:36Z",
    "flagged": false,
    "inspected": true,
@@ -254,14 +271,14 @@
   {
    "full_name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-   "stars": 178,
+   "stars": 211,
    "created_at": "2026-11-26T23:25:19Z",
-   "pushed_at": "2026-11-28T09:59:46Z",
+   "pushed_at": "2026-11-28T18:10:27Z",
    "age_days": 1,
    "language": "HTML",
-   "size_kb": 717,
+   "size_kb": 718,
    "has_code": true,
-   "commits": 15,
+   "commits": 16,
    "first_seen": "2026-11-28T03:01:04Z",
    "flagged": false,
    "inspected": true,
@@ -273,12 +290,12 @@
    "url": "https://github.com/ranveersoni98/Xenora",
    "stars": 172,
    "created_at": "2026-11-22T03:52:19Z",
-   "pushed_at": "2026-11-28T12:35:46Z",
+   "pushed_at": "2026-11-28T16:41:43Z",
    "age_days": 6,
    "language": "Rust",
-   "size_kb": 12328,
+   "size_kb": 11840,
    "has_code": true,
-   "commits": 2143,
+   "commits": 2258,
    "first_seen": "2026-11-25T16:12:59Z",
    "flagged": false,
    "inspected": true,
@@ -288,7 +305,7 @@
   {
    "full_name": "pixl27/ProjectReCity",
    "url": "https://github.com/pixl27/ProjectReCity",
-   "stars": 154,
+   "stars": 158,
    "created_at": "2026-11-22T04:40:06Z",
    "pushed_at": "2026-11-26T15:14:54Z",
    "age_days": 6,
@@ -305,7 +322,7 @@
   {
    "full_name": "LakshanSivakumar/Native-Victory-macOS",
    "url": "https://github.com/LakshanSivakumar/Native-Victory-macOS",
-   "stars": 138,
+   "stars": 142,
    "created_at": "2026-11-26T06:56:43Z",
    "pushed_at": "2026-11-28T06:30:26Z",
    "age_days": 2,
@@ -322,14 +339,14 @@
   {
    "full_name": "ToLIManl/VIctory-Hydra",
    "url": "https://github.com/ToLIManl/VIctory-Hydra",
-   "stars": 71,
+   "stars": 80,
    "created_at": "2026-11-27T12:19:26Z",
-   "pushed_at": "2026-11-28T12:44:06Z",
+   "pushed_at": "2026-11-28T13:36:04Z",
    "age_days": 1,
    "language": "Rust",
-   "size_kb": 6309,
+   "size_kb": 6584,
    "has_code": true,
-   "commits": 24,
+   "commits": 25,
    "first_seen": "2026-11-27T20:23:31Z",
    "flagged": false,
    "inspected": true,
@@ -339,14 +356,14 @@
   {
    "full_name": "Guernica4u/GTA6-PC-Port-Archive",
    "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 65,
+   "stars": 69,
    "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-11-28T12:48:50Z",
+   "pushed_at": "2026-11-28T20:36:04Z",
    "age_days": 4,
    "language": "Rust",
-   "size_kb": 5139196,
+   "size_kb": 5542558,
    "has_code": true,
-   "commits": 132,
+   "commits": 139,
    "first_seen": "2026-11-24T22:03:10Z",
    "flagged": true,
    "inspected": true,
@@ -360,14 +377,14 @@
   {
    "full_name": "voidopcode/vilocity",
    "url": "https://github.com/voidopcode/vilocity",
-   "stars": 60,
+   "stars": 64,
    "created_at": "2026-11-25T11:25:08Z",
-   "pushed_at": "2026-11-28T02:48:10Z",
+   "pushed_at": "2026-11-28T20:23:43Z",
    "age_days": 3,
    "language": "Rust",
-   "size_kb": 7039,
+   "size_kb": 6977,
    "has_code": true,
-   "commits": 121,
+   "commits": 138,
    "first_seen": "2026-11-27T11:29:11Z",
    "flagged": true,
    "inspected": true,
@@ -376,7 +393,24 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.121
+   "similarity": 0.122
+  },
+  {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-11-28T18:45:52Z",
+   "age_days": 67,
+   "language": "HTML",
+   "size_kb": 754,
+   "has_code": true,
+   "commits": 303,
+   "first_seen": "2026-11-28T20:39:14Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.041
   },
   {
    "full_name": "realblastex/flamingo",
@@ -398,14 +432,14 @@
   {
    "full_name": "DesignWithTommy/i95-GTA6-PC-Launcher",
    "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher",
-   "stars": 40,
+   "stars": 42,
    "created_at": "2026-11-23T23:52:16Z",
-   "pushed_at": "2026-11-28T13:01:49Z",
+   "pushed_at": "2026-11-28T20:32:37Z",
    "age_days": 4,
    "language": "Rust",
-   "size_kb": 106492,
+   "size_kb": 109889,
    "has_code": true,
-   "commits": 395,
+   "commits": 437,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -414,91 +448,41 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.057
+   "similarity": 0.058
   },
   {
-   "full_name": "degreebiomancerbreed/GTA6-Leonida-Windows-Project",
-   "url": "https://github.com/degreebiomancerbreed/GTA6-Leonida-Windows-Project",
-   "stars": 36,
-   "created_at": "2026-11-28T11:20:46Z",
-   "pushed_at": "2026-11-28T11:20:57Z",
+   "full_name": "xbbcxvxwe/gta-6-gta6-pc",
+   "url": "https://github.com/xbbcxvxwe/gta-6-gta6-pc",
+   "stars": 40,
+   "created_at": "2026-11-28T17:57:00Z",
+   "pushed_at": "2026-11-28T17:57:19Z",
    "age_days": 0,
-   "language": null,
-   "size_kb": 6,
-   "has_code": false,
-   "commits": 2,
-   "first_seen": "2026-11-28T13:11:54Z",
-   "flagged": true,
+   "language": "HTML",
+   "size_kb": 665,
+   "has_code": true,
+   "commits": 4,
+   "first_seen": "2026-11-28T20:39:14Z",
+   "flagged": false,
    "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.053
+   "reasons": [],
+   "similarity": 0.038
   },
   {
-   "full_name": "HexagonCabinRoof/GTA-6-PC",
-   "url": "https://github.com/HexagonCabinRoof/GTA-6-PC",
-   "stars": 33,
-   "created_at": "2026-11-28T11:19:53Z",
-   "pushed_at": "2026-11-28T11:20:04Z",
-   "age_days": 0,
-   "language": null,
-   "size_kb": 5,
-   "has_code": false,
-   "commits": 2,
-   "first_seen": "2026-11-28T12:30:52Z",
-   "flagged": true,
+   "full_name": "IAmNotSiob/leonida-ce",
+   "url": "https://github.com/IAmNotSiob/leonida-ce",
+   "stars": 29,
+   "created_at": "2026-11-24T01:22:10Z",
+   "pushed_at": "2026-11-27T18:29:44Z",
+   "age_days": 4,
+   "language": "Python",
+   "size_kb": 54160,
+   "has_code": true,
+   "commits": 11475,
+   "first_seen": "2026-11-28T20:39:14Z",
+   "flagged": false,
    "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.051
-  },
-  {
-   "full_name": "GlazeCustodian/GTA6-PC-Port",
-   "url": "https://github.com/GlazeCustodian/GTA6-PC-Port",
-   "stars": 32,
-   "created_at": "2026-11-28T11:19:36Z",
-   "pushed_at": "2026-11-28T11:19:46Z",
-   "age_days": 0,
-   "language": null,
-   "size_kb": 4,
-   "has_code": false,
-   "commits": 2,
-   "first_seen": "2026-11-28T13:11:54Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.062
-  },
-  {
-   "full_name": "driftsharkmaster/gta-vi-vice-city-neon-pc",
-   "url": "https://github.com/driftsharkmaster/gta-vi-vice-city-neon-pc",
-   "stars": 30,
-   "created_at": "2026-11-28T11:21:04Z",
-   "pushed_at": "2026-11-28T11:21:14Z",
-   "age_days": 0,
-   "language": null,
-   "size_kb": 5,
-   "has_code": false,
-   "commits": 2,
-   "first_seen": "2026-11-28T13:11:54Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.049
+   "reasons": [],
+   "similarity": 0.164
   }
  ],
  "forks_flagged": [
@@ -513,7 +497,7 @@
      "code": "external"
     }
    ],
-   "similarity": 0.998,
+   "similarity": 0.997,
    "similar_to": "ubiquitarianism/leonida"
   },
   {
@@ -527,7 +511,7 @@
      "code": "external"
     }
    ],
-   "similarity": 0.913,
+   "similarity": 0.892,
    "similar_to": "ubiquitarianism/leonida"
   },
   {
