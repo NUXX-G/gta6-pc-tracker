@@ -19289,5 +19289,977 @@
  ],
  "79bcd39b1da4d92032ab36caef5855feb11bda3e": [
   "shaders"
+ ],
+ "493dbd3dd0cd50b4c3e8d28f73ab9b504fcd8158": [
+  "gpu",
+  "shaders",
+  "loader",
+  "vendor"
+ ],
+ "62ae283c33eb9f279d8cb651a4f0c672cfab1612": [
+  "other"
+ ],
+ "7d86c5d2b7845695031eeea1327aa81b6c439323": [
+  "gpu",
+  "shaders",
+  "loader",
+  "vendor"
+ ],
+ "99a04512c7154bdd32b4c24842957219854bfc13": [
+  "gpu"
+ ],
+ "b335c2a09e28c90ba56ad7fabca98f66b9356ad1": [
+  "gpu"
+ ],
+ "736713658ebb141ba96389b3d41d3ba572067a41": [
+  "gpu"
+ ],
+ "44eeb0c75acb0b1d55961fbee4c7f6f14e4cf028": [
+  "gpu",
+  "shaders",
+  "loader",
+  "vendor"
+ ],
+ "c586fbbadfcef075e3ecff67450525ebbd5fb87c": [
+  "gpu"
+ ],
+ "d65aa8963719370f639f3774373306d167a73547": [
+  "gpu"
+ ],
+ "3bdc0b0a638c2e102c2fe60bfa3489d20188988e": [
+  "loader",
+  "docs"
+ ],
+ "085b23e66cc60f540f1399137c544934519d5338": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "2bd76696ec8246b1b54b88cb1c7bf48c2d149e76": [
+  "docs"
+ ],
+ "8754dfaf24fa243e7d82e151b2e8296adecee870": [
+  "loader",
+  "docs"
+ ],
+ "02e1bc92e57d303d6f30642663c80e3d372029f3": [
+  "loader"
+ ],
+ "5924c64bae48a129d7d3a1bcd43b581956dfdfc6": [
+  "loader",
+  "docs"
+ ],
+ "0714113886f2d24df419f90871e8fe4b8319a566": [
+  "shaders",
+  "loader",
+  "docs"
+ ],
+ "ac75e85c2580453bdf2b3ef56862e432bf748659": [
+  "shaders",
+  "loader",
+  "vendor",
+  "docs"
+ ],
+ "b858a2d25034afb2a044791d84dffffda453c340": [
+  "gpu",
+  "shaders",
+  "loader",
+  "vendor"
+ ],
+ "cf4bc278be20ee62a6be2fec425b93e55dade23d": [
+  "gpu",
+  "loader",
+  "vendor",
+  "docs"
+ ],
+ "f35452a3a0ad726ffccae099feff3a2795bbb88e": [
+  "gpu",
+  "loader",
+  "perf",
+  "docs"
+ ],
+ "caeb4c73b22325044b5a6b889546df3b30acd847": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "c29d44775f3c5defbeeff12e2847a1d94aeb763a": [
+  "loader",
+  "docs"
+ ],
+ "db106585cc76a93906a8127d3b598e60ef5120e2": [
+  "loader",
+  "docs"
+ ],
+ "028b7ada494f45971e1ee0f7578ec4231586e9a7": [
+  "loader"
+ ],
+ "1b479c09017ba04f9b3cd1bde39b4a8abe8b4d31": [
+  "gpu",
+  "loader"
+ ],
+ "14ac8a6617df8e5d4bdf6b042ad0b9e3e564b1ab": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "b7ea19ed83eed3fb78ec10652ff375ff4192d819": [
+  "gpu",
+  "loader"
+ ],
+ "78cb7bcfd0b9e4b46afe81b9be354864b915d58d": [
+  "gpu",
+  "shaders",
+  "loader",
+  "docs"
+ ],
+ "49281f3b133814cc941ddf8f60ce4123b3b1291c": [
+  "docs"
+ ],
+ "15eeba2739414724d64a7d6777b3617cdbd6d080": [
+  "shaders",
+  "input",
+  "loader",
+  "vendor",
+  "docs"
+ ],
+ "2dac4bd753da66bccdf53bfdb7d7fbe89f79ca84": [
+  "shaders",
+  "loader",
+  "docs"
+ ],
+ "468ec43e498bd67fe0357d2f693fd2c1db98d3c0": [
+  "gpu",
+  "shaders",
+  "loader",
+  "docs"
+ ],
+ "5a55b475d26195647fda01520663c7b79833b553": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "cd81d2b848b409b956ae64309886bec5e64bb639": [
+  "gpu",
+  "shaders",
+  "loader",
+  "docs"
+ ],
+ "0e93bf91982f0b3a6697627e3b2834462e3e2de8": [
+  "gpu",
+  "loader",
+  "vendor",
+  "docs"
+ ],
+ "61ff39e77fa18a5cfe501901089c03340e64999d": [
+  "gpu",
+  "loader",
+  "vendor",
+  "docs"
+ ],
+ "7a4aed8fd7079a6e12af79c04a8723d552171b41": [
+  "gpu",
+  "loader"
+ ],
+ "20e3620d4b8b503c82edb5161ce9eeb5ac71e62c": [
+  "gpu",
+  "shaders",
+  "vendor"
+ ],
+ "de242269bbcf060baec8070d037a2c23a72a4473": [
+  "perf"
+ ],
+ "a5bca53ff99a129e137da235ca6fd481b7c9fff5": [
+  "gpu",
+  "loader"
+ ],
+ "e1161e43aece88b9c1b6d57c7f40b13b532377b9": [
+  "loader",
+  "docs"
+ ],
+ "a89bb526419627b6b5b53ac6970ba064cd96a5be": [
+  "loader"
+ ],
+ "69b16cab34ddc1534fe78fc51024405909959aea": [
+  "shaders",
+  "docs"
+ ],
+ "0d6fb3174348a4a2ce6bd76b1066c50bba4b87ab": [
+  "shaders"
+ ],
+ "8109ff6d596f3bd4c28e25dc9755df2fd3adb7d3": [
+  "shaders"
+ ],
+ "8ab9043f758eb1c7be1b962160e7843262ad417c": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "0f4ae04940b0165d9ce544be6512471db91c35b9": [
+  "other"
+ ],
+ "f1458a7916be7d2288a066ba72b0bab4ab40aae8": [
+  "loader",
+  "docs"
+ ],
+ "66e0ae7b87281d76e16103eb3aace006c9589a3e": [
+  "shaders",
+  "docs"
+ ],
+ "6a808745cb66f313d3c51c24e75dbbb731076ff5": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "45cf77482fabf0f5e64d83137ff3f29c21e73d94": [
+  "gpu",
+  "shaders",
+  "loader"
+ ],
+ "d60a1f7ac39c5e1e765487515b7857db17c265ef": [
+  "gpu"
+ ],
+ "7ed70cc54a647ac86786ac2409edefa8dded6e1b": [
+  "shaders"
+ ],
+ "fc562ff352d5e5ea4df963d4c10e07e3adbbb5e7": [
+  "other"
+ ],
+ "5a70c145557ff005addbecd7d592aee13593796f": [
+  "shaders"
+ ],
+ "a061032fc1224da6961bd175928c17c7eda95154": [
+  "shaders",
+  "docs"
+ ],
+ "a631bded630d818feb142042be0876cb883399f5": [
+  "shaders",
+  "docs"
+ ],
+ "bfe089f5993ff3adc3c8daabb655a950d7ac2cf8": [
+  "shaders"
+ ],
+ "1cf631398c2af2c696ed89ab27c55c8a613ea367": [
+  "shaders"
+ ],
+ "b673a885f42db478aa5f3c291d9261cf7719ffc5": [
+  "shaders",
+  "docs"
+ ],
+ "1c7f994a78b4dfc76dfa096eee7a4327aae8729c": [
+  "shaders",
+  "docs"
+ ],
+ "0d5a8cb21ddfabfa3eebea1c564d281847f752c5": [
+  "audio"
+ ],
+ "05301cf41129eb7d4e3c6ea7f12434c72bff68b0": [
+  "shaders",
+  "audio"
+ ],
+ "8aed4200f23c5a6162562177f995270d792f0348": [
+  "shaders",
+  "audio"
+ ],
+ "cf7c910645ce75f607afcecc615688ca387fea22": [
+  "shaders",
+  "audio",
+  "docs"
+ ],
+ "22ba8dbe331502c2d73a4844c855f4d11270df12": [
+  "shaders",
+  "audio"
+ ],
+ "0d1749a2716880b48e65e35fad0573fa98cb31d4": [
+  "loader"
+ ],
+ "1c6340377e24208183c5fc638856c77fe49d2c94": [
+  "shaders"
+ ],
+ "ca0d01c25c6f94e35d7f06132715788e22b6ed23": [
+  "gpu",
+  "shaders"
+ ],
+ "745fe618c61c4302b0e15e4e5fd717481eae4db9": [
+  "shaders"
+ ],
+ "b4919b13eb3b1d4572dba42f4c536f811a7cf485": [
+  "shaders"
+ ],
+ "2a8768e211f4a95f4567902a0651cd7d5d5be3fa": [
+  "shaders"
+ ],
+ "20c3d862542fd28aa1dc8df49a6b53af217566a0": [
+  "other"
+ ],
+ "11d6052a1a9879cd050494c08d98fbce6d1a6f9d": [
+  "other"
+ ],
+ "a1c3c53fba16fe9cf3fd40a969cc5220200c0938": [
+  "other"
+ ],
+ "34833396973ac9551c4f4512630064a15194aa82": [
+  "other"
+ ],
+ "1b46645d173fc9fcc04a1c16e91dfe7ddd85d730": [
+  "other"
+ ],
+ "8df63051c0e00b547790c50600fe1d6f0887b788": [
+  "other"
+ ],
+ "d18069e47496abd5ee6d86476f00f56ceae396ec": [
+  "gpu"
+ ],
+ "c6b16a7a3f5904989db95aafcdcf7826526f40fb": [
+  "shaders"
+ ],
+ "00677ed6193188266eebc11369b5836937796624": [
+  "shaders"
+ ],
+ "895dddc8151ac778968aeac840c7415eb5c28df9": [
+  "shaders"
+ ],
+ "cb0c39c1808f4c7a1a58508dcf3e3eca4f331f7a": [
+  "loader"
+ ],
+ "a6ce20f904750c15e9949e14820e0df23b5c244e": [
+  "shaders"
+ ],
+ "f523b02f98b545b6cdd2dd8b13e62d5fc87df8c2": [
+  "shaders"
+ ],
+ "52c779f958a296623ffa367f66d794ea8a5b969e": [
+  "other"
+ ],
+ "273a534db65a58d36ad2e5c209e61a9ed5da0e86": [
+  "shaders",
+  "audio"
+ ],
+ "008bd7f010c08b5ce18673323d753adc6734327a": [
+  "other"
+ ],
+ "be5efdf730455e47000c037eda78a8beb6e057be": [
+  "gpu",
+  "shaders",
+  "audio"
+ ],
+ "70dd849bfeda1beddf28c29b9857cfb6224cb2f2": [
+  "other"
+ ],
+ "915e568f95703232e74aa34dee31620d01c4421a": [
+  "other"
+ ],
+ "a2ca111387206f31f7d04c932a3614c11115a8ff": [
+  "shaders"
+ ],
+ "ca0f1c09182b4ea25bdea32950956752a449f593": [
+  "shaders"
+ ],
+ "6b53cef2238c4e8ee7d220d6b98392dabeb1bfba": [
+  "gpu"
+ ],
+ "c2cdfc842307babd379fe8bdd69e4fe0cbe1fe0f": [
+  "other"
+ ],
+ "2d813325d7bf93ec6df710b51044d943e2a6e661": [
+  "gpu",
+  "shaders"
+ ],
+ "78b8379de68281a69814f03c1b4036e8057b0efd": [
+  "gpu"
+ ],
+ "5269d7d153d4a4b390022ed55c725d9fab9cb309": [
+  "shaders"
+ ],
+ "9e77e6f4c055d4694c8480e6db56f9fcb271b02b": [
+  "audio"
+ ],
+ "12195152ab1c21c5392e685f1fd1f3826680860d": [
+  "shaders",
+  "audio"
+ ],
+ "ce6285f22ec8c63615351cfdbab1a858ee6f376d": [
+  "shaders",
+  "audio",
+  "input"
+ ],
+ "db6a651c94323c0d1b02b65a6cedd8dda59cdfe0": [
+  "shaders"
+ ],
+ "319ec35e5f16bc048058f7ea9e9d90ad28b1b890": [
+  "shaders",
+  "audio"
+ ],
+ "9cccc933e381a584d2c2d875d661ba20b1d53e4e": [
+  "shaders",
+  "audio"
+ ],
+ "f019f0fb2259a52fa46cbb2e8b2978e44992f772": [
+  "gpu",
+  "shaders",
+  "docs"
+ ],
+ "7010388403fdf1c147b77bfc65a38112225df14b": [
+  "shaders",
+  "audio"
+ ],
+ "deb2b2f7cb52b61c7ddeae3b81aed41702486c10": [
+  "loader"
+ ],
+ "88d31422067c22f60793e0a948550080fae7a75f": [
+  "gpu",
+  "shaders",
+  "loader"
+ ],
+ "6d28c1d814b3dbcaab94a162f550c180b471c779": [
+  "gpu",
+  "loader"
+ ],
+ "c48dc61175b02838663175ce3e33c8826d4ebcb8": [
+  "gpu",
+  "shaders",
+  "loader",
+  "perf"
+ ],
+ "8c1c11bf6dd99def549a8f74552469fea7b51dd7": [
+  "gpu",
+  "loader"
+ ],
+ "c53b5f34b7884fed68ee1c588dceebf165d9353e": [
+  "shaders"
+ ],
+ "7503e7330db3f1a4b4259cf1af1a44208079e139": [
+  "shaders",
+  "vendor"
+ ],
+ "a9f2dab53772804e11e232a7dea82ea075449819": [
+  "gpu",
+  "shaders",
+  "vendor"
+ ],
+ "a08f5c3d4f87ed4094098f87c23defd65bf32dd6": [
+  "shaders"
+ ],
+ "c60ce461af091e71675588ba4b9b9e235a800060": [
+  "other"
+ ],
+ "8275269bdc38b8e90230d59e7cc6f0f5621af90f": [
+  "other"
+ ],
+ "8497337b4e8f86fe2a13c23763c80d390b3a7ab4": [
+  "audio"
+ ],
+ "3fbc120df483b5864165e4cde8951e7a86cb188e": [
+  "gpu",
+  "shaders",
+  "loader",
+  "vendor",
+  "docs"
+ ],
+ "1b837163798f10acb46cbe0f8b3304711c721231": [
+  "docs"
+ ],
+ "427aa19b69a68020180b03376122b31dad7a036c": [
+  "shaders",
+  "docs"
+ ],
+ "a726736ec20a5a1ae8242a9efee75bcd2e1c5844": [
+  "gpu",
+  "shaders",
+  "loader",
+  "docs"
+ ],
+ "13573d92528fa46dcaa61ab978caf2ac675738d2": [
+  "vendor"
+ ],
+ "a63eb958d91bf430bdb152aead99ada2b32eec02": [
+  "loader",
+  "docs"
+ ],
+ "21e6bbf4b96459bf844c9e9233b1d001cbab2510": [
+  "vendor"
+ ],
+ "4913ef152e5db8d4fce1404a70270d8ad09e5fe5": [
+  "shaders",
+  "perf",
+  "vendor",
+  "docs"
+ ],
+ "d9df071e91b6d122e0aa76ee3398a2987f6e2ba1": [
+  "shaders",
+  "vendor",
+  "docs"
+ ],
+ "acaa1d69b4ea0929095bd482df18a709db339d88": [
+  "other"
+ ],
+ "8e8e5b3ed2c1bb869332671c90d53894af45b02c": [
+  "other"
+ ],
+ "678d1fbc450985146b99fe147d5add3eb756ef07": [
+  "perf"
+ ],
+ "4baba68f2d9f1b96ca2368c9182e310da81f89ef": [
+  "other"
+ ],
+ "b13b6b3d3f75335862b1c1c33c33b2fa6d7da02c": [
+  "gpu",
+  "shaders",
+  "audio",
+  "input",
+  "loader",
+  "perf",
+  "vendor",
+  "docs"
+ ],
+ "f613e6d8ea682e3c4e4c6d90d47f3c57692713b4": [
+  "gpu",
+  "shaders",
+  "audio",
+  "input",
+  "loader",
+  "perf",
+  "vendor",
+  "docs"
+ ],
+ "bf30e2585ae3576107e92bc5611d9cf2c3365d49": [
+  "gpu",
+  "perf",
+  "docs"
+ ],
+ "ca75941984155adbb03a676697c1cba253235c78": [
+  "gpu",
+  "shaders",
+  "perf"
+ ],
+ "3ee508b469012606cf90f6efe7bec5ef65c446e7": [
+  "gpu"
+ ],
+ "bf96444811d92369ef43c1c776dfe3ed1b90cc00": [
+  "gpu",
+  "shaders",
+  "loader"
+ ],
+ "beefb8927a4f461aff46acd6539922b4a6549078": [
+  "loader",
+  "docs"
+ ],
+ "393a31b4623cda24614d8c4aa2f5346f88244474": [
+  "docs"
+ ],
+ "e80995b9a8701e2ea6b947549c72ca99af68f074": [
+  "docs"
+ ],
+ "96d3ad2082c80de4349d12ad2be6eb7d99e09af5": [
+  "gpu"
+ ],
+ "4501780d274de7195d591b6af86dd81b4f8b6160": [
+  "gpu",
+  "perf"
+ ],
+ "19d62a98d433a257fe71cce67fac824bc1815090": [
+  "gpu",
+  "perf"
+ ],
+ "47fa73a5664a0754507c7125fcab3e788e165bb8": [
+  "loader"
+ ],
+ "c6c8f5f5a3770d1b5776c5435312d96032747402": [
+  "gpu",
+  "shaders",
+  "docs"
+ ],
+ "490210066863f0bac30719d2b33fb80f8105e930": [
+  "gpu",
+  "perf"
+ ],
+ "b121bc0bab48726601ee2871394e35225768dde8": [
+  "gpu",
+  "audio",
+  "loader",
+  "perf",
+  "vendor",
+  "docs"
+ ],
+ "c77b84e3a08499fcb00dfc89b7247e1ae142c425": [
+  "gpu"
+ ],
+ "c53cf975c581dd445cf37c28fc4655557ce8cc8d": [
+  "gpu"
+ ],
+ "4009a3426de2add0e8500065e175bb33a041f349": [
+  "other"
+ ],
+ "653f60d37e2620a778b4e8dc1927f1e7073f1955": [
+  "gpu"
+ ],
+ "da56079c9eef403170074f15a8b1581ad5b4d6df": [
+  "gpu"
+ ],
+ "3393ceec9c5a023847abd7af7d8d6b8a29731600": [
+  "gpu"
+ ],
+ "0259473b0be41f246674546d1f9f5897dae11345": [
+  "gpu",
+  "perf"
+ ],
+ "7fbcd456e5dfb5bfd85c2cf3d223bf76444395f8": [
+  "gpu"
+ ],
+ "3bf2844a5df7f1b8b56a0478b888f84a4443351f": [
+  "gpu",
+  "shaders"
+ ],
+ "76746d35b8a6cd8d426f43431b2fa8e44b63a874": [
+  "gpu"
+ ],
+ "ad7c62edbdee83d511b87ccf8b697925dd0c7af8": [
+  "other"
+ ],
+ "cd73ddab7b5b3e2bd7c2088ee939b2ce2efc5fc4": [
+  "other"
+ ],
+ "10d8223336a38c1306b5b3afe06a0f23ba188863": [
+  "gpu",
+  "audio",
+  "vendor"
+ ],
+ "2e822df666ad103b82ed088f89338e747c9727c9": [
+  "other"
+ ],
+ "1d73465e88b33ca19c24737201c2fe1e018584aa": [
+  "gpu"
+ ],
+ "501b3e6c5c613cadc6f837d740cff4633ebc4861": [
+  "gpu"
+ ],
+ "e56aff1ce485263363dc5fcc5ab5fb6d555938bd": [
+  "gpu"
+ ],
+ "5df67601226d6c7f5a73aab2bb5df293f7601830": [
+  "gpu",
+  "audio"
+ ],
+ "9372a4d4fd3f3bd59415096633b86e509dafcf3a": [
+  "other"
+ ],
+ "adb8ea4741c9635597bdf99f8788cc46acbd6c46": [
+  "audio",
+  "vendor"
+ ],
+ "410fb011ea20deee1438330ad7f0377b6e7b0fca": [
+  "gpu",
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "0d41b0a0c0da45659ee00c3aae8e1847e0d09955": [
+  "other"
+ ],
+ "f918e51457b5682489c699465cdf805e85023c1c": [
+  "gpu",
+  "loader"
+ ],
+ "035da4fa9d8224f2ab249212500c149a0807f1c6": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "aefb250844061e3ffce2fd3e8166d115ced67865": [
+  "other"
+ ],
+ "b024e594034540dd52f287f9fd5d060a353916b4": [
+  "gpu",
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "57d5c000ee5aabbcdae87d50ec368edb2615fb2f": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "6479135328284ef4ab0363eb1d0a92bdb7545408": [
+  "gpu",
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "d22cd3b6bb3a4866eef5832ab0416b612dfff34b": [
+  "gpu",
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "640b0d0df891b12ae55a1acea3fb9ba7070d5a94": [
+  "gpu",
+  "loader",
+  "perf"
+ ],
+ "1fc92830bf1c5e598c65879a4971171d291b758e": [
+  "gpu"
+ ],
+ "9ddc22e99cb36994593967020291e379287f1d34": [
+  "other"
+ ],
+ "43489ce3bdb04714e54dd537528069dfbc1cec23": [
+  "audio",
+  "loader",
+  "perf",
+  "vendor"
+ ],
+ "c3cf5f4fcc3877da715f6af79707460f88f0a708": [
+  "gpu",
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "3b5e702f838683ae654085044326e736fa9699a9": [
+  "gpu",
+  "audio",
+  "loader"
+ ],
+ "12ff308a834982a4a81ebc2bef305c686b31045e": [
+  "gpu",
+  "shaders",
+  "audio",
+  "perf"
+ ],
+ "10bed9ff288213dea1aae7afd314f12f5e01cfaa": [
+  "gpu",
+  "loader"
+ ],
+ "5dd6d444f05f6a1d09ce9862f80e2d3c7196dc72": [
+  "gpu"
+ ],
+ "cb1f3acf9bdb2eb6101f9865a55c4d86289367e2": [
+  "other"
+ ],
+ "095af0c96e9c4e745c041d4d738ea5f2ed1b7380": [
+  "shaders",
+  "audio",
+  "vendor"
+ ],
+ "86c30fcea9ff77e123c7ad605f3194551c8d197c": [
+  "other"
+ ],
+ "957fa9fe7c2f3c1285d8709dee8752ffcafe32bd": [
+  "gpu"
+ ],
+ "9d231d373cc39eae98995e8591341385dc48b921": [
+  "audio",
+  "loader",
+  "vendor"
+ ],
+ "1d7212e640fd23e053befdc13f7cbb8ac447a507": [
+  "other"
+ ],
+ "e22a5ea7a91023ebfb3ed1be96af449df890602e": [
+  "audio",
+  "loader",
+  "vendor"
+ ],
+ "4bc5983e230582543c24cef3fb39a85129c7e900": [
+  "gpu"
+ ],
+ "023043bfe1acbcbb34ef721adae08874edb6858f": [
+  "gpu"
+ ],
+ "a69ec496d114e696a06e091f241b5cd4374cb33a": [
+  "audio",
+  "vendor"
+ ],
+ "23767aff86e8ab9bfe92495af511be782199cc5d": [
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "caceb1727c26ca799e4dca77c67e7197ab640877": [
+  "gpu",
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "aee2d526bf6484ec723750ee71b4914190d916ca": [
+  "audio",
+  "vendor"
+ ],
+ "5b1bd688c509b950864d557f4b26a102ca76b274": [
+  "gpu",
+  "audio",
+  "perf",
+  "vendor"
+ ],
+ "3b8b040c373bd4d67d25ccaef5eac6f75cf703e7": [
+  "gpu",
+  "shaders",
+  "audio",
+  "loader",
+  "vendor"
+ ],
+ "90c514437fe9ee17a8bf10e792b2361355c8e45a": [
+  "gpu",
+  "loader"
+ ],
+ "d87ada39172204a942c41f12900de4455ef89348": [
+  "gpu",
+  "shaders",
+  "audio",
+  "vendor"
+ ],
+ "f8ad7e24558749098691125cb9429e84a1512118": [
+  "gpu",
+  "loader",
+  "vendor"
+ ],
+ "872d2e75344930b796b10c33e5b75e884addba81": [
+  "gpu",
+  "loader",
+  "vendor"
+ ],
+ "f827fc3a5d1d1570da7899e1769226ef5f2d4c63": [
+  "gpu",
+  "audio",
+  "loader",
+  "vendor"
+ ],
+ "f806537a8cfb568c8dcd9dcc806182f9ac0520a5": [
+  "gpu",
+  "loader"
+ ],
+ "f4c6aca754a60648615fcbf87f2385743d68fdc5": [
+  "gpu",
+  "docs"
+ ],
+ "8aada4fc2d012a22081383911a36c18f77b58eb1": [
+  "other"
+ ],
+ "4959d6b630e1769210fcf688136a840744c9856a": [
+  "gpu",
+  "loader",
+  "perf"
+ ],
+ "1cd6eaf7c67e05d0f9183da0869843acc498fadb": [
+  "loader"
+ ],
+ "3c5c86d1ac2029d1948762ee08428d9d4fa004f8": [
+  "other"
+ ],
+ "ac58ddc5042f19de433be747c44867defc41a601": [
+  "gpu"
+ ],
+ "96575316a4e95f704f499adcd0fee2764c6b8db6": [
+  "other"
+ ],
+ "3cfb115a5ecaf7bb336f9e92a8d9d8bba658d97a": [
+  "vendor",
+  "docs"
+ ],
+ "88139a27ef0b94ca6f4fca2a40ef9cbe58233826": [
+  "shaders",
+  "vendor"
+ ],
+ "944d4bd8cf2f5c39686c8a8668256d5a0e443d64": [
+  "gpu",
+  "shaders",
+  "vendor"
+ ],
+ "41c49ee83c41516e6b86b91a1cdc5de1ea093d49": [
+  "vendor"
+ ],
+ "3bdec8fde360e240877d3f2e511c5809c4193d92": [
+  "shaders",
+  "vendor"
+ ],
+ "da87c72c641d3599f462d27cb3052c821d9ac5a4": [
+  "shaders",
+  "vendor"
+ ],
+ "570b441d70941b751d803e9570bbd8c8ed70bdce": [
+  "shaders"
+ ],
+ "28944c192131c4053a64fa0141625b52da62d7cd": [
+  "shaders"
+ ],
+ "b3cc3770200c8701c01b492edae3f20793924287": [
+  "shaders",
+  "loader",
+  "vendor"
+ ],
+ "1725e0818a8406c3e21457d1520755bf2d880a52": [
+  "vendor"
+ ],
+ "51b0b9d34095cb2441fc50204612313a3d592370": [
+  "shaders",
+  "vendor",
+  "docs"
+ ],
+ "b75e391a8a75170ee6ca33a31c7ebe399711aee1": [
+  "gpu",
+  "shaders",
+  "perf"
+ ],
+ "d99ba5c095c0a66f27bd0b9418756f6ef1cfaed3": [
+  "audio",
+  "loader"
+ ],
+ "40a97ef09f89c34545d792a967f61a74ba5d2521": [
+  "other"
+ ],
+ "2e78c2ab46ad3c0770db7c2bd2680003895d2b8e": [
+  "other"
+ ],
+ "e9b2529a967071dd54397352abcb1cf452661397": [
+  "loader"
+ ],
+ "ef821956755d4773e89531b78a2f46ec63854eb2": [
+  "other"
+ ],
+ "22d58b8629ef0b3ca674b08db21a23866dbfa893": [
+  "other"
+ ],
+ "52ed0b51a8809f26e88783eb3fe56ba08d1ab076": [
+  "perf"
+ ],
+ "717a74c4af65d522e899d6c1a33fbd9d8eda357a": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "15bd9ab0a4b2093d4a7c86ef6a728591eabc72a9": [
+  "gpu",
+  "shaders",
+  "audio",
+  "loader"
+ ],
+ "10781c8404686fddcd257e677273f504c8e97bcc": [
+  "vendor",
+  "docs"
+ ],
+ "0f98c1c10b40b791820835ec598af5384852b02b": [
+  "gpu",
+  "shaders",
+  "input"
+ ],
+ "f71d0cff77c9d5fe71d6b9e3bf6cd273cd594095": [
+  "gpu",
+  "shaders",
+  "loader"
+ ],
+ "2579e2f38350d43aed0848bdc4660606e4affc6e": [
+  "gpu",
+  "shaders",
+  "loader"
+ ],
+ "d9e68c4ca8fe3075a434f33ced38657cc2c21b57": [
+  "gpu",
+  "loader",
+  "docs"
+ ],
+ "7eafb8a61dff983b3b73399a246aecdfc693fdf6": [
+  "gpu",
+  "audio",
+  "loader",
+  "docs"
  ]
 }
