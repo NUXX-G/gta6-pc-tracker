@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:44:50Z",
+ "generated": "2026-12-01T02:26:04Z",
  "offline": false,
  "projects": [
   {
@@ -20,9 +20,9 @@
     "exists": true,
     "http_status": 200,
     "full_name": "Marvisak/VIctory",
-    "stars": 14600,
-    "forks": 2693,
-    "open_issues": 2495,
+    "stars": 14619,
+    "forks": 2694,
+    "open_issues": 2499,
     "language": "Rust",
     "license": "GPL-3.0",
     "pushed_at": "2026-11-25T23:27:48Z",
@@ -1926,9 +1926,9 @@
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 659,
+    "commits_7d": 555,
     "commits_sampled": 200,
-    "prs_open": 1878,
+    "prs_open": 1881,
     "prs_merged_24h": 0,
     "problem_issues": [
      {
@@ -2054,13 +2054,6 @@
        "tdr",
        "device removed"
       ]
-     },
-     {
-      "number": 3766,
-      "url": "https://github.com/Marvisak/VIctory/issues/3766",
-      "keywords": [
-       "wave64"
-      ]
      }
     ],
     "releases": [],
@@ -2121,11 +2114,11 @@
     "docs": 6
    },
    "commits_24h": 0,
-   "commits_7d": 659,
+   "commits_7d": 555,
    "signals_good": [
     {
      "code": "stars_up",
-     "n": 200,
+     "n": 213,
      "evidence": "https://github.com/Marvisak/VIctory/stargazers"
     },
     {
@@ -2139,17 +2132,17 @@
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 109.8,
+     "avg": 92.5,
      "evidence": "https://github.com/Marvisak/VIctory/commits"
     },
     {
      "code": "stale",
-     "h": 120,
+     "h": 123,
      "evidence": "https://github.com/Marvisak/VIctory/commits"
     },
     {
      "code": "crash_issues",
-     "n": 16,
+     "n": 15,
      "evidence": "https://github.com/Marvisak/VIctory/issues"
     }
    ],
@@ -2172,7 +2165,7 @@
      "models": [],
      "evidence": null,
      "known_issue": true,
-     "evidence_issue": "https://github.com/Marvisak/VIctory/issues/3766"
+     "evidence_issue": "https://github.com/Marvisak/VIctory/issues/2671"
     },
     "amd": {
      "status": "ok_with_issues",
@@ -2181,7 +2174,7 @@
      ],
      "evidence": "https://github.com/Marvisak/VIctory",
      "known_issue": true,
-     "evidence_issue": "https://github.com/Marvisak/VIctory/issues/3766"
+     "evidence_issue": "https://github.com/Marvisak/VIctory/issues/3893"
     },
     "intel": {
      "status": "issues",
@@ -2223,12 +2216,12 @@
     "exists": true,
     "http_status": 200,
     "full_name": "LooperSalty/AnyXboxX",
-    "stars": 595,
+    "stars": 597,
     "forks": 111,
     "open_issues": 109,
     "language": "Rust",
     "license": "GPL-3.0",
-    "pushed_at": "2026-11-30T11:33:57Z",
+    "pushed_at": "2026-12-01T02:01:36Z",
     "created_at": "2026-11-21T00:18:13Z",
     "is_fork": false,
     "default_branch": "main",
@@ -2516,8 +2509,7 @@
        "gpu",
        "audio",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -2533,8 +2525,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/beecede0dc2759c7b9a4ab245ed2e4cf346613ee",
       "date": "2026-11-27T22:23:36Z",
       "areas": [
-       "gpu",
-       "perf"
+       "other"
       ]
      },
      {
@@ -2542,8 +2533,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/a36c154d7b1402555b4006df950c4e92dde35935",
       "date": "2026-11-27T22:23:32Z",
       "areas": [
-       "shaders",
-       "docs"
+       "shaders"
       ]
      },
      {
@@ -2551,7 +2541,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/09275ac5c700cf1b0de7fb601187012f518e3368",
       "date": "2026-11-27T22:23:28Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -2559,10 +2549,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/82029262d1dd4e962410fa5797736c0c166834fc",
       "date": "2026-11-27T22:10:46Z",
       "areas": [
-       "gpu",
-       "loader",
-       "vendor",
-       "docs"
+       "vendor"
       ]
      },
      {
@@ -2573,10 +2560,8 @@
        "gpu",
        "audio",
        "input",
-       "loader",
        "perf",
-       "vendor",
-       "docs"
+       "vendor"
       ]
      },
      {
@@ -2596,7 +2581,6 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/d13ab9a9d26b9b745de0fee5c5ae5338efb65ff9",
       "date": "2026-11-27T20:51:50Z",
       "areas": [
-       "gpu",
        "audio",
        "loader"
       ]
@@ -2635,7 +2619,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/bebcfb104aebbcb081a2b2f2233d5c3c009a4250",
       "date": "2026-11-27T19:50:46Z",
       "areas": [
-       "docs"
+       "other"
       ]
      },
      {
@@ -2643,8 +2627,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/aa113428b7d41e6fb4236c6cf562da747f5634b5",
       "date": "2026-11-27T19:40:42Z",
       "areas": [
-       "audio",
-       "docs"
+       "audio"
       ]
      },
      {
@@ -2652,12 +2635,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/ec3b734840b6b8dfaa1348f94b61efb4e1af1716",
       "date": "2026-11-27T19:38:41Z",
       "areas": [
-       "gpu",
-       "shaders",
-       "input",
-       "perf",
-       "vendor",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2673,8 +2651,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/98b4a53989130f20a56cf9a9ebf20ee89d1fb016",
       "date": "2026-11-27T19:27:32Z",
       "areas": [
-       "loader",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2682,7 +2659,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/6fbd37530aefe7bd177d438f50271534325c62bd",
       "date": "2026-11-27T19:19:59Z",
       "areas": [
-       "shaders"
+       "other"
       ]
      },
      {
@@ -2690,7 +2667,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/3d3094f916a22efe1be21a3c0c5ecb2eb3297dca",
       "date": "2026-11-27T19:18:43Z",
       "areas": [
-       "shaders"
+       "other"
       ]
      },
      {
@@ -2698,7 +2675,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/4db520be005fcba4150bcb9ee86213155fc65aa5",
       "date": "2026-11-27T19:16:14Z",
       "areas": [
-       "shaders"
+       "other"
       ]
      },
      {
@@ -2706,7 +2683,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/7ef326d909f91dda3c4cc1d5ee690fb1a7ceddb1",
       "date": "2026-11-27T19:16:02Z",
       "areas": [
-       "shaders"
+       "other"
       ]
      },
      {
@@ -2714,8 +2691,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/a010863608799f44fde152b9267bddd2d4bf289a",
       "date": "2026-11-27T19:16:02Z",
       "areas": [
-       "gpu",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2723,7 +2699,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/0be962392cb998efa56ae5420764ef4937c69b7a",
       "date": "2026-11-27T19:16:02Z",
       "areas": [
-       "docs"
+       "other"
       ]
      },
      {
@@ -2731,8 +2707,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/a3f421b7fcec7092a8c4958d06f3123829716a3f",
       "date": "2026-11-27T19:16:02Z",
       "areas": [
-       "shaders",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2740,9 +2715,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/79fae849f6c7d07592666ea444b1d7df98df480e",
       "date": "2026-11-27T18:44:32Z",
       "areas": [
-       "shaders",
-       "perf",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2750,7 +2723,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/27a2548855510ba42ac78b393345171f93c1a9fe",
       "date": "2026-11-27T18:44:29Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -2758,7 +2731,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/bd4e03667b322e9f7244af872a5ae2c74e0de5cf",
       "date": "2026-11-27T18:44:27Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -2766,8 +2739,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/7a7a1ce5542a3d648043f6ec448e93f20c508602",
       "date": "2026-11-27T18:44:26Z",
       "areas": [
-       "gpu",
-       "docs"
+       "gpu"
       ]
      },
      {
@@ -2775,8 +2747,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/fe22421fdcdc86544808bd0a8aa494e5286ef3a5",
       "date": "2026-11-27T18:43:58Z",
       "areas": [
-       "gpu",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2784,9 +2755,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/002993482c0da9c40350cbafde2e20617cabefe3",
       "date": "2026-11-27T18:43:50Z",
       "areas": [
-       "gpu",
-       "input",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2794,7 +2763,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/6e6a151a30e5e0cd4e57430dfa87a122035eb912",
       "date": "2026-11-27T18:43:40Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -2802,8 +2771,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/ed8326b198c2a0a5164a938ec14bb5dd7c516475",
       "date": "2026-11-27T18:43:39Z",
       "areas": [
-       "gpu",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2811,7 +2779,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/f6d7596a5f6f1f811a82db1c1525647f4578a49a",
       "date": "2026-11-27T18:43:38Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -2819,7 +2787,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/f676a01de807b701ba46e2c47b55755f10037148",
       "date": "2026-11-27T18:43:38Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -2827,7 +2795,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/c73d62fd09b137775957176263486b3a47c9a06c",
       "date": "2026-11-27T18:43:36Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -2835,8 +2803,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/7d14ea2268e22b21bfcbbbc06cc0afb5ae3c0fd6",
       "date": "2026-11-27T18:43:35Z",
       "areas": [
-       "gpu",
-       "docs"
+       "other"
       ]
      },
      {
@@ -2844,8 +2811,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/3e3dd53e269f69f90ca77563fc23216d05ea913e",
       "date": "2026-11-27T18:42:28Z",
       "areas": [
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -2853,8 +2819,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/44968960d2da647d0037a72162b7ec3e9ef501c9",
       "date": "2026-11-27T18:30:17Z",
       "areas": [
-       "shaders",
-       "vendor"
+       "shaders"
       ]
      },
      {
@@ -3606,7 +3571,6 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/12c47faf372be0b1e3b9bd7422d129c222924d38",
       "date": "2026-11-27T01:12:48Z",
       "areas": [
-       "input",
        "vendor",
        "docs"
       ]
@@ -3616,7 +3580,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/81734aa5933d6445b928ee4a10afbe83435202be",
       "date": "2026-11-27T01:12:40Z",
       "areas": [
-       "input"
+       "other"
       ]
      },
      {
@@ -3710,10 +3674,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/f98c32374a8b2ff05cc329ae05039436a87491c8",
       "date": "2026-11-27T00:34:59Z",
       "areas": [
-       "gpu",
-       "input",
-       "perf",
-       "docs"
+       "other"
       ]
      },
      {
@@ -3741,7 +3702,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/2225a8e32baa2632fc6ff8ab8dca03e75a92726d",
       "date": "2026-11-27T00:27:12Z",
       "areas": [
-       "input"
+       "other"
       ]
      },
      {
@@ -3749,7 +3710,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/7e80b398127404740c4b2db43859934facda441f",
       "date": "2026-11-27T00:27:08Z",
       "areas": [
-       "gpu"
+       "other"
       ]
      },
      {
@@ -3757,7 +3718,6 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/f4abc5eb84c112a907e1fbfb741657abd5790c36",
       "date": "2026-11-27T00:27:04Z",
       "areas": [
-       "gpu",
        "perf"
       ]
      },
@@ -3813,8 +3773,7 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/401953e192dd5bc57ff8fa11290cb9645b994463",
       "date": "2026-11-26T23:46:34Z",
       "areas": [
-       "audio",
-       "input"
+       "audio"
       ]
      },
      {
@@ -3842,7 +3801,6 @@
       "url": "https://github.com/LooperSalty/AnyXboxX/commit/a386609dbf7a24d3508f5df86eb1eb968347376e",
       "date": "2026-11-26T23:42:57Z",
       "areas": [
-       "gpu",
        "audio",
        "perf"
       ]
@@ -4033,7 +3991,7 @@
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 1120,
+    "commits_7d": 1117,
     "commits_sampled": 200,
     "prs_open": 74,
     "prs_merged_24h": 0,
@@ -4179,29 +4137,29 @@
    "score": 70.0,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 75,
-    "perf": 53,
-    "docs": 50,
-    "other": 49,
-    "shaders": 47,
+    "other": 76,
+    "gpu": 55,
+    "perf": 49,
     "audio": 47,
-    "loader": 38,
-    "vendor": 22,
-    "input": 14
+    "shaders": 40,
+    "loader": 35,
+    "docs": 31,
+    "vendor": 20,
+    "input": 7
    },
    "commits_24h": 0,
-   "commits_7d": 1120,
+   "commits_7d": 1117,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 186.7,
+     "avg": 186.2,
      "evidence": "https://github.com/LooperSalty/AnyXboxX/commits"
     },
     {
      "code": "stale",
-     "h": 62,
+     "h": 64,
      "evidence": "https://github.com/LooperSalty/AnyXboxX/commits"
     },
     {
@@ -4342,12 +4300,12 @@
     "exists": true,
     "http_status": 200,
     "full_name": "xcl-dev/xcl",
-    "stars": 8927,
-    "forks": 1249,
-    "open_issues": 2013,
+    "stars": 8933,
+    "forks": 1250,
+    "open_issues": 2014,
     "language": "Rust",
     "license": "GPL-3.0",
-    "pushed_at": "2026-11-30T23:43:52Z",
+    "pushed_at": "2026-12-01T02:24:26Z",
     "created_at": "2026-11-20T20:03:21Z",
     "is_fork": false,
     "default_branch": "main",
@@ -6144,10 +6102,10 @@
       ]
      }
     ],
-    "commits_24h": 88,
-    "commits_7d": 2093,
+    "commits_24h": 83,
+    "commits_7d": 2037,
     "commits_sampled": 200,
-    "prs_open": 1653,
+    "prs_open": 1655,
     "prs_merged_24h": 10,
     "problem_issues": [
      {
@@ -6155,21 +6113,6 @@
       "url": "https://github.com/xcl-dev/xcl/issues/3041",
       "keywords": [
        "crash"
-      ]
-     },
-     {
-      "number": 3011,
-      "url": "https://github.com/xcl-dev/xcl/issues/3011",
-      "keywords": [
-       "nvidia"
-      ]
-     },
-     {
-      "number": 3067,
-      "url": "https://github.com/xcl-dev/xcl/issues/3067",
-      "keywords": [
-       "crash",
-       "nvidia"
       ]
      },
      {
@@ -6189,39 +6132,26 @@
       ]
      },
      {
-      "number": 846,
-      "url": "https://github.com/xcl-dev/xcl/issues/846",
+      "number": 2917,
+      "url": "https://github.com/xcl-dev/xcl/issues/2917",
       "keywords": [
        "crash",
+       "nvidia",
+       "device removed"
+      ]
+     },
+     {
+      "number": 3011,
+      "url": "https://github.com/xcl-dev/xcl/issues/3011",
+      "keywords": [
        "nvidia"
       ]
      },
      {
-      "number": 3544,
-      "url": "https://github.com/xcl-dev/xcl/issues/3544",
+      "number": 3067,
+      "url": "https://github.com/xcl-dev/xcl/issues/3067",
       "keywords": [
        "crash",
-       "nvidia"
-      ]
-     },
-     {
-      "number": 3441,
-      "url": "https://github.com/xcl-dev/xcl/issues/3441",
-      "keywords": [
-       "nvidia"
-      ]
-     },
-     {
-      "number": 2996,
-      "url": "https://github.com/xcl-dev/xcl/issues/2996",
-      "keywords": [
-       "crash"
-      ]
-     },
-     {
-      "number": 3211,
-      "url": "https://github.com/xcl-dev/xcl/issues/3211",
-      "keywords": [
        "nvidia"
       ]
      }
@@ -6241,13 +6171,13 @@
    },
    "score": 62.5,
    "areas_24h": {
-    "gpu": 44,
-    "shaders": 38,
-    "loader": 33,
+    "gpu": 41,
+    "shaders": 36,
+    "loader": 31,
     "vendor": 17,
-    "other": 15,
+    "other": 14,
     "audio": 11,
-    "perf": 11,
+    "perf": 10,
     "docs": 3,
     "input": 3
    },
@@ -6262,8 +6192,8 @@
     "docs": 8,
     "input": 7
    },
-   "commits_24h": 88,
-   "commits_7d": 2093,
+   "commits_24h": 83,
+   "commits_7d": 2037,
    "signals_good": [
     {
      "code": "contributors_up",
@@ -6280,7 +6210,7 @@
    "signals_bad": [
     {
      "code": "crash_issues",
-     "n": 10,
+     "n": 6,
      "evidence": "https://github.com/ivall/xcl/issues"
     }
    ],
@@ -6298,7 +6228,7 @@
      "models": [],
      "evidence": null,
      "known_issue": true,
-     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3211"
+     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3067"
     },
     "amd": {
      "status": "ok_with_issues",
@@ -6307,7 +6237,7 @@
      ],
      "evidence": "https://github.com/ivall/xcl",
      "known_issue": true,
-     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3211"
+     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3067"
     },
     "intel": {
      "status": "untested",
@@ -6372,14 +6302,144 @@
     "open_issues": 8,
     "language": "C#",
     "license": "GPL-3.0",
-    "pushed_at": "2026-11-30T22:42:13Z",
+    "pushed_at": "2026-12-01T01:27:40Z",
     "created_at": "2026-11-23T09:57:42Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 9,
-    "last_commit": "2026-11-30T22:42:11Z",
+    "last_commit": "2026-12-01T01:24:13Z",
     "commits": [
+     {
+      "sha": "7e7f3c1baa",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/7e7f3c1baabb15c75bafa6f5d41cfed0256d35da",
+      "date": "2026-12-01T01:24:13Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "perf",
+       "docs"
+      ]
+     },
+     {
+      "sha": "cf868e0476",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/cf868e04765a0cd08d1738ead9677d967e6a66fb",
+      "date": "2026-12-01T01:03:48Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "perf",
+       "docs"
+      ]
+     },
+     {
+      "sha": "9b23704d05",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/9b23704d05d5ccd07fae7a6caa49f6b03d412768",
+      "date": "2026-12-01T00:31:38Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "perf",
+       "docs"
+      ]
+     },
+     {
+      "sha": "0e9f529517",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/0e9f529517f11f74f3ba8a84ecaf110a8e754fb6",
+      "date": "2026-12-01T00:22:34Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "d11b4174b2",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/d11b4174b2bf03e8bf7ff19d1c32d0cab897c863",
+      "date": "2026-12-01T00:22:14Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "e379dd95ef",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/e379dd95efb8b31f40bbc67849ad96d3b94c7257",
+      "date": "2026-12-01T00:20:43Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "c56b6498c9",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/c56b6498c9bdb8a9279fe847b5e6109d02c6829d",
+      "date": "2026-12-01T00:14:23Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "9cd9994035",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/9cd9994035a05e35b40e6362635d45c7c484ff8e",
+      "date": "2026-12-01T00:14:22Z",
+      "areas": [
+       "gpu",
+       "input",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "8b4eadbea3",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/8b4eadbea33be3ead43a2be168aa7b9353e19ff2",
+      "date": "2026-12-01T00:13:55Z",
+      "areas": [
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "45cc39042a",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/45cc39042acf61bcf7d8dff19ffb6ecca6584161",
+      "date": "2026-12-01T00:11:33Z",
+      "areas": [
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "4110f4a72e",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/4110f4a72e6eb4c903d513a1f5c0024f26d58aea",
+      "date": "2026-12-01T00:10:58Z",
+      "areas": [
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "e77b70eafc",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/e77b70eafc72674ba05ac3be6167918ed2ad73de",
+      "date": "2026-11-30T23:58:25Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "c6340fdb36",
+      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/c6340fdb3657f225842cb00614c27c77f34512c7",
+      "date": "2026-11-30T22:48:00Z",
+      "areas": [
+       "loader",
+       "docs"
+      ]
+     },
      {
       "sha": "da50c0b851",
       "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/da50c0b85124b29e66d8ee4859da2e9493a7eda5",
@@ -8126,124 +8186,10 @@
       "areas": [
        "loader"
       ]
-     },
-     {
-      "sha": "d73dc10d15",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/d73dc10d15d7fa95ea875281a7b1e0e25f91159d",
-      "date": "2026-11-29T23:17:37Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "a077a7672e",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/a077a7672eae0a87a12072723f2740c600e8e6d3",
-      "date": "2026-11-29T23:17:36Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "a01af99ca9",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/a01af99ca99769859f3b42b53134f02a4ff558bc",
-      "date": "2026-11-29T23:17:36Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "4af3d2db0c",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/4af3d2db0c1d3459fc996ab8d19cc6925eb6443f",
-      "date": "2026-11-29T23:17:36Z",
-      "areas": [
-       "shaders",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "5d551f5bcb",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/5d551f5bcb1f9047f2fec74cd7c9d68b12f4632a",
-      "date": "2026-11-29T23:17:36Z",
-      "areas": [
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "0be31e0db7",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/0be31e0db7ae3fd6ba09ea327851449cb151a142",
-      "date": "2026-11-29T23:13:50Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "22b10e665d",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/22b10e665ddf1aca281e73a866e0ba45b550e59e",
-      "date": "2026-11-29T23:12:51Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "681469c4d7",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/681469c4d7c3fb7f8bcdddad98ccbb362fda3e38",
-      "date": "2026-11-29T23:08:27Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "a3fc2bbcdb",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/a3fc2bbcdb3cbe00088135b2026c29e531db5599",
-      "date": "2026-11-29T23:03:44Z",
-      "areas": [
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "31122cd8ea",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/31122cd8eac959c30e4c8bd556bb6c6f73aa1f79",
-      "date": "2026-11-29T22:57:18Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "b046000808",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/b0460008089a2358d50e8f7cd4bfdef379125858",
-      "date": "2026-11-29T22:39:22Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "2af692031d",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/2af692031d1c8f29b16c63b2bc6752be83bd74e2",
-      "date": "2026-11-29T22:39:22Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "2f90d3e9a7",
-      "url": "https://github.com/ThatRecompDev/five-star-recomp/commit/2f90d3e9a7732c4cc46892480d69ae6bff01dff3",
-      "date": "2026-11-29T22:32:28Z",
-      "areas": [
-       "other"
-      ]
      }
     ],
-    "commits_24h": 143,
-    "commits_7d": 1708,
+    "commits_24h": 135,
+    "commits_7d": 1688,
     "commits_sampled": 200,
     "prs_open": 0,
     "prs_merged_24h": 1,
@@ -8267,7 +8213,7 @@
      }
     ],
     "releases": [],
-    "readme_hash": "391bd480515b92c5",
+    "readme_hash": "b73ecb42c6afd2b7",
     "status_rows": [
      {
       "stage": "shaders",
@@ -8312,29 +8258,28 @@
    },
    "score": 62.5,
    "areas_24h": {
-    "gpu": 98,
-    "loader": 97,
-    "docs": 73,
-    "shaders": 30,
-    "perf": 28,
+    "loader": 98,
+    "gpu": 91,
+    "docs": 70,
+    "perf": 25,
+    "shaders": 22,
     "input": 15,
     "vendor": 14,
-    "other": 6,
-    "audio": 5
+    "other": 6
    },
    "areas_7d": {
-    "loader": 139,
-    "gpu": 112,
-    "docs": 94,
-    "shaders": 36,
-    "perf": 32,
+    "loader": 141,
+    "gpu": 116,
+    "docs": 104,
+    "shaders": 35,
+    "perf": 34,
+    "input": 18,
     "vendor": 17,
-    "input": 17,
-    "other": 9,
+    "other": 7,
     "audio": 5
    },
-   "commits_24h": 143,
-   "commits_7d": 1708,
+   "commits_24h": 135,
+   "commits_7d": 1688,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -8797,40 +8742,10 @@
     "archived": false,
     "contributors": 1,
     "last_commit": "2026-11-24T01:09:50Z",
-    "commits": [
-     {
-      "sha": "32683d8fe2",
-      "url": "https://github.com/OnlyMoisties/GTA6-BootTest/commit/32683d8fe2841bddeb0b437109e97bc32cf55724",
-      "date": "2026-11-24T01:09:50Z",
-      "areas": [
-       "shaders",
-       "docs"
-      ]
-     },
-     {
-      "sha": "1054a28a83",
-      "url": "https://github.com/OnlyMoisties/GTA6-BootTest/commit/1054a28a835d97c4d2a85fde0187366611784c84",
-      "date": "2026-11-24T01:09:27Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader"
-      ]
-     },
-     {
-      "sha": "333d0556f5",
-      "url": "https://github.com/OnlyMoisties/GTA6-BootTest/commit/333d0556f5423903adb38b5cdd8f433ca6ab2f94",
-      "date": "2026-11-24T00:50:56Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     }
-    ],
+    "commits": [],
     "commits_24h": 0,
-    "commits_7d": 3,
-    "commits_sampled": 3,
+    "commits_7d": 0,
+    "commits_sampled": 0,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [
@@ -8870,14 +8785,9 @@
    },
    "score": 47.5,
    "areas_24h": {},
-   "areas_7d": {
-    "shaders": 2,
-    "docs": 2,
-    "gpu": 2,
-    "loader": 2
-   },
+   "areas_7d": {},
    "commits_24h": 0,
-   "commits_7d": 3,
+   "commits_7d": 0,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -8889,7 +8799,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 166,
+     "h": 169,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -8967,25 +8877,476 @@
     "exists": true,
     "http_status": 200,
     "full_name": "R0Y00/Xbox2Windows",
-    "stars": 2080,
-    "forks": 249,
-    "open_issues": 260,
+    "stars": 2083,
+    "forks": 248,
+    "open_issues": 252,
     "language": "Python",
     "license": "MIT",
-    "pushed_at": "2026-11-30T20:03:39Z",
+    "pushed_at": "2026-12-01T01:25:37Z",
     "created_at": "2026-11-20T17:43:52Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 126,
-    "last_commit": "2026-11-30T20:03:39Z",
+    "last_commit": "2026-12-01T01:25:37Z",
     "commits": [
+     {
+      "sha": "1a9ccbc4e2",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1a9ccbc4e2554aac099815a8f079fe4cfe0fc991",
+      "date": "2026-12-01T01:25:37Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "da804b9cca",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/da804b9ccae433b58e256a8aa585268bfca07c17",
+      "date": "2026-12-01T01:18:50Z",
+      "areas": [
+       "gpu",
+       "docs"
+      ]
+     },
+     {
+      "sha": "fc1d7dd6bc",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/fc1d7dd6bc4ab0637854d19b15ac0db42f1ed54e",
+      "date": "2026-12-01T01:18:43Z",
+      "areas": [
+       "perf"
+      ]
+     },
+     {
+      "sha": "e8179e280b",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e8179e280b761c709df36432e9cac5a331c7d080",
+      "date": "2026-12-01T01:17:51Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "cd1391eac0",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/cd1391eac0a62228308a3e9af0f02f73ce55693c",
+      "date": "2026-12-01T01:17:41Z",
+      "areas": [
+       "shaders",
+       "docs"
+      ]
+     },
+     {
+      "sha": "4ddc14aca5",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4ddc14aca57ee4ab9296d52e9632061f70bae766",
+      "date": "2026-12-01T01:17:32Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "c4c18bd979",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c4c18bd9795a850314e586a89fcd505191d58e1b",
+      "date": "2026-12-01T01:17:25Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "a6cad06193",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/a6cad061938431a57b3fe85edeb638d658b72a06",
+      "date": "2026-12-01T01:17:18Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "775740c45e",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/775740c45eda6249e2cd002da9b92cfe2eee3ec5",
+      "date": "2026-12-01T01:17:07Z",
+      "areas": [
+       "gpu",
+       "loader"
+      ]
+     },
+     {
+      "sha": "f211453593",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/f211453593f3d3a394cfe1b9319dc2b3f83517c6",
+      "date": "2026-12-01T01:16:54Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "eb0c3ca362",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/eb0c3ca36296c444378a582b7a46474a6276e0ed",
+      "date": "2026-12-01T01:16:02Z",
+      "areas": [
+       "gpu",
+       "audio",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "43521ae2b7",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/43521ae2b7c7220f9dcc03fd05dfa753c4ebd349",
+      "date": "2026-12-01T01:03:07Z",
+      "areas": [
+       "gpu",
+       "docs"
+      ]
+     },
+     {
+      "sha": "56e10a7ff9",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/56e10a7ff9591fddf231d3a341836ea7276c0524",
+      "date": "2026-12-01T01:02:40Z",
+      "areas": [
+       "perf"
+      ]
+     },
+     {
+      "sha": "df3ff2d174",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/df3ff2d1746aa1d764cc2b248dda9e9b3b36a476",
+      "date": "2026-12-01T00:52:58Z",
+      "areas": [
+       "gpu",
+       "audio",
+       "loader",
+       "perf"
+      ]
+     },
+     {
+      "sha": "6ee7d764b3",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6ee7d764b370b325882d5f5dc4cb8133ac9bfbaf",
+      "date": "2026-12-01T00:48:50Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "loader",
+       "perf",
+       "docs"
+      ]
+     },
+     {
+      "sha": "2370281791",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/23702817913bdf1e2d206553bb73f6fabfa3d6f3",
+      "date": "2026-12-01T00:33:10Z",
+      "areas": [
+       "audio",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "d5c63c3d60",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d5c63c3d60265dbd2b7d86bca044acbd4a1927e3",
+      "date": "2026-12-01T00:32:34Z",
+      "areas": [
+       "gpu",
+       "audio"
+      ]
+     },
+     {
+      "sha": "a3bfd01962",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/a3bfd01962d6a6d6a9584fd9e29f4b8613b05a02",
+      "date": "2026-12-01T00:21:52Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "8f655af49f",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/8f655af49f5d780f2fba04617bdd0af419f249a9",
+      "date": "2026-12-01T00:20:13Z",
+      "areas": [
+       "shaders",
+       "docs"
+      ]
+     },
+     {
+      "sha": "4eb7e70d84",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4eb7e70d84636892df3a5373d92401e0b48f507c",
+      "date": "2026-12-01T00:20:03Z",
+      "areas": [
+       "shaders",
+       "docs"
+      ]
+     },
+     {
+      "sha": "0e8aabf1c9",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/0e8aabf1c9867f46a838138373d1ccfd7be5eacf",
+      "date": "2026-12-01T00:19:56Z",
+      "areas": [
+       "shaders",
+       "docs"
+      ]
+     },
+     {
+      "sha": "e5e785f8c8",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e5e785f8c8884084a18c7cbe935b5cb6222b10a5",
+      "date": "2026-12-01T00:19:50Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "7e4f379731",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/7e4f3797318c19ca858cddeeaaa1e9190eda0805",
+      "date": "2026-12-01T00:19:40Z",
+      "areas": [
+       "shaders",
+       "perf",
+       "docs"
+      ]
+     },
+     {
+      "sha": "2d5ab308f8",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2d5ab308f8e73f6027906b2d0c463e750878b362",
+      "date": "2026-12-01T00:19:33Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "7bb79add65",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/7bb79add655b2d14b2cd6122a855a6c77750f453",
+      "date": "2026-12-01T00:19:26Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "3d33b0d95a",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/3d33b0d95ac8069d10828a7e5e91156b9e00993d",
+      "date": "2026-12-01T00:15:38Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "1d6765e10f",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1d6765e10f9e09b8ce6b2e63bf9b115b7a377f39",
+      "date": "2026-12-01T00:15:38Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "7bccb726cd",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/7bccb726cd994ddaa1fd6fb10bba70a343e296b0",
+      "date": "2026-12-01T00:12:24Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "436242d56e",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/436242d56e56b5e1cb1d3ce774c535b67780598e",
+      "date": "2026-12-01T00:12:16Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "0d90e253bf",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/0d90e253bf97bbe505b93819ba60d68b36dfd9ea",
+      "date": "2026-12-01T00:12:05Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "ec8132a493",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ec8132a493d8034469d55ecbef7508b40ad00dc5",
+      "date": "2026-12-01T00:11:57Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "f334e06ee2",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/f334e06ee2a6ca6d44ae0376fb1335d18d9e28e2",
+      "date": "2026-12-01T00:11:50Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "2103d65297",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2103d6529797a061458b3c4ca082b80e34536968",
+      "date": "2026-12-01T00:11:43Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "58352a682e",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/58352a682ef30e4a35895b4fd039bc968effa166",
+      "date": "2026-11-30T23:59:19Z",
+      "areas": [
+       "gpu",
+       "audio"
+      ]
+     },
+     {
+      "sha": "b3198b4701",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/b3198b470185806a702de1d2cac0123c7c5eaadb",
+      "date": "2026-11-30T22:26:19Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "a77b865676",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/a77b865676dd67bfa2ef38ecb9c49a299bfd0cac",
+      "date": "2026-11-30T22:04:43Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "7e260c1aac",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/7e260c1aac8a296e1cfd21c01281c01ef7260103",
+      "date": "2026-11-30T21:56:48Z",
+      "areas": [
+       "shaders",
+       "audio"
+      ]
+     },
+     {
+      "sha": "6f1d84eaf7",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6f1d84eaf74ba0bb96af8255ebf9d04d5cd3f4f1",
+      "date": "2026-11-30T21:53:23Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "de6001a473",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/de6001a47353e5211e2738a95abbefdd539a522e",
+      "date": "2026-11-30T21:52:42Z",
+      "areas": [
+       "loader"
+      ]
+     },
+     {
+      "sha": "97005f11b8",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/97005f11b84ef745aad580867b420205824337e1",
+      "date": "2026-11-30T21:44:46Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "603fd189cf",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/603fd189cf0e57819674cf73e29fcc933bae28de",
+      "date": "2026-11-30T21:43:12Z",
+      "areas": [
+       "input",
+       "docs"
+      ]
+     },
+     {
+      "sha": "b0ee8b5bdf",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/b0ee8b5bdf8c1974158bf361bd47135037553b2a",
+      "date": "2026-11-30T21:28:41Z",
+      "areas": [
+       "shaders",
+       "audio"
+      ]
+     },
+     {
+      "sha": "bc3af02491",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/bc3af02491f5aa7893c02d94453c45d350dd6810",
+      "date": "2026-11-30T21:26:28Z",
+      "areas": [
+       "other"
+      ]
+     },
+     {
+      "sha": "6a5eeedc25",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6a5eeedc2542e91fcb4743974f8a626ad7885b74",
+      "date": "2026-11-30T20:52:37Z",
+      "areas": [
+       "shaders",
+       "audio"
+      ]
+     },
+     {
+      "sha": "1de4c6b3f8",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1de4c6b3f864ddb07d1f232102b9a5dd8cb18979",
+      "date": "2026-11-30T20:46:44Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "4dbc37ca0d",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4dbc37ca0d9bf12918f579f366597e764ef16c18",
+      "date": "2026-11-30T20:37:26Z",
+      "areas": [
+       "shaders",
+       "audio"
+      ]
+     },
+     {
+      "sha": "29404d760c",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/29404d760cb91ed24c4db3e5d537897748cf0c7e",
+      "date": "2026-11-30T20:36:51Z",
+      "areas": [
+       "shaders",
+       "audio"
+      ]
+     },
+     {
+      "sha": "4034d32af0",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4034d32af0889620f479e90c561d0c794965cc9e",
+      "date": "2026-11-30T20:23:17Z",
+      "areas": [
+       "shaders",
+       "loader"
+      ]
+     },
+     {
+      "sha": "760b5d6764",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/760b5d67649b933bc2a5e16ad27b0403bb9ce13c",
+      "date": "2026-11-30T20:21:06Z",
+      "areas": [
+       "loader"
+      ]
+     },
      {
       "sha": "d59708580e",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/d59708580e112ed505bc748603d0d9e93bd1fb46",
       "date": "2026-11-30T20:03:39Z",
       "areas": [
        "shaders"
+      ]
+     },
+     {
+      "sha": "a671a700eb",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/a671a700eb1aaa24c25534278b8c39405d254202",
+      "date": "2026-11-30T20:02:20Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "e4b126cccb",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e4b126cccb002b92a239af7424c23bd1f90993c2",
+      "date": "2026-11-30T20:02:18Z",
+      "areas": [
+       "shaders",
+       "loader"
       ]
      },
      {
@@ -9051,6 +9412,16 @@
       ]
      },
      {
+      "sha": "c076b27309",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c076b2730949f6e90637d3c92cba8fd89786e59a",
+      "date": "2026-11-30T19:50:08Z",
+      "areas": [
+       "shaders",
+       "audio",
+       "loader"
+      ]
+     },
+     {
       "sha": "cb9451ea85",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/cb9451ea8567cb206dacc1ca22db1d5a78fefb64",
       "date": "2026-11-30T19:35:40Z",
@@ -9096,6 +9467,26 @@
       ]
      },
      {
+      "sha": "e5c654301c",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e5c654301cc18c7b5f556dbe95be0d8beab2b716",
+      "date": "2026-11-30T19:23:30Z",
+      "areas": [
+       "shaders",
+       "audio"
+      ]
+     },
+     {
+      "sha": "ce29aaadf0",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ce29aaadf0134b1b6c0b26b9dfcbc6e41ddddbd6",
+      "date": "2026-11-30T19:22:27Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "audio",
+       "loader"
+      ]
+     },
+     {
       "sha": "a0e126c2fe",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/a0e126c2fe4ae69376ca970f3472706d069ace8e",
       "date": "2026-11-30T19:13:31Z",
@@ -9105,6 +9496,33 @@
        "loader",
        "perf",
        "docs"
+      ]
+     },
+     {
+      "sha": "b56e7b9983",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/b56e7b9983fd421aa66b36fd7a993f336c7df28a",
+      "date": "2026-11-30T19:11:36Z",
+      "areas": [
+       "shaders",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "2a5d110ec2",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2a5d110ec2ea44eeff7c4a8e2dfab19723d7fdd5",
+      "date": "2026-11-30T19:02:09Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "9d21285b6d",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/9d21285b6d919c9a39e93cb0520700e68b578351",
+      "date": "2026-11-30T18:53:01Z",
+      "areas": [
+       "shaders",
+       "audio"
       ]
      },
      {
@@ -9163,6 +9581,31 @@
       "areas": [
        "shaders",
        "audio"
+      ]
+     },
+     {
+      "sha": "2426afced9",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2426afced935c2d4d0ce16a382bc0f5d45b47d97",
+      "date": "2026-11-30T17:37:01Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "6119a78564",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6119a78564f34dd9fd560f36f690d67acb0becf0",
+      "date": "2026-11-30T17:36:38Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "43ad8d5571",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/43ad8d5571cd68b002a381c30aff43366c313b80",
+      "date": "2026-11-30T17:36:38Z",
+      "areas": [
+       "gpu",
+       "shaders"
       ]
      },
      {
@@ -9252,11 +9695,72 @@
       ]
      },
      {
+      "sha": "cd7efc5e85",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/cd7efc5e85d547c0b51e03ac162971e54cd9f2e5",
+      "date": "2026-11-30T17:00:30Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "vendor"
+      ]
+     },
+     {
+      "sha": "930bdf16de",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/930bdf16de8b8206ff1df1207348cc1db04811de",
+      "date": "2026-11-30T16:44:33Z",
+      "areas": [
+       "shaders",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "43cb0716d2",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/43cb0716d26814e1a2cf52d8d613278d181357a0",
+      "date": "2026-11-30T16:38:25Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
       "sha": "7f13a4cd6f",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/7f13a4cd6f9745255e083a62466e41ac6e1e60ec",
       "date": "2026-11-30T16:36:15Z",
       "areas": [
        "loader"
+      ]
+     },
+     {
+      "sha": "2df3a4e7c6",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2df3a4e7c61d69d777dde835b9ec5006746e3ece",
+      "date": "2026-11-30T16:32:13Z",
+      "areas": [
+       "shaders",
+       "vendor"
+      ]
+     },
+     {
+      "sha": "6158fbc51f",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6158fbc51fda362a017704649cca8053622cb0e5",
+      "date": "2026-11-30T16:26:59Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "29f7131ef5",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/29f7131ef5851f602e36ff3605980abb0ca9c7ae",
+      "date": "2026-11-30T16:20:26Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "3da324bcf4",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/3da324bcf49e4ad456995aff8cd1f8829a03d7cb",
+      "date": "2026-11-30T16:03:29Z",
+      "areas": [
+       "shaders"
       ]
      },
      {
@@ -9344,6 +9848,14 @@
       ]
      },
      {
+      "sha": "085ac6a185",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/085ac6a1858b9ecbd917b8e965cfa26c7c4920df",
+      "date": "2026-11-30T14:29:13Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
       "sha": "35a3f6d6c1",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/35a3f6d6c162e019144cd923a50da171c72dde97",
       "date": "2026-11-30T14:15:37Z",
@@ -9356,6 +9868,14 @@
       "sha": "5a2d279938",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/5a2d27993840146534d43d64347bd41c3dd793bc",
       "date": "2026-11-30T14:06:22Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "975137e55b",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/975137e55b2ff1321827d18cb51309e8c8432582",
+      "date": "2026-11-30T13:08:44Z",
       "areas": [
        "shaders"
       ]
@@ -9524,6 +10044,32 @@
       "date": "2026-11-30T10:24:41Z",
       "areas": [
        "gpu"
+      ]
+     },
+     {
+      "sha": "ec8030b30d",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ec8030b30d9b4e8325fcdd691be1d12f5cc9b993",
+      "date": "2026-11-30T10:24:12Z",
+      "areas": [
+       "audio"
+      ]
+     },
+     {
+      "sha": "85a7c216cf",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/85a7c216cf58ce1a4b70f0bd54936c3cc7f1d334",
+      "date": "2026-11-30T10:24:12Z",
+      "areas": [
+       "audio",
+       "docs"
+      ]
+     },
+     {
+      "sha": "abf1c17e2a",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/abf1c17e2ab41af3b897525cebf33efc2d9a8ff6",
+      "date": "2026-11-30T10:24:12Z",
+      "areas": [
+       "audio",
+       "perf"
       ]
      },
      {
@@ -10012,6 +10558,33 @@
       ]
      },
      {
+      "sha": "e571e5aea2",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e571e5aea2462ec6c6bb8a7cd39f1aea923abd31",
+      "date": "2026-11-30T00:53:42Z",
+      "areas": [
+       "loader"
+      ]
+     },
+     {
+      "sha": "d2b178c1eb",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d2b178c1eba42b2e333fe40a9c0d3c2a51b67d4f",
+      "date": "2026-11-30T00:53:31Z",
+      "areas": [
+       "audio",
+       "docs"
+      ]
+     },
+     {
+      "sha": "8bdb90448f",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/8bdb90448fe3182aa126a7a9d487d80b553f4a8b",
+      "date": "2026-11-30T00:46:40Z",
+      "areas": [
+       "gpu",
+       "audio",
+       "loader"
+      ]
+     },
+     {
       "sha": "47c30feb98",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/47c30feb98b8759486667079fccc574c872f432c",
       "date": "2026-11-30T00:41:41Z",
@@ -10096,696 +10669,26 @@
        "shaders",
        "docs"
       ]
-     },
-     {
-      "sha": "d02f73e3f3",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d02f73e3f398188de48d21d2e8fe6151553afd91",
-      "date": "2026-11-29T20:41:01Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "12793ffb0b",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/12793ffb0b51e8cd93456e88ae3f8a583607de84",
-      "date": "2026-11-29T20:34:26Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "f6a3d6061d",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/f6a3d6061d4be9b36bf71e93f322a884f6ec49cd",
-      "date": "2026-11-29T20:26:55Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "8989155b53",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/8989155b53d6677c694a6fb5365a32dc26f04c58",
-      "date": "2026-11-29T20:26:22Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "d599368110",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d599368110ac0d1ee6c5c2146d339f2f12b3762f",
-      "date": "2026-11-29T20:16:41Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "ff9dcef033",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ff9dcef0339b15cdc3487bdc0b3ab75bb63e7255",
-      "date": "2026-11-29T20:13:06Z",
-      "areas": [
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "76d708e031",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/76d708e03186bad5d43df743ea7526495649359b",
-      "date": "2026-11-29T19:49:38Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "9e987c4405",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/9e987c4405ae3338fd7fa25716579e0cd2e7615a",
-      "date": "2026-11-29T19:46:01Z",
-      "areas": [
-       "shaders",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "dfc140ed80",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/dfc140ed80d731f540f2ee0680fe62d9192c0ffe",
-      "date": "2026-11-29T19:19:04Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "5b86df1d6b",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/5b86df1d6bf4f01141ff71561b2dfb7ea45e5b2b",
-      "date": "2026-11-29T19:12:16Z",
-      "areas": [
-       "shaders",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "c13fc8d82f",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c13fc8d82f4aaaf78cf994925ab65f219cc3aab8",
-      "date": "2026-11-29T19:09:14Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "ec98a6585f",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ec98a6585f7bf18cefda85cdb71213b9257aa2cb",
-      "date": "2026-11-29T19:02:52Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "364c30750d",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/364c30750d9005fdb6b220b7bdbfba9e240b3555",
-      "date": "2026-11-29T18:55:42Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "5c6868709c",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/5c6868709c348f5e71ae43debfe6a9cf18f4b468",
-      "date": "2026-11-29T18:50:53Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "d3e306a742",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d3e306a742a9c8366e30a06f06608f82bc246fc3",
-      "date": "2026-11-29T18:41:05Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "2d3c2477ce",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2d3c2477ce317a1da928dfede2bedf4e5c8bc865",
-      "date": "2026-11-29T18:35:11Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1cc8caa78e",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1cc8caa78e370dc7e2e82aacd4aa8496a0daf84a",
-      "date": "2026-11-29T18:34:39Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "49f4555bba",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/49f4555bba0ba918e9fc983394f4b44c1c963e5d",
-      "date": "2026-11-29T18:33:46Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "6f748bfdbe",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6f748bfdbe399743d72b35edf3a6a607cfa6ce39",
-      "date": "2026-11-29T18:28:41Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "ea3a90c208",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ea3a90c20885f465d056c0053434c3cf2292fb0f",
-      "date": "2026-11-29T18:24:19Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "b97a694d2f",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/b97a694d2f9517f5aa5f51c975901706479785be",
-      "date": "2026-11-29T18:24:02Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "1f866f5021",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1f866f5021b320a7411adb5934d69b7d0dc5cc02",
-      "date": "2026-11-29T18:20:46Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "f947b73379",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/f947b7337952da9a075c32178335cc9aaa5e7752",
-      "date": "2026-11-29T18:15:40Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "14ab406265",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/14ab4062656f130c63b4f02d37802dd434cd2066",
-      "date": "2026-11-29T18:12:10Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "09e7d8e188",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/09e7d8e18848cff79b93be8bf1bfd5a67b15c873",
-      "date": "2026-11-29T18:10:20Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "a2fae7adba",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/a2fae7adba04499247803d2690f8d1421b63822c",
-      "date": "2026-11-29T18:05:26Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "input",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "1014e85f37",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1014e85f37416174e6523c2dffef2658c33f81a1",
-      "date": "2026-11-29T17:54:11Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "77d63db8b6",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/77d63db8b63348d4081716a10b3e2e4c74bd338f",
-      "date": "2026-11-29T17:52:19Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "efb53ad0c3",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/efb53ad0c3ce3221a1945cd3255f2e4e30b74884",
-      "date": "2026-11-29T17:50:18Z",
-      "areas": [
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "6a9d2a0212",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6a9d2a0212b67c8faaa8fc91a28d834c20245950",
-      "date": "2026-11-29T17:48:37Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "0ff17e2cd8",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/0ff17e2cd83f4600fbfc97198477801412fefc71",
-      "date": "2026-11-29T17:48:30Z",
-      "areas": [
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "2a6e31a18f",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2a6e31a18f620fbd8ec319004a7008d1c314da33",
-      "date": "2026-11-29T17:46:48Z",
-      "areas": [
-       "input"
-      ]
-     },
-     {
-      "sha": "9fcfe0dea6",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/9fcfe0dea66d609931b4925f22d724048ae0e1ca",
-      "date": "2026-11-29T17:45:50Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "1b8e2fee9d",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1b8e2fee9d3e97edc303be684c3a1276ec747a5e",
-      "date": "2026-11-29T17:42:40Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "766f1e3004",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/766f1e300454ed8eb9b52d8d42f9abbfc57f7410",
-      "date": "2026-11-29T17:39:56Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "450914f880",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/450914f880c454dc71a3f9c1512995f03962d40e",
-      "date": "2026-11-29T17:34:34Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "26df182696",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/26df1826968719b06059d39f678e959764cfa9db",
-      "date": "2026-11-29T17:18:19Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "c000fa7119",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c000fa711988dc9512ccb1c8ef98848af1ff0b00",
-      "date": "2026-11-29T17:03:20Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "bb207dbd81",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/bb207dbd81d0ec53329256b7f87428d7a7a14f4c",
-      "date": "2026-11-29T16:42:52Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "3b572f4afc",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/3b572f4afcf9565edd1d9f3fa785f40b8d0a21eb",
-      "date": "2026-11-29T16:41:00Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "6270b60d81",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6270b60d81254be3257a54d7647038312a6087aa",
-      "date": "2026-11-29T16:38:14Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "c8e24e1d1f",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c8e24e1d1fd41b50a2bba6a84d6034891549169c",
-      "date": "2026-11-29T16:38:01Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "9798063c1e",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/9798063c1e4ff8e9445ec94e8e9ee71e508cd5b5",
-      "date": "2026-11-29T16:32:06Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "702445209f",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/702445209f3747292247bc98bc0b125e9946e5c2",
-      "date": "2026-11-29T16:30:09Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "c4b8a41b0d",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c4b8a41b0d5c7cea9d84749cee2c3fa3a5632724",
-      "date": "2026-11-29T16:28:01Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "54e661b65b",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/54e661b65b7c7a5ea0b4305bb29fbeccfdac44af",
-      "date": "2026-11-29T16:25:28Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "b27cff1bb6",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/b27cff1bb632df5d3d7bb3e413f9770a82b0139b",
-      "date": "2026-11-29T16:23:18Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "9541306fac",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/9541306fac234b8fdbb98293f39286c6c2ade660",
-      "date": "2026-11-29T16:21:53Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "03c6ffe05d",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/03c6ffe05d1373833ac558b42c7349a07aa6641a",
-      "date": "2026-11-29T16:12:54Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "e03830592c",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e03830592c54099d857d6763f236f8ff99b3f9c6",
-      "date": "2026-11-29T16:11:31Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "dcb65bb99c",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/dcb65bb99c6212098c892e745dcacdc4bbe74cc0",
-      "date": "2026-11-29T16:11:31Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "369143792e",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/369143792eea21fe5edbac8cfe10399dd7367720",
-      "date": "2026-11-29T16:08:04Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "7259bea9c0",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/7259bea9c06d8c2c0565b806d19742ecc927b994",
-      "date": "2026-11-29T16:02:36Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "cf8b9d8b3b",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/cf8b9d8b3b831c65a99c3706fbeef370834b948e",
-      "date": "2026-11-29T15:59:53Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "1fdd1f7fb1",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1fdd1f7fb1e3261df9780a82c298fb0e1c00639c",
-      "date": "2026-11-29T15:37:13Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "input",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "f8cd25943d",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/f8cd25943d55f58057c00aede75a52cbbbbe8caa",
-      "date": "2026-11-29T15:36:05Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "5607594f5b",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/5607594f5b5983dbda2cf7d660e895399bdb9ead",
-      "date": "2026-11-29T15:35:18Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "178bdb9977",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/178bdb99770521fa3a716ba14f6ec14db6010974",
-      "date": "2026-11-29T15:35:08Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "e3827d571e",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e3827d571e7b896260634dbff77d1d793164858b",
-      "date": "2026-11-29T15:34:44Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "cf0c30affd",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/cf0c30affde11610f57dfce9ce0a7771ab68de38",
-      "date": "2026-11-29T15:33:15Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "2a8131acc3",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2a8131acc35ff7496f0e5839f773f6694e613761",
-      "date": "2026-11-29T15:23:29Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "5ca1d95482",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/5ca1d954827a8fc825ab22f0137812701e59d8bd",
-      "date": "2026-11-29T15:22:26Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "5eb5cf4df1",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/5eb5cf4df11d29b7216dfd7a929a5e3b0e9d15ef",
-      "date": "2026-11-29T15:20:07Z",
-      "areas": [
-       "gpu",
-       "input",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "62e0a3c186",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/62e0a3c18684f7005eb6fa6b4f0e5f42dc7888ad",
-      "date": "2026-11-29T15:15:24Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "8cfd018cc9",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/8cfd018cc98531c7b776d2507339432bf8c2a236",
-      "date": "2026-11-29T15:09:50Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1cd317dffe",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1cd317dffecc49d3fc508810215a15293c6199e9",
-      "date": "2026-11-29T14:54:59Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1e00995389",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/1e00995389b4b6545b090259b4cfe38ee17bf984",
-      "date": "2026-11-29T14:53:55Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "ec9d7d639c",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ec9d7d639c729ea6fa0afa4bb0c8681ee3e02b26",
-      "date": "2026-11-29T14:53:54Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c955b4f61d",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c955b4f61de6355dc7c5d489721d0289a1dd5aee",
-      "date": "2026-11-29T14:53:54Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "5de0b114f5",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/5de0b114f580ace9ac015954856feea2225fa6e4",
-      "date": "2026-11-29T14:39:21Z",
-      "areas": [
-       "gpu",
-       "input",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "d6713099fd",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d6713099fda45ea53c134fa48dbc23836d4760fe",
-      "date": "2026-11-29T14:22:19Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "4932e06102",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4932e0610214666747b912da100a2117283aaa13",
-      "date": "2026-11-29T14:19:19Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "input",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "4cd38c9003",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4cd38c90039a7aa48470c6ccf5cb0ac9b4473aef",
-      "date": "2026-11-29T14:18:42Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "input",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "91beb2eb23",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/91beb2eb2361fb48169e720991fb54f30e48909b",
-      "date": "2026-11-29T14:18:20Z",
-      "areas": [
-       "audio",
-       "input"
-      ]
-     },
-     {
-      "sha": "0663f6ed94",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/0663f6ed949f3f3855cf9b83e69025b94b0fe93c",
-      "date": "2026-11-29T14:18:13Z",
-      "areas": [
-       "audio",
-       "input",
-       "docs"
-      ]
      }
     ],
-    "commits_24h": 116,
-    "commits_7d": 3881,
+    "commits_24h": 179,
+    "commits_7d": 3733,
     "commits_sampled": 200,
-    "prs_open": 130,
-    "prs_merged_24h": 45,
+    "prs_open": 125,
+    "prs_merged_24h": 44,
     "problem_issues": [
+     {
+      "number": 1,
+      "url": "https://github.com/R0Y00/Xbox2Windows/issues/1",
+      "keywords": [
+       "wave64"
+      ]
+     },
      {
       "number": 2413,
       "url": "https://github.com/R0Y00/Xbox2Windows/issues/2413",
       "keywords": [
        "nvidia",
-       "wave64"
-      ]
-     },
-     {
-      "number": 1,
-      "url": "https://github.com/R0Y00/Xbox2Windows/issues/1",
-      "keywords": [
        "wave64"
       ]
      },
@@ -10811,7 +10714,7 @@
       "has_binaries": true
      }
     ],
-    "readme_hash": "7d27b6d5ceac2c58",
+    "readme_hash": "06e3838f1246e21a",
     "status_rows": []
    },
    "auto_phase": {
@@ -10825,29 +10728,29 @@
    },
    "score": 47.5,
    "areas_24h": {
-    "gpu": 57,
-    "shaders": 43,
-    "loader": 38,
-    "docs": 38,
-    "audio": 21,
-    "other": 14,
-    "perf": 8,
+    "shaders": 82,
+    "gpu": 72,
+    "docs": 59,
+    "loader": 51,
+    "audio": 38,
+    "other": 19,
+    "perf": 14,
     "input": 7,
-    "vendor": 3
-   },
-   "areas_7d": {
-    "gpu": 85,
-    "loader": 64,
-    "docs": 62,
-    "shaders": 60,
-    "other": 43,
-    "audio": 31,
-    "perf": 19,
-    "input": 16,
     "vendor": 7
    },
-   "commits_24h": 116,
-   "commits_7d": 3881,
+   "areas_7d": {
+    "shaders": 87,
+    "gpu": 76,
+    "docs": 64,
+    "loader": 56,
+    "audio": 42,
+    "other": 26,
+    "perf": 14,
+    "input": 8,
+    "vendor": 7
+   },
+   "commits_24h": 179,
+   "commits_7d": 3733,
    "signals_good": [
     {
      "code": "contributors_up",
@@ -10862,12 +10765,6 @@
     }
    ],
    "signals_bad": [
-    {
-     "code": "activity_down",
-     "n24": 116,
-     "avg": 627.5,
-     "evidence": "https://github.com/R0Y00/Xbox2Windows/commits"
-    },
     {
      "code": "crash_issues",
      "n": 4,
@@ -11606,19 +11503,11 @@
        "gpu",
        "loader"
       ]
-     },
-     {
-      "sha": "762576a115",
-      "url": "https://github.com/OpenCommunityEdition/OpenScarlett/commit/762576a11542afa6e452a87bfe4c03d102016654",
-      "date": "2026-11-23T23:54:21Z",
-      "areas": [
-       "input"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 60,
-    "commits_sampled": 60,
+    "commits_7d": 59,
+    "commits_sampled": 59,
     "prs_open": 2,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -11690,12 +11579,12 @@
     "vendor": 27,
     "perf": 23,
     "docs": 10,
-    "input": 4,
+    "input": 3,
     "audio": 3,
     "other": 1
    },
    "commits_24h": 0,
-   "commits_7d": 60,
+   "commits_7d": 59,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -11708,12 +11597,12 @@
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 10.0,
+     "avg": 9.8,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     },
     {
      "code": "stale",
-     "h": 134,
+     "h": 136,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -11782,7 +11671,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "californiaAlmonds/OpenScarlett",
-    "stars": 106,
+    "stars": 107,
     "forks": 17,
     "open_issues": 18,
     "language": "C++",
@@ -12184,49 +12073,11 @@
        "shaders",
        "loader"
       ]
-     },
-     {
-      "sha": "ef4448ab13",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/commit/ef4448ab1319b393d6a8cb4f4ff5f3fa2800e00a",
-      "date": "2026-11-24T01:35:02Z",
-      "areas": [
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "022c5e189d",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/commit/022c5e189d5272d0ad4a2d7e28d13b909abdbf4d",
-      "date": "2026-11-24T01:20:15Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "eb6234d3be",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/commit/eb6234d3be411289c93c04c42db0c3a5132442c8",
-      "date": "2026-11-24T01:19:11Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "ef763eb404",
-      "url": "https://github.com/californiaAlmonds/OpenScarlett/commit/ef763eb404de502d8f95fb51fdba2edb61f811e9",
-      "date": "2026-11-24T01:18:11Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "perf"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 47,
-    "commits_sampled": 47,
+    "commits_7d": 43,
+    "commits_sampled": 43,
     "prs_open": 2,
     "prs_merged_24h": 0,
     "problem_issues": [
@@ -12367,18 +12218,18 @@
    "score": 47.5,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 34,
-    "loader": 26,
+    "gpu": 32,
+    "loader": 23,
     "shaders": 13,
-    "perf": 7,
     "docs": 5,
-    "audio": 5,
+    "perf": 5,
     "input": 4,
     "other": 3,
-    "vendor": 2
+    "vendor": 2,
+    "audio": 2
    },
    "commits_24h": 0,
-   "commits_7d": 47,
+   "commits_7d": 43,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -12391,12 +12242,12 @@
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 7.8,
+     "avg": 7.2,
      "evidence": "https://github.com/californiaAlmonds/OpenScarlett/commits"
     },
     {
      "code": "stale",
-     "h": 103,
+     "h": 106,
      "evidence": "https://github.com/californiaAlmonds/OpenScarlett/commits"
     },
     {
@@ -12480,17 +12331,58 @@
     "full_name": "brcly/TuxBox",
     "stars": 416,
     "forks": 60,
-    "open_issues": 47,
+    "open_issues": 48,
     "language": "Rust",
     "license": "Apache-2.0",
-    "pushed_at": "2026-11-30T23:33:34Z",
+    "pushed_at": "2026-12-01T02:12:13Z",
     "created_at": "2026-11-21T12:07:28Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 40,
-    "last_commit": "2026-11-30T23:33:31Z",
+    "last_commit": "2026-12-01T02:12:12Z",
     "commits": [
+     {
+      "sha": "b3873ec41c",
+      "url": "https://github.com/brcly/TuxBox/commit/b3873ec41c17f78c8d799a048f7b57ce882adb9a",
+      "date": "2026-12-01T02:12:12Z",
+      "areas": [
+       "gpu",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "b3c138126d",
+      "url": "https://github.com/brcly/TuxBox/commit/b3c138126d71ec5a3477b386ad33166bfe3a2019",
+      "date": "2026-12-01T01:56:14Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "loader"
+      ]
+     },
+     {
+      "sha": "0990943d81",
+      "url": "https://github.com/brcly/TuxBox/commit/0990943d81b1750ec74e4c295a4cf5aa11d41f9e",
+      "date": "2026-12-01T01:25:40Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "perf"
+      ]
+     },
+     {
+      "sha": "a4eeeac994",
+      "url": "https://github.com/brcly/TuxBox/commit/a4eeeac994001ccc4462cc59406bc8c0ee4b4622",
+      "date": "2026-12-01T00:38:09Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "perf",
+       "vendor"
+      ]
+     },
      {
       "sha": "8210920529",
       "url": "https://github.com/brcly/TuxBox/commit/8210920529d106ce6ce3f1d9e87f18f43cb27dd1",
@@ -14361,46 +14253,12 @@
        "gpu",
        "audio"
       ]
-     },
-     {
-      "sha": "62fc10c172",
-      "url": "https://github.com/brcly/TuxBox/commit/62fc10c172119c979e187ff533a347bffc9338fd",
-      "date": "2026-11-29T14:38:25Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "0891d81f3e",
-      "url": "https://github.com/brcly/TuxBox/commit/0891d81f3e9a15a4ebaf5ec53f8021ee5fcf8548",
-      "date": "2026-11-29T14:38:15Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "676e1a1c2c",
-      "url": "https://github.com/brcly/TuxBox/commit/676e1a1c2c14920b606dfe7e6e6fdba46451a18d",
-      "date": "2026-11-29T14:38:04Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "8e1276ceac",
-      "url": "https://github.com/brcly/TuxBox/commit/8e1276ceaca29c4755f11448448097a4e11d8ced",
-      "date": "2026-11-29T14:37:54Z",
-      "areas": [
-       "other"
-      ]
      }
     ],
-    "commits_24h": 80,
-    "commits_7d": 1488,
+    "commits_24h": 60,
+    "commits_7d": 1478,
     "commits_sampled": 200,
-    "prs_open": 28,
+    "prs_open": 30,
     "prs_merged_24h": 20,
     "problem_issues": [
      {
@@ -14411,15 +14269,15 @@
       ]
      },
      {
-      "number": 412,
-      "url": "https://github.com/brcly/TuxBox/issues/412",
+      "number": 232,
+      "url": "https://github.com/brcly/TuxBox/issues/232",
       "keywords": [
        "nvidia"
       ]
      },
      {
-      "number": 232,
-      "url": "https://github.com/brcly/TuxBox/issues/232",
+      "number": 412,
+      "url": "https://github.com/brcly/TuxBox/issues/412",
       "keywords": [
        "nvidia"
       ]
@@ -14455,7 +14313,7 @@
      }
     ],
     "releases": [],
-    "readme_hash": "bba185635b95819b",
+    "readme_hash": "30e1b5ed1aad449b",
     "status_rows": [
      {
       "stage": "other",
@@ -14470,7 +14328,7 @@
      {
       "stage": "other",
       "state": "partial",
-      "hash": "38d0b39bdbe54a16"
+      "hash": "9571826f63e9778a"
      }
     ]
    },
@@ -14485,29 +14343,29 @@
    },
    "score": 47.5,
    "areas_24h": {
-    "loader": 55,
-    "gpu": 54,
-    "shaders": 37,
-    "docs": 24,
-    "vendor": 22,
-    "audio": 16,
-    "perf": 14,
-    "input": 7,
-    "other": 3
+    "gpu": 42,
+    "loader": 38,
+    "shaders": 30,
+    "vendor": 21,
+    "docs": 18,
+    "perf": 11,
+    "audio": 10,
+    "other": 2,
+    "input": 2
    },
    "areas_7d": {
-    "loader": 123,
-    "gpu": 110,
-    "shaders": 84,
-    "docs": 65,
+    "loader": 125,
+    "gpu": 111,
+    "shaders": 86,
+    "docs": 66,
+    "vendor": 37,
     "perf": 37,
-    "vendor": 35,
     "audio": 28,
-    "other": 15,
+    "other": 14,
     "input": 8
    },
-   "commits_24h": 80,
-   "commits_7d": 1488,
+   "commits_24h": 60,
+   "commits_7d": 1478,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -14540,7 +14398,10 @@
     "nvidia": {
      "status": "ok_with_issues",
      "models": [
-      "RTX 4070 TI"
+      "RTX 3080 TI",
+      "RTX 4060 LAPTOP",
+      "RTX 4070 TI",
+      "RTX 5090"
      ],
      "evidence": "https://github.com/brcly/TuxBox",
      "known_issue": true,
@@ -14548,15 +14409,19 @@
     },
     "amd": {
      "status": "ok_with_issues",
-     "models": [],
+     "models": [
+      "RX 6900 XT",
+      "RX 9070",
+      "RX 9070 XT"
+     ],
      "evidence": "https://github.com/brcly/TuxBox",
      "known_issue": true,
      "evidence_issue": "https://github.com/brcly/TuxBox/issues/358"
     },
     "intel": {
-     "status": "untested",
+     "status": "ok",
      "models": [],
-     "evidence": null
+     "evidence": "https://github.com/brcly/TuxBox"
     }
    },
    "estimates": [
@@ -15068,7 +14933,6 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/69c030b8ea297eb62877f9d8c4f2de6a37eb0550",
       "date": "2026-11-27T20:41:43Z",
       "areas": [
-       "gpu",
        "audio"
       ]
      },
@@ -15078,7 +14942,6 @@
       "date": "2026-11-27T20:41:43Z",
       "areas": [
        "gpu",
-       "shaders",
        "audio"
       ]
      },
@@ -15105,11 +14968,9 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/d1a8c5f63040fa192b5b4bf207b5dc7eb685e3bd",
       "date": "2026-11-27T20:28:19Z",
       "areas": [
-       "gpu",
        "audio",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -15127,10 +14988,7 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/88789bad002f394705e0dd71a9a7410db727b667",
       "date": "2026-11-27T19:51:30Z",
       "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "perf"
+       "audio"
       ]
      },
      {
@@ -15151,8 +15009,7 @@
        "gpu",
        "audio",
        "perf",
-       "vendor",
-       "docs"
+       "vendor"
       ]
      },
      {
@@ -15184,8 +15041,7 @@
        "gpu",
        "audio",
        "input",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -15193,10 +15049,8 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/5c5878c4896b9430af78919f1c7ac4b23ce0d147",
       "date": "2026-11-27T19:19:19Z",
       "areas": [
-       "shaders",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15204,12 +15058,9 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/ad7e0668aa2e1bb38cf3f018583ed41d7f19abb7",
       "date": "2026-11-27T19:16:54Z",
       "areas": [
-       "gpu",
-       "shaders",
        "audio",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -15238,8 +15089,7 @@
       "date": "2026-11-27T19:05:12Z",
       "areas": [
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15266,8 +15116,7 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/33b625dfc6c395e36187d696f3dd760fe0660e0a",
       "date": "2026-11-27T18:59:13Z",
       "areas": [
-       "audio",
-       "docs"
+       "audio"
       ]
      },
      {
@@ -15278,8 +15127,7 @@
        "gpu",
        "audio",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -15289,8 +15137,7 @@
       "areas": [
        "gpu",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15341,8 +15188,7 @@
        "shaders",
        "audio",
        "perf",
-       "vendor",
-       "docs"
+       "vendor"
       ]
      },
      {
@@ -15350,10 +15196,7 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/40d1fbf2de639f516fce69bdefdd52a014395914",
       "date": "2026-11-27T18:22:03Z",
       "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "docs"
+       "audio"
       ]
      },
      {
@@ -15361,8 +15204,6 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/d912deab2580b3c04b8743a7c67b619b783a4e6a",
       "date": "2026-11-27T18:09:52Z",
       "areas": [
-       "gpu",
-       "shaders",
        "audio",
        "loader"
       ]
@@ -15372,10 +15213,7 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/94fe82cfb50d9f8934d2610b2b205dbf92e49fc3",
       "date": "2026-11-27T18:07:41Z",
       "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "docs"
+       "audio"
       ]
      },
      {
@@ -15393,11 +15231,8 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/98889c5e178ded744fbb241acf40427bc5cf2407",
       "date": "2026-11-27T17:59:48Z",
       "areas": [
-       "gpu",
-       "shaders",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15776,8 +15611,7 @@
       "date": "2026-11-27T12:32:11Z",
       "areas": [
        "gpu",
-       "audio",
-       "docs"
+       "audio"
       ]
      },
      {
@@ -15808,8 +15642,7 @@
       "areas": [
        "gpu",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15817,7 +15650,6 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/d071b441fe040f46b4a7d8fc50d9f74584e26a1c",
       "date": "2026-11-27T12:22:30Z",
       "areas": [
-       "gpu",
        "audio",
        "loader",
        "docs"
@@ -15831,8 +15663,7 @@
        "gpu",
        "shaders",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15840,8 +15671,6 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/ea626560f7a323c7311cbce24ec54cbb434f7884",
       "date": "2026-11-27T11:59:22Z",
       "areas": [
-       "gpu",
-       "shaders",
        "audio",
        "docs"
       ]
@@ -15853,9 +15682,7 @@
       "areas": [
        "gpu",
        "audio",
-       "loader",
-       "perf",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15866,8 +15693,7 @@
        "gpu",
        "shaders",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15884,7 +15710,6 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/38515db0d17645bef2d1055af39b73f5be49d76e",
       "date": "2026-11-27T11:14:33Z",
       "areas": [
-       "gpu",
        "audio"
       ]
      },
@@ -15894,8 +15719,7 @@
       "date": "2026-11-27T11:10:18Z",
       "areas": [
        "gpu",
-       "audio",
-       "docs"
+       "audio"
       ]
      },
      {
@@ -15913,10 +15737,8 @@
       "date": "2026-11-27T11:09:25Z",
       "areas": [
        "gpu",
-       "shaders",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15924,7 +15746,6 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/1640305af7348efa02b9fec0ab6bc7022d4fc253",
       "date": "2026-11-27T11:01:41Z",
       "areas": [
-       "gpu",
        "audio"
       ]
      },
@@ -15935,8 +15756,7 @@
       "areas": [
        "gpu",
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15985,11 +15805,9 @@
       "date": "2026-11-27T10:39:15Z",
       "areas": [
        "gpu",
-       "shaders",
        "audio",
        "input",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -16018,9 +15836,7 @@
       "areas": [
        "gpu",
        "audio",
-       "loader",
-       "perf",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -16029,8 +15845,7 @@
       "date": "2026-11-27T10:31:31Z",
       "areas": [
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -16038,7 +15853,6 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/5ad85355da4172f7a75a3e83bb8fee9742b1ab6d",
       "date": "2026-11-27T10:31:31Z",
       "areas": [
-       "gpu",
        "audio",
        "loader"
       ]
@@ -16061,8 +15875,7 @@
        "gpu",
        "audio",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -16070,9 +15883,7 @@
       "url": "https://github.com/mewiof/Holy-Interoperability/commit/d62579d7499ad07323fa0fda2f0b2a76d16774a3",
       "date": "2026-11-27T09:56:43Z",
       "areas": [
-       "audio",
-       "loader",
-       "docs"
+       "audio"
       ]
      },
      {
@@ -16081,8 +15892,7 @@
       "date": "2026-11-27T09:56:43Z",
       "areas": [
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -16101,11 +15911,9 @@
       "date": "2026-11-27T09:13:33Z",
       "areas": [
        "gpu",
-       "shaders",
        "audio",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -16203,92 +16011,11 @@
        "audio",
        "loader"
       ]
-     },
-     {
-      "sha": "dec4dfbdba",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/dec4dfbdba8139aea29fd185ddb1fb0ddeea4926",
-      "date": "2026-11-24T01:05:07Z",
-      "areas": [
-       "audio",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "b334b5dc36",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/b334b5dc3684d7dc076632f7c6a43ebbe99ea93c",
-      "date": "2026-11-24T01:01:53Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "0d9acbf0dc",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/0d9acbf0dcb0c27e21452f14b214a631d7ee89ec",
-      "date": "2026-11-24T00:57:02Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "a1b69d5bf1",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/a1b69d5bf1676ecb2b4430ee92e5ae1bdf8467f4",
-      "date": "2026-11-24T00:48:07Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "f21b274c92",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/f21b274c920ab09354b9593694674fc051ace860",
-      "date": "2026-11-24T00:43:11Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "8a376b18c8",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/8a376b18c8965551998090fe338208f274d6cdfd",
-      "date": "2026-11-24T00:43:11Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "2095095147",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/20950951475ec258c9de6e2d45e9f527d6bcf866",
-      "date": "2026-11-23T23:55:05Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "19aa276984",
-      "url": "https://github.com/mewiof/Holy-Interoperability/commit/19aa276984454dbf82946a77e21de53452d25efe",
-      "date": "2026-11-23T23:53:23Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 160,
-    "commits_sampled": 160,
+    "commits_7d": 152,
+    "commits_sampled": 152,
     "prs_open": null,
     "prs_merged_24h": null,
     "problem_issues": [],
@@ -16369,17 +16096,17 @@
    "score": 40.0,
    "areas_24h": {},
    "areas_7d": {
-    "audio": 160,
-    "docs": 99,
-    "gpu": 97,
-    "loader": 95,
-    "perf": 35,
-    "shaders": 32,
+    "audio": 152,
+    "loader": 87,
+    "gpu": 79,
+    "docs": 69,
+    "perf": 32,
+    "shaders": 17,
     "input": 7,
     "vendor": 6
    },
    "commits_24h": 0,
-   "commits_7d": 160,
+   "commits_7d": 152,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -16392,12 +16119,12 @@
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 26.7,
+     "avg": 25.3,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     },
     {
      "code": "stale",
-     "h": 62,
+     "h": 65,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -17056,8 +16783,7 @@
       "date": "2026-11-27T13:40:05Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17085,8 +16811,7 @@
       "url": "https://github.com/luizwidmer/palmetto/commit/805b42ed422475bf8be733261e116ba921d57ec9",
       "date": "2026-11-27T13:26:37Z",
       "areas": [
-       "loader",
-       "docs"
+       "other"
       ]
      },
      {
@@ -17322,7 +17047,6 @@
       "date": "2026-11-27T12:29:56Z",
       "areas": [
        "gpu",
-       "loader",
        "docs"
       ]
      },
@@ -17332,8 +17056,7 @@
       "date": "2026-11-27T12:29:55Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17342,8 +17065,7 @@
       "date": "2026-11-27T12:29:55Z",
       "areas": [
        "audio",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17398,8 +17120,7 @@
       "date": "2026-11-27T11:32:02Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17407,8 +17128,7 @@
       "url": "https://github.com/luizwidmer/palmetto/commit/f2d6736a254f3a69d347847e3d5ad7e7962909ab",
       "date": "2026-11-27T11:31:57Z",
       "areas": [
-       "gpu",
-       "docs"
+       "gpu"
       ]
      },
      {
@@ -17418,8 +17138,7 @@
       "areas": [
        "gpu",
        "shaders",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17428,8 +17147,7 @@
       "date": "2026-11-27T11:31:36Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17438,7 +17156,6 @@
       "date": "2026-11-27T11:23:20Z",
       "areas": [
        "gpu",
-       "shaders",
        "docs"
       ]
      },
@@ -17469,8 +17186,7 @@
       "date": "2026-11-27T11:04:56Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17479,8 +17195,7 @@
       "date": "2026-11-27T11:03:14Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -17690,8 +17405,7 @@
       "areas": [
        "gpu",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -17701,8 +17415,7 @@
       "areas": [
        "gpu",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -17712,8 +17425,7 @@
       "areas": [
        "gpu",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -18503,15 +18215,15 @@
    "score": 25.0,
    "areas_24h": {},
    "areas_7d": {
-    "docs": 152,
-    "loader": 140,
+    "docs": 139,
     "gpu": 138,
-    "shaders": 33,
+    "loader": 138,
+    "shaders": 32,
     "vendor": 29,
     "input": 21,
     "perf": 17,
     "audio": 11,
-    "other": 1
+    "other": 2
    },
    "commits_24h": 0,
    "commits_7d": 313,
@@ -18532,7 +18244,7 @@
     },
     {
      "code": "stale",
-     "h": 54,
+     "h": 56,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -18763,7 +18475,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 159,
+     "h": 162,
      "evidence": "https://github.com/Kajcsi/G6Recomp/commits"
     }
    ],
@@ -19963,7 +19675,7 @@
     },
     {
      "code": "stale",
-     "h": 119,
+     "h": 122,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -20034,19 +19746,138 @@
     "exists": true,
     "http_status": 200,
     "full_name": "ProjectLeonida/mandy",
-    "stars": 3805,
-    "forks": 804,
-    "open_issues": 764,
+    "stars": 3855,
+    "forks": 819,
+    "open_issues": 783,
     "language": "Python",
     "license": "GPL-3.0",
-    "pushed_at": "2026-11-30T23:40:02Z",
+    "pushed_at": "2026-12-01T02:18:46Z",
     "created_at": "2026-11-23T23:54:39Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 1011,
-    "last_commit": "2026-11-30T23:40:00Z",
+    "last_commit": "2026-12-01T02:18:46Z",
     "commits": [
+     {
+      "sha": "d921489d19",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/d921489d19d3a22f12079a1ce639e7382333b1ca",
+      "date": "2026-12-01T02:18:46Z",
+      "areas": [
+       "gpu",
+       "loader"
+      ]
+     },
+     {
+      "sha": "bf19719ab6",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/bf19719ab6004c7a1d8007a8d8c6d5a565d39da0",
+      "date": "2026-12-01T02:03:57Z",
+      "areas": [
+       "gpu"
+      ]
+     },
+     {
+      "sha": "b9bfae60d5",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/b9bfae60d59466e9664d465a40303ca1d1228860",
+      "date": "2026-12-01T01:50:10Z",
+      "areas": [
+       "gpu"
+      ]
+     },
+     {
+      "sha": "d920d850d0",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/d920d850d0a268749b8bc5f6dc508aee9ecdbb37",
+      "date": "2026-12-01T00:44:10Z",
+      "areas": [
+       "gpu",
+       "audio",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "6d0ba44f03",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/6d0ba44f03eb7e76c773e8634a6e85bfd7076748",
+      "date": "2026-12-01T00:16:40Z",
+      "areas": [
+       "gpu",
+       "audio",
+       "loader",
+       "vendor"
+      ]
+     },
+     {
+      "sha": "b7a1be2963",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/b7a1be2963dac137052b595bcdceee5a7d601f23",
+      "date": "2026-12-01T00:11:39Z",
+      "areas": [
+       "gpu",
+       "input",
+       "loader",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "ace8a41a4b",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/ace8a41a4b8fa1c97e9304461e058db3ae18ac73",
+      "date": "2026-12-01T00:11:37Z",
+      "areas": [
+       "gpu",
+       "audio",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "66b5d04331",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/66b5d043316b55475517d398cc87b67a78a810d5",
+      "date": "2026-12-01T00:06:41Z",
+      "areas": [
+       "gpu",
+       "loader"
+      ]
+     },
+     {
+      "sha": "be8e723711",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/be8e7237115756cbf7809371021cb334c5933966",
+      "date": "2026-12-01T00:06:41Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "71282aca79",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/71282aca796c186eef61943d41dda4706dd43b10",
+      "date": "2026-11-30T23:57:51Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "audio",
+       "vendor"
+      ]
+     },
+     {
+      "sha": "cd9fe51a9c",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/cd9fe51a9c7257a448e0d009f64504c56c0af686",
+      "date": "2026-11-30T23:53:54Z",
+      "areas": [
+       "gpu",
+       "vendor"
+      ]
+     },
+     {
+      "sha": "4929a0e99d",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/4929a0e99d8695f0d83092f99f04ee678f03dfb4",
+      "date": "2026-11-30T23:48:36Z",
+      "areas": [
+       "gpu",
+       "input",
+       "loader",
+       "vendor",
+       "docs"
+      ]
+     },
      {
       "sha": "398c085c45",
       "url": "https://github.com/ProjectLeonida/mandy/commit/398c085c4564a66096b2547c09a651837e3457d2",
@@ -20241,6 +20072,15 @@
        "audio",
        "loader",
        "vendor"
+      ]
+     },
+     {
+      "sha": "f85d1790a7",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/f85d1790a7d625ee79370d6a560b8eb2e67564ee",
+      "date": "2026-11-30T21:23:00Z",
+      "areas": [
+       "gpu",
+       "loader"
       ]
      },
      {
@@ -20811,6 +20651,25 @@
       "date": "2026-11-30T16:44:57Z",
       "areas": [
        "loader"
+      ]
+     },
+     {
+      "sha": "6bc847d0b6",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/6bc847d0b6f35407682b87fdfa9c53242d22cf24",
+      "date": "2026-11-30T16:43:07Z",
+      "areas": [
+       "gpu",
+       "audio"
+      ]
+     },
+     {
+      "sha": "d985409b61",
+      "url": "https://github.com/ProjectLeonida/mandy/commit/d985409b61fa86a5eb1c45c52417d938cf639b41",
+      "date": "2026-11-30T16:38:40Z",
+      "areas": [
+       "gpu",
+       "audio",
+       "vendor"
       ]
      },
      {
@@ -21703,162 +21562,21 @@
        "vendor",
        "docs"
       ]
-     },
-     {
-      "sha": "24b7bf5f97",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/24b7bf5f979ba3cb219ae181b5af4358d8282f01",
-      "date": "2026-11-30T11:17:52Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "d29dfbc494",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d29dfbc49414142c876a8130c82b351eab990a60",
-      "date": "2026-11-30T11:17:51Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "be2a1ab0fd",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/be2a1ab0fdc5932e27783122d79fab95e52c57a3",
-      "date": "2026-11-30T11:17:50Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "c23a0f51b3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c23a0f51b35242a33db1283b24afad710cad087b",
-      "date": "2026-11-30T11:17:49Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "3c2bfd4294",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3c2bfd42946d83feb09060bee0025b4fa1610e36",
-      "date": "2026-11-30T11:17:48Z",
-      "areas": [
-       "gpu",
-       "shaders"
-      ]
-     },
-     {
-      "sha": "3472e6e6a5",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3472e6e6a5942c203d0cd7eb7a25f15c1b988a25",
-      "date": "2026-11-30T11:10:50Z",
-      "areas": [
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "d367675c70",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d367675c705c758f731ae9eb603839a4ebb2283c",
-      "date": "2026-11-30T10:51:58Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "4e72cc8664",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/4e72cc8664f93366535d5fb355e278e54eeb9f25",
-      "date": "2026-11-30T10:47:51Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "0568cd62ee",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0568cd62eec7290615ff7a41ef61f1bb5e9e3a38",
-      "date": "2026-11-30T10:45:10Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "709a6bbb16",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/709a6bbb16865fa0d211302cb6500ede398380f5",
-      "date": "2026-11-30T10:39:15Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "4e1e864ca1",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/4e1e864ca19b0306c6b6a76358e3695538d288f8",
-      "date": "2026-11-30T10:29:53Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "ca71fd7f5c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ca71fd7f5c04ca3ec269fd3983e7201ac3344b8b",
-      "date": "2026-11-30T10:29:46Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "139bfb21f3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/139bfb21f3863c7efb60df768ff19360428612da",
-      "date": "2026-11-30T10:28:31Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "2a1e66b157",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2a1e66b157b624eac064788b9cef08695d04aa9c",
-      "date": "2026-11-30T10:28:31Z",
-      "areas": [
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "012b79a678",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/012b79a6787cd47d31dcf023eb2b67a1eac6d77f",
-      "date": "2026-11-30T10:24:25Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "input",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
      }
     ],
-    "commits_24h": 284,
-    "commits_7d": 5747,
+    "commits_24h": 279,
+    "commits_7d": 5579,
     "commits_sampled": 200,
-    "prs_open": 691,
+    "prs_open": 709,
     "prs_merged_24h": 37,
     "problem_issues": [
      {
-      "number": 2607,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/2607",
+      "number": 2821,
+      "url": "https://github.com/ProjectLeonida/mandy/issues/2821",
       "keywords": [
        "crash",
+       "tdr",
+       "nvidia",
        "device removed"
       ]
      },
@@ -21869,6 +21587,14 @@
        "crash",
        "tdr",
        "nvidia",
+       "device removed"
+      ]
+     },
+     {
+      "number": 2607,
+      "url": "https://github.com/ProjectLeonida/mandy/issues/2607",
+      "keywords": [
+       "crash",
        "device removed"
       ]
      },
@@ -21909,33 +21635,33 @@
    },
    "score": 20.0,
    "areas_24h": {
-    "gpu": 114,
-    "audio": 73,
-    "vendor": 51,
-    "loader": 48,
-    "docs": 33,
-    "shaders": 32,
-    "perf": 24,
-    "other": 23,
-    "input": 2
+    "gpu": 119,
+    "audio": 72,
+    "vendor": 53,
+    "loader": 49,
+    "docs": 35,
+    "shaders": 30,
+    "other": 22,
+    "perf": 21,
+    "input": 3
    },
    "areas_7d": {
-    "gpu": 114,
-    "audio": 73,
-    "vendor": 51,
-    "loader": 48,
-    "docs": 33,
-    "shaders": 32,
-    "perf": 24,
-    "other": 23,
-    "input": 2
+    "gpu": 119,
+    "audio": 72,
+    "vendor": 53,
+    "loader": 49,
+    "docs": 35,
+    "shaders": 30,
+    "other": 22,
+    "perf": 21,
+    "input": 3
    },
-   "commits_24h": 284,
-   "commits_7d": 5747,
+   "commits_24h": 279,
+   "commits_7d": 5579,
    "signals_good": [
     {
      "code": "stars_up",
-     "n": 265,
+     "n": 304,
      "evidence": "https://github.com/ubiquitarianism/leonida/stargazers"
     },
     {
@@ -21953,7 +21679,7 @@
    "signals_bad": [
     {
      "code": "crash_issues",
-     "n": 5,
+     "n": 6,
      "evidence": "https://github.com/ubiquitarianism/leonida/issues"
     }
    ],
@@ -22074,8 +21800,8 @@
     "exists": true,
     "http_status": 200,
     "full_name": "omonkeyz/xbox-emulator",
-    "stars": 1841,
-    "forks": 120,
+    "stars": 1840,
+    "forks": 121,
     "open_issues": 54,
     "language": "Rust",
     "license": "GPL-3.0",
@@ -23325,7 +23051,7 @@
     },
     {
      "code": "stale",
-     "h": 130,
+     "h": 133,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -24145,8 +23871,7 @@
       "date": "2026-11-26T08:00:57Z",
       "areas": [
        "gpu",
-       "shaders",
-       "loader"
+       "shaders"
       ]
      },
      {
@@ -24155,8 +23880,7 @@
       "date": "2026-11-26T05:46:51Z",
       "areas": [
        "gpu",
-       "shaders",
-       "loader"
+       "shaders"
       ]
      },
      {
@@ -24166,7 +23890,6 @@
       "areas": [
        "gpu",
        "shaders",
-       "loader",
        "vendor"
       ]
      },
@@ -24175,8 +23898,7 @@
       "url": "https://github.com/sammwyy/xvalkyrie/commit/79bcd39b1da4d92032ab36caef5855feb11bda3e",
       "date": "2026-11-26T05:44:12Z",
       "areas": [
-       "shaders",
-       "loader"
+       "shaders"
       ]
      },
      {
@@ -24978,48 +24700,11 @@
       "areas": [
        "shaders"
       ]
-     },
-     {
-      "sha": "5ad48c0e97",
-      "url": "https://github.com/sammwyy/xvalkyrie/commit/5ad48c0e97cc84756392924c04373301339408c9",
-      "date": "2026-11-24T01:23:07Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "9331f9c814",
-      "url": "https://github.com/sammwyy/xvalkyrie/commit/9331f9c81409b8f0b46cc5ab2032948f766dcccd",
-      "date": "2026-11-24T00:53:05Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "074917d972",
-      "url": "https://github.com/sammwyy/xvalkyrie/commit/074917d97244dc400a97616e904755e5ef681190",
-      "date": "2026-11-24T00:32:57Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "526d207f74",
-      "url": "https://github.com/sammwyy/xvalkyrie/commit/526d207f7485d00862584b4b7cb4a7996ec1fb47",
-      "date": "2026-11-24T00:13:12Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "input",
-       "perf"
-      ]
      }
     ],
-    "commits_24h": 5,
-    "commits_7d": 166,
-    "commits_sampled": 166,
+    "commits_24h": 0,
+    "commits_7d": 162,
+    "commits_sampled": 162,
     "prs_open": 4,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -25083,30 +24768,26 @@
     "source": "manual"
    },
    "score": 10.0,
-   "areas_24h": {
-    "gpu": 4,
-    "loader": 4,
-    "docs": 2
-   },
+   "areas_24h": {},
    "areas_7d": {
-    "loader": 112,
-    "gpu": 91,
+    "loader": 108,
+    "gpu": 88,
     "docs": 42,
-    "shaders": 40,
-    "perf": 16,
+    "shaders": 38,
+    "perf": 13,
     "other": 10,
     "vendor": 8,
     "audio": 5,
-    "input": 4
+    "input": 3
    },
-   "commits_24h": 5,
-   "commits_7d": 166,
+   "commits_24h": 0,
+   "commits_7d": 162,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
-     "n24": 5,
-     "avg": 26.8,
+     "n24": 0,
+     "avg": 27.0,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -25213,26 +24894,104 @@
  ],
  "items": [
   {
-   "id": "db03eef3f0a26f79",
+   "id": "669728caa949c6ad",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@newisty/117708637113008481",
+   "created": "2026-12-01T02:14:24Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/708/637/053/936/557/small/beaa5b92ec7a1d3f.webp",
+   "embed": null,
+   "credibility": "false"
+  },
+  {
+   "id": "b9792e914d818f10",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/koloktos.bsky.social/post/3n3l4srl3a225",
+   "created": "2026-12-01T01:46:21Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "c9058751eb6c12d2",
    "source": "reddit",
-   "source_label": "r/GTA6",
-   "url": "https://www.reddit.com/r/GTA6/comments/1y9mqt9/",
-   "created": "2026-11-30T23:01:34Z",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1y9ptk2/",
+   "created": "2026-12-01T01:16:56Z",
    "kind": "image",
    "project": null,
    "score": 1,
    "comments": 0,
    "lang": null,
    "by_owner": false,
-   "thumb": "https://preview.redd.it/eyu6ar21zt4i1.png?width=140&height=78&auto=webp&s=06d23ab66c946f6009130d441223ebee0df1c4d7",
+   "thumb": "https://cf.preview.redd.it/75vq9iq3nu4i1.jpeg?width=1080&auto=webp&s=21b08dc7f8d585f59fd81e8e1df418d9bd31f26f",
    "embed": null,
    "via": "arcticshift",
    "vias": [
     "arcticshift"
    ],
    "completeness": "partial",
-   "post_id": "1y9mqt9",
-   "subreddit": "GTA6",
+   "post_id": "1y9ptk2",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "15352575a4f1abb0",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1y9ocs3/",
+   "created": "2026-12-01T00:09:39Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1y9ocs3",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "c728a51d68fc9815",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1y9mqp4/",
+   "created": "2026-11-30T23:01:26Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 34,
+   "comments": 15,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1y9mqp4",
+   "subreddit": "GTA",
    "credibility": "unverified"
   },
   {
@@ -25244,7 +25003,7 @@
    "kind": "video",
    "project": null,
    "score": 1,
-   "comments": 0,
+   "comments": 1,
    "lang": null,
    "by_owner": false,
    "thumb": null,
@@ -25291,6 +25050,29 @@
    "credibility": "unverified"
   },
   {
+   "id": "2613bb59cc0a4bc2",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1y9l5k7/",
+   "created": "2026-11-30T21:56:23Z",
+   "kind": "video",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://external-preview.redd.it/aHkzaDE0M2ZudDRpMWdd2y1txQs8Pe3kd4xWDxNswCgdPUfswv4ECF_3k9tp.png?width=640&format=pjpg&auto=webp&s=bdbca570755d67bd4d6cfc2e17425abfffb61d2b",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1y9l5k7",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
    "id": "1faedf740b079ec0",
    "source": "reddit",
    "source_label": "r/emulation",
@@ -25314,6 +25096,75 @@
    "credibility": "unverified"
   },
   {
+   "id": "a697e3d19c105013",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1y9k5i9/",
+   "created": "2026-11-30T21:16:31Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1y9k5i9",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "3b089cb1f162eccf",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1y9jxev/",
+   "created": "2026-11-30T21:07:42Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 48,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1y9jxev",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "04660e33630da7f4",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1y9j7r8/",
+   "created": "2026-11-30T20:40:15Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 17,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1y9j7r8",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
    "id": "65c791910e41ce6e",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=6jRkIzzpwZA",
@@ -25321,7 +25172,7 @@
    "embed": "6jRkIzzpwZA",
    "source": "youtube",
    "source_label": "YouTube · The Dev Chair",
-   "created": "2026-11-30T20:49:12Z",
+   "created": "2026-11-30T20:30:41Z",
    "credibility": "unverified"
   },
   {
@@ -25484,7 +25335,7 @@
    "created": "2026-11-30T15:52:39Z",
    "kind": "discussion",
    "project": null,
-   "score": 1,
+   "score": 2,
    "comments": 1,
    "lang": null,
    "by_owner": false,
@@ -25532,7 +25383,7 @@
    "created": "2026-11-30T14:04:04Z",
    "kind": "discussion",
    "project": null,
-   "score": 14,
+   "score": 16,
    "comments": 0,
    "lang": null,
    "by_owner": false,
@@ -25582,7 +25433,7 @@
    "embed": "aLuWP_O8LuE",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-11-30T06:49:12Z",
+   "created": "2026-11-30T07:30:49Z",
    "credibility": "false"
   },
   {
@@ -25599,6 +25450,28 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "d4823019868b2427",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3MS0hqvAlgI",
+   "thumb": "https://i.ytimg.com/vi/3MS0hqvAlgI/hqdefault.jpg",
+   "embed": "3MS0hqvAlgI",
+   "source": "youtube",
+   "source_label": "YouTube · Cutter Gamer",
+   "created": "2026-11-30T02:30:49Z",
+   "credibility": "false"
+  },
+  {
+   "id": "7571125d5b61a678",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WERhn0Szm9o",
+   "thumb": "https://i.ytimg.com/vi/WERhn0Szm9o/hqdefault.jpg",
+   "embed": "WERhn0Szm9o",
+   "source": "youtube",
+   "source_label": "YouTube · ANGEL4EVA",
+   "created": "2026-11-30T02:30:49Z",
    "credibility": "unverified"
   },
   {
@@ -25697,8 +25570,8 @@
    "created": "2026-11-29T19:35:33Z",
    "kind": "discussion",
    "project": null,
-   "score": 242,
-   "comments": 34,
+   "score": 266,
+   "comments": 36,
    "lang": null,
    "by_owner": false,
    "thumb": "https://lemmy.world/pictrs/image/6708dd88-fb3b-4696-a293-dd7e8c4c43d2.jpeg",
@@ -25882,26 +25755,14 @@
    "credibility": "false"
   },
   {
-   "id": "f1381477b7cfbc21",
-   "source": "reddit",
-   "source_label": "r/pcgaming",
-   "url": "https://www.reddit.com/r/pcgaming/comments/1y8284g/",
-   "created": "2026-11-29T01:32:29Z",
-   "kind": "image",
-   "project": null,
-   "score": 1,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "full",
-   "post_id": "1y8284g",
-   "subreddit": "pcgaming",
+   "id": "5f86d34dbed6a1d0",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ufvKVWZ_0nw",
+   "thumb": "https://i.ytimg.com/vi/ufvKVWZ_0nw/hqdefault.jpg",
+   "embed": "ufvKVWZ_0nw",
+   "source": "youtube",
+   "source_label": "YouTube · Imack Studios",
+   "created": "2026-11-29T02:30:51Z",
    "credibility": "unverified"
   },
   {
@@ -26194,6 +26055,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "124de4078f393862",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=L_4BJfus8WY",
+   "thumb": "https://i.ytimg.com/vi/L_4BJfus8WY/hqdefault.jpg",
+   "embed": "L_4BJfus8WY",
+   "source": "youtube",
+   "source_label": "YouTube · Cutter Gamer",
+   "created": "2026-11-28T02:30:49Z",
+   "credibility": "false"
+  },
+  {
    "id": "1085b79913eb58cf",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -26224,17 +26096,6 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "124de4078f393862",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=L_4BJfus8WY",
-   "thumb": "https://i.ytimg.com/vi/L_4BJfus8WY/hqdefault.jpg",
-   "embed": "L_4BJfus8WY",
-   "source": "youtube",
-   "source_label": "YouTube · Cutter Gamer",
-   "created": "2026-11-27T23:49:08Z",
-   "credibility": "false"
   },
   {
    "id": "7ce5e996b1197b3f",
@@ -26544,6 +26405,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "f732b75c7a32c004",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-gHm1JGc2oA",
+   "thumb": "https://i.ytimg.com/vi/-gHm1JGc2oA/hqdefault.jpg",
+   "embed": "-gHm1JGc2oA",
+   "source": "youtube",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-11-27T02:30:49Z",
+   "credibility": "false"
+  },
+  {
    "id": "0e361819911c45b0",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -26644,6 +26516,17 @@
    "headline": "GTA 6 recomp hits 90% progress – and here's what that means"
   },
   {
+   "id": "57e4cf130d502f03",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=N7Rlo7CN2rw",
+   "thumb": "https://i.ytimg.com/vi/N7Rlo7CN2rw/hqdefault.jpg",
+   "embed": "N7Rlo7CN2rw",
+   "source": "youtube",
+   "source_label": "YouTube · Undocumented Behavior",
+   "created": "2026-11-26T02:30:53Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "6e0441a9fa5e49f6",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -26727,6 +26610,28 @@
    "credibility": "unverified"
   },
   {
+   "id": "627b52035118903b",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Z6NIBsCm83Y",
+   "thumb": "https://i.ytimg.com/vi/Z6NIBsCm83Y/hqdefault.jpg",
+   "embed": "Z6NIBsCm83Y",
+   "source": "youtube",
+   "source_label": "YouTube · SomeOrdinaryGamers",
+   "created": "2026-11-25T02:30:53Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "87a4901531d421ca",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=V19k4n4zA8k",
+   "thumb": "https://i.ytimg.com/vi/V19k4n4zA8k/hqdefault.jpg",
+   "embed": "V19k4n4zA8k",
+   "source": "youtube",
+   "source_label": "YouTube · Glitching Queen",
+   "created": "2026-11-25T02:30:53Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "aaf20736d43c592f",
    "source": "lemmy",
    "source_label": "Lemmy",
@@ -26740,39 +26645,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "c6e00522b34cabf4",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=W3ikbV7U3j0",
-   "thumb": "https://i.ytimg.com/vi/W3ikbV7U3j0/hqdefault.jpg",
-   "embed": "W3ikbV7U3j0",
-   "source": "youtube",
-   "source_label": "YouTube · Undocumented Behavior",
-   "created": "2026-11-24T23:49:10Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "a0b9d2d65b888dac",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=xgQXhFxWfvo",
-   "thumb": "https://i.ytimg.com/vi/xgQXhFxWfvo/hqdefault.jpg",
-   "embed": "xgQXhFxWfvo",
-   "source": "youtube",
-   "source_label": "YouTube · Sumit Charismatic",
-   "created": "2026-11-24T23:49:10Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "89b5e0187042f34d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ssn9gfV5ZBI",
-   "thumb": "https://i.ytimg.com/vi/ssn9gfV5ZBI/hqdefault.jpg",
-   "embed": "ssn9gfV5ZBI",
-   "source": "youtube",
-   "source_label": "YouTube ·  Hyzee AI",
-   "created": "2026-11-24T23:49:10Z",
    "credibility": "unverified"
   },
   {
@@ -26856,69 +26728,96 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "6ba962df0cbbf3a5",
-   "source": "hn",
-   "source_label": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50622638",
-   "created": "2026-11-24T02:08:09Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 404,
-   "comments": 753,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community"
-  },
-  {
-   "id": "532b5bf0358dc018",
-   "source": "hn",
-   "source_label": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50622506",
-   "created": "2026-11-24T01:53:23Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 8,
-   "comments": 2,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "3aa64834ca9a6f2d",
-   "source": "news",
-   "source_label": "notebookcheck.net",
-   "url": "https://www.notebookcheck.net/As-GTA-6-PC-port-gets-closer-to-becoming-playable-Rockstar-is-reportedly-taking-action-against-modders-and-Discord-communities.1458181.0.html",
-   "created": "2026-11-24T00:47:00Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified",
-   "headline": "As GTA 6 PC port gets closer to becoming playable, Rockstar is reportedly taking action against modders and Discord communities"
-  },
-  {
-   "id": "3939538dde5d8d29",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=GTmvDfFBKw4",
-   "thumb": "https://i.ytimg.com/vi/GTmvDfFBKw4/hqdefault.jpg",
-   "embed": "GTmvDfFBKw4",
-   "source": "youtube",
-   "source_label": "YouTube · Sumit Charismatic",
-   "created": "2026-11-23T23:49:12Z",
-   "credibility": "unverified"
   }
  ],
  "events": [
+  {
+   "kind": "readme",
+   "created": "2026-12-01T02:26:04Z",
+   "url": "https://github.com/ThatRecompDev/five-star-recomp#readme",
+   "project": "five-star-recomp",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "five-star-recomp-readme-2026-12-01T02:26:04Z"
+  },
+  {
+   "kind": "readme",
+   "created": "2026-12-01T02:26:04Z",
+   "url": "https://github.com/R0Y00/Xbox2Windows#readme",
+   "project": "xbox2windows",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "xbox2windows-readme-2026-12-01T02:26:04Z"
+  },
+  {
+   "kind": "readme",
+   "created": "2026-12-01T02:26:04Z",
+   "url": "https://github.com/brcly/TuxBox#readme",
+   "project": "tuxbox",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "tuxbox-readme-2026-12-01T02:26:04Z"
+  },
+  {
+   "kind": "commits",
+   "n": 12,
+   "areas": [
+    "gpu",
+    "vendor",
+    "loader"
+   ],
+   "created": "2026-12-01T02:18:46Z",
+   "url": "https://github.com/ubiquitarianism/leonida/commits",
+   "project": "leonida-continued",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "leonida-continued-commits-2026-12-01T02:18:46Z"
+  },
+  {
+   "kind": "commits",
+   "n": 4,
+   "areas": [
+    "gpu",
+    "vendor",
+    "shaders"
+   ],
+   "created": "2026-12-01T02:12:12Z",
+   "url": "https://github.com/brcly/TuxBox/commits",
+   "project": "tuxbox",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "tuxbox-commits-2026-12-01T02:12:12Z"
+  },
+  {
+   "kind": "commits",
+   "n": 34,
+   "areas": [
+    "docs",
+    "shaders",
+    "gpu"
+   ],
+   "created": "2026-12-01T01:25:37Z",
+   "url": "https://github.com/R0Y00/Xbox2Windows/commits",
+   "project": "xbox2windows",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "xbox2windows-commits-2026-12-01T01:25:37Z"
+  },
+  {
+   "kind": "commits",
+   "n": 12,
+   "areas": [
+    "loader",
+    "docs",
+    "gpu"
+   ],
+   "created": "2026-12-01T01:24:13Z",
+   "url": "https://github.com/ThatRecompDev/five-star-recomp/commits",
+   "project": "five-star-recomp",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "five-star-recomp-commits-2026-12-01T01:24:13Z"
+  },
   {
    "kind": "readme",
    "created": "2026-11-30T23:44:50Z",
@@ -31753,51 +31652,21 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "victory-commits-2026-11-24T09:53:38Z"
-  },
-  {
-   "kind": "commits",
-   "n": 200,
-   "areas": [
-    "other",
-    "docs",
-    "loader"
-   ],
-   "created": "2026-11-24T01:54:33Z",
-   "url": "https://github.com/LeonidaReforge/Leonida/commits",
-   "project": "leonida-reforge",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "leonida-reforge-commits-2026-11-24T01:54:33Z"
-  },
-  {
-   "kind": "commits",
-   "n": 22,
-   "areas": [
-    "gpu",
-    "shaders",
-    "loader"
-   ],
-   "created": "2026-11-24T01:09:50Z",
-   "url": "https://github.com/OnlyMoisties/GTA6-BootTest/commits",
-   "project": "gta6-boottest",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "gta6-boottest-commits-2026-11-24T01:09:50Z"
   }
  ],
  "weekly": [
   "8d31d374800a4d10",
-  "6ba962df0cbbf3a5",
   "b8e21fdd27ef55a2",
   "aaf20736d43c592f",
   "4537574eb2712ea3"
  ],
  "media": [
   "65c791910e41ce6e",
-  "c6e00522b34cabf4",
-  "a0b9d2d65b888dac",
-  "89b5e0187042f34d",
-  "3939538dde5d8d29"
+  "7571125d5b61a678",
+  "5f86d34dbed6a1d0",
+  "57e4cf130d502f03",
+  "627b52035118903b",
+  "87a4901531d421ca"
  ],
  "media_items": [
   {
@@ -31808,59 +31677,72 @@
    "embed": "6jRkIzzpwZA",
    "source": "youtube",
    "source_label": "YouTube · The Dev Chair",
-   "created": "2026-11-30T20:49:12Z",
+   "created": "2026-11-30T20:30:41Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "c6e00522b34cabf4",
+   "id": "7571125d5b61a678",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=W3ikbV7U3j0",
-   "thumb": "https://i.ytimg.com/vi/W3ikbV7U3j0/hqdefault.jpg",
-   "embed": "W3ikbV7U3j0",
+   "url": "https://www.youtube.com/watch?v=WERhn0Szm9o",
+   "thumb": "https://i.ytimg.com/vi/WERhn0Szm9o/hqdefault.jpg",
+   "embed": "WERhn0Szm9o",
+   "source": "youtube",
+   "source_label": "YouTube · ANGEL4EVA",
+   "created": "2026-11-30T02:30:49Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "5f86d34dbed6a1d0",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ufvKVWZ_0nw",
+   "thumb": "https://i.ytimg.com/vi/ufvKVWZ_0nw/hqdefault.jpg",
+   "embed": "ufvKVWZ_0nw",
+   "source": "youtube",
+   "source_label": "YouTube · Imack Studios",
+   "created": "2026-11-29T02:30:51Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "57e4cf130d502f03",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=N7Rlo7CN2rw",
+   "thumb": "https://i.ytimg.com/vi/N7Rlo7CN2rw/hqdefault.jpg",
+   "embed": "N7Rlo7CN2rw",
    "source": "youtube",
    "source_label": "YouTube · Undocumented Behavior",
-   "created": "2026-11-24T23:49:10Z",
+   "created": "2026-11-26T02:30:53Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "a0b9d2d65b888dac",
+   "id": "627b52035118903b",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=xgQXhFxWfvo",
-   "thumb": "https://i.ytimg.com/vi/xgQXhFxWfvo/hqdefault.jpg",
-   "embed": "xgQXhFxWfvo",
+   "url": "https://www.youtube.com/watch?v=Z6NIBsCm83Y",
+   "thumb": "https://i.ytimg.com/vi/Z6NIBsCm83Y/hqdefault.jpg",
+   "embed": "Z6NIBsCm83Y",
    "source": "youtube",
-   "source_label": "YouTube · Sumit Charismatic",
-   "created": "2026-11-24T23:49:10Z",
+   "source_label": "YouTube · SomeOrdinaryGamers",
+   "created": "2026-11-25T02:30:53Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "89b5e0187042f34d",
+   "id": "87a4901531d421ca",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ssn9gfV5ZBI",
-   "thumb": "https://i.ytimg.com/vi/ssn9gfV5ZBI/hqdefault.jpg",
-   "embed": "ssn9gfV5ZBI",
+   "url": "https://www.youtube.com/watch?v=V19k4n4zA8k",
+   "thumb": "https://i.ytimg.com/vi/V19k4n4zA8k/hqdefault.jpg",
+   "embed": "V19k4n4zA8k",
    "source": "youtube",
-   "source_label": "YouTube ·  Hyzee AI",
-   "created": "2026-11-24T23:49:10Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "3939538dde5d8d29",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=GTmvDfFBKw4",
-   "thumb": "https://i.ytimg.com/vi/GTmvDfFBKw4/hqdefault.jpg",
-   "embed": "GTmvDfFBKw4",
-   "source": "youtube",
-   "source_label": "YouTube · Sumit Charismatic",
-   "created": "2026-11-23T23:49:12Z",
+   "source_label": "YouTube · Glitching Queen",
+   "created": "2026-11-25T02:30:53Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -31883,8 +31765,7 @@
   "48942c3fb4dbb93c",
   "6e318717bdb5dd0c",
   "29e0a85c43ea1473",
-  "a3abebc291e9f02c",
-  "3aa64834ca9a6f2d"
+  "a3abebc291e9f02c"
  ],
  "external": [
   {
@@ -32808,7 +32689,7 @@
  ],
  "scam": {
   "networks": 7,
-  "copies": 205
+  "copies": 206
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -33090,7 +32971,15 @@
   },
   {
    "code": "hoax",
+   "item": "669728caa949c6ad"
+  },
+  {
+   "code": "hoax",
    "item": "7db364a74439d9ea"
+  },
+  {
+   "code": "hoax",
+   "item": "d4823019868b2427"
   },
   {
    "code": "hoax",
@@ -33107,6 +32996,10 @@
   {
    "code": "hoax",
    "item": "a6cd3381a25797c5"
+  },
+  {
+   "code": "hoax",
+   "item": "f732b75c7a32c004"
   },
   {
    "code": "gta_notice",
@@ -33135,7 +33028,7 @@
   },
   {
    "code": "dropped",
-   "n": 54
+   "n": 56
   }
  ],
  "trackers": [
@@ -33166,7 +33059,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-11-30T22:15:02.650Z",
+   "updated": "2026-12-01T02:03:40.758Z",
    "phases": {
     "victory": 4,
     "tuxbox": 2,
@@ -33181,19 +33074,19 @@
    "name": "mtwildwood GTA 6 PC",
    "url": "https://gta.mtwildwood.net/es/gta-6-pc/",
    "ok": true,
-   "updated": "2026-11-30T23:45:15Z",
+   "updated": "2026-12-01T02:12:58Z",
    "phases": {}
   }
  ],
  "dmca": {
   "hits": {},
-  "scanned": 429
+  "scanned": 165
  },
  "max_reached": 5,
  "stats": {
-  "dropped_legal": 54,
-  "dropped_spoiler": 7,
-  "http_calls": 585
+  "dropped_legal": 56,
+  "dropped_spoiler": 10,
+  "http_calls": 660
  },
  "phase_changes": [
   {
@@ -33402,8 +33295,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-11-30T23:01:34Z",
-  "lag_h": 0.7,
+  "newest": "2026-12-01T01:16:56Z",
+  "lag_h": 1.2,
   "stale": false
  }
 }
