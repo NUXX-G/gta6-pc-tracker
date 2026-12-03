@@ -529,6 +529,8 @@ forks:
   label: '{parent} fork · {letter}'
   checked: Checked on
   no_link: No link to the repository, by editorial choice.
+  no_link_short: No link (anonymous fork)
+  status: 'anonymous · {date}'
   how: How it works
   tech: Technical detail
   req: Requirements

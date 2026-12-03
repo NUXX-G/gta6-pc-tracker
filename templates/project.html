@@ -30,6 +30,8 @@
       {% elif not p.private %}
       <a class="btn" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project.repo_btn }} ↗</a>
       <code class="sheet__repo">{{ p.repo }}</code>
+      {% elif p.anonymous %}
+      <span class="badge badge--muted">{{ T.forks.no_link }}</span> <span class="muted">{{ T.forks.checked }} {{ p.checked }}</span>
       {% else %}
       <span class="badge badge--muted">{{ T.project.no_repo }}</span>
       {% if p.url %}<a class="btn btn--ghost" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project.source_btn }} ↗</a>{% endif %}
@@ -53,7 +55,7 @@
     <p class="muted">{{ T.forks.on_project_lead }}</p>
     <ul class="forks-mini__list">
       {% for f in own_forks %}
-      <li><a href="{{ site.base }}{{ path_for(lang, 'home') }}#fork-{{ f.id }}">{{ f.label }}</a> <span class="muted">· {{ f.phase_label }} · {{ f.score|round|int }} %</span><br><small>{{ f.note }}</small></li>
+      <li><a href="{{ site.base }}{{ path_for(lang, 'project', f.slug) }}">{{ f.name }}</a> <span class="muted">· {{ f.phase_label }} · {{ f.score|round|int }} %</span><br><small>{{ f.phase_note }}</small></li>
       {% endfor %}
     </ul>
   </section>

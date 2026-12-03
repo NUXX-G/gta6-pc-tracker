@@ -210,28 +210,58 @@ def project_view(T: dict[str, Any], lang: str, p: dict[str, Any], now: datetime)
 
 
 def fork_view(T: dict[str, Any], lang: str, f: dict[str, Any]) -> dict[str, Any]:
-    """An anonymous fork of a taken-down project (config/forks.yml): never a name, owner or URL."""
+    """An anonymous fork of a taken-down project (config/forks.yml), shaped like project_view so every template
+    treats it as a normal project. It never carries a name, owner or URL of the real repository."""
     from analyze import score_for
 
     phase = {"level": int(f["phase"]["level"]), "partial": bool(f["phase"].get("partial"))}
     kind = f.get("kind", "layer")
+    all_cfg = {x["slug"]: x for x in config("projects")["projects"]}
+    good = [{"text": s[lang], "evidence": None, "manual": True} for s in f.get("strengths", [])]
+    bad = [{"text": s[lang], "evidence": None, "manual": True} for s in f.get("weaknesses", [])]
+    note = f["phase"].get(f"note_{lang}", "")
+    parent = f.get("parent")
     return {
-        "id": f["id"],
-        "parent": f.get("parent"),
-        "label": fmt(T["forks"]["label"], parent=f["parent_name"], letter=f["letter"]),
+        "slug": "fork-" + f["id"],
+        "name": fmt(T["forks"]["label"], parent=f["parent_name"], letter=f["letter"]),
+        "anonymous": True,
+        "private": True,
+        "removed": False,
+        "parent": parent,
+        "checked": f.get("checked", ""),
+        "status": "anon",
+        "status_label": fmt(T["forks"]["status"], date=f.get("checked", "")),
         "kind": kind,
         "kind_label": T["approach"].get(kind, kind),
-        "checked": f.get("checked", ""),
-        "phase": phase,
-        "score": score_for(phase["level"], phase["partial"]),
-        "phase_label": phase_short(T, phase),
-        "phase_name": phase_name(T, phase["level"]),
-        "note": f["phase"].get(f"note_{lang}", ""),
+        "based_on_view": [{"slug": parent, "name": all_cfg[parent]["name"]}] if parent in all_cfg else [],
+        "article": [],
+        "link": None,
+        "url": None,
+        "repo": "",
+        "goal": note,
         "approach": f.get(f"approach_{lang}", ""),
         "technical": f.get(f"technical_{lang}", ""),
         "requirements": f.get(f"requirements_{lang}", ""),
-        "good": [s[lang] for s in f.get("strengths", [])],
-        "bad": [s[lang] for s in f.get("weaknesses", [])],
+        "phase": phase,
+        "score": score_for(phase["level"], phase["partial"]),
+        "phase_note": note,
+        "phase_label": phase_short(T, phase),
+        "phase_name": phase_name(T, phase["level"]),
+        "phase_tech": phase_tech(T, phase["level"]),
+        "now_line": note,
+        "good": good,
+        "bad": bad,
+        "best": (good or [None])[0],
+        "worst": (bad or [None])[0],
+        "gpu_ok": [],
+        "gh": {},
+        "trackers": [],
+        "claims_view": [],
+        "estimates": [],
+        "estimates_view": [],
+        "rows_view": [],
+        "notice_url": None,
+        "priority": 50,
     }
 
 

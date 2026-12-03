@@ -99,20 +99,11 @@
       </details>
       <p class="pcard__links">
         <a class="pcard__more" href="{{ site.base }}{{ path_for(lang, 'project', p.slug) }}">{{ T.project_card.full }} <span aria-hidden="true">→</span></a>
-        {% if not p.private %}<a class="pcard__repo" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project_card.repo }} ↗<span class="sr-only"> {{ p.repo }}</span></a>{% else %}<span class="pcard__repo muted">{{ T.project_card.private }}</span>{% endif %}
+        {% if not p.private %}<a class="pcard__repo" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project_card.repo }} ↗<span class="sr-only"> {{ p.repo }}</span></a>{% elif p.anonymous %}<span class="pcard__repo muted">{{ T.forks.no_link_short }}</span>{% else %}<span class="pcard__repo muted">{{ T.project_card.private }}</span>{% endif %}
       </p>
     </li>
     {% endfor %}
   </ol>
-  {% if forks %}
-  <div id="forks" class="forks">
-    <h3 class="h-sub">{{ T.forks.title }} <span class="count">{{ forks|length }}</span></h3>
-    <p class="section__lead">{{ T.forks.lead }}</p>
-    <ol class="projects">
-      {% for f in forks %}{{ m.fork_card(f, T) }}{% endfor %}
-    </ol>
-  </div>
-  {% endif %}
   {% if removed_projects %}
   <div id="removed" class="removed">
     <h3 class="h-sub">{{ T.sections.removed }} <span class="count">{{ removed_projects|length }}</span></h3>

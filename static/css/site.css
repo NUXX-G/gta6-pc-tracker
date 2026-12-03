@@ -166,6 +166,8 @@ code { font-family: var(--font-mono); font-size: var(--fs-1); overflow-wrap: any
 .badge--stale, .badge--gpu-issues, .badge--row-partial, .badge--est { color: var(--warn); }
 .badge--missing, .badge--unknown, .badge--gpu-untested, .badge--muted { color: var(--gone); }
 .badge--dmca, .badge--bad, .badge--row-no { color: var(--bad); }
+.badge--anon { color: var(--violet); }
+.pcard--anon { border-left: 3px solid color-mix(in srgb, var(--violet) 70%, var(--line)); }
 .chip { display: inline-block; font-size: var(--fs-1); padding: 2px 8px; margin: 0 4px 4px 0; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); }
 .tag { display: inline-block; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.08em; padding: 1px 6px; border-radius: 4px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); vertical-align: middle; }
 .new-badge { display: inline-block; margin-left: var(--s-2); font: 800 0.6875rem/1 var(--font); letter-spacing: 0.1em; color: #15181d; background: var(--cyan); padding: 3px 6px; border-radius: 4px; box-shadow: var(--glow-cyan); vertical-align: middle; }

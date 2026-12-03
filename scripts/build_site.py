@@ -288,15 +288,15 @@ def view_model(
     data_projects = [p for p in data["projects"] if p["slug"] in tracked]
     names = {p["slug"]: p["name"] for p in data_projects}
     projects = [project_view(T, lang, p, now) for p in data_projects]
-    live = [p for p in projects if not p["removed"]]
+    forks = [fork_view(T, lang, f) for f in (config("forks") or {}).get("forks", [])]
+    # Anonymous forks rank alongside the tracked projects, exactly like them (ties: tracked first).
+    live = sorted(
+        [p for p in projects if not p["removed"]] + forks,
+        key=lambda p: (-p["score"], bool(p.get("anonymous")), p["name"] if p.get("anonymous") else ""),
+    )
     removed = [p for p in projects if p["removed"]]
     leader = live[0] if live else None
-    forks = sorted(
-        (fork_view(T, lang, f) for f in (config("forks") or {}).get("forks", [])),
-        key=lambda f: (-f["score"], f["label"]),
-    )
-    # The page's answer and "max phase" use the furthest public progress, anonymous forks included.
-    furthest = max([x for x in [leader, forks[0] if forks else None] if x], key=lambda x: x["score"], default=None)
+    furthest = leader
     items_by_id = {i["id"]: i for i in data["items"]}
 
     entries = [_entry(T, e, names, now, True) for e in data["events"]]
@@ -323,7 +323,7 @@ def view_model(
     from analyze import reached_level
 
     for level in range(2, 8):
-        reached = [p for p in projects if reached_level(p["phase"]) >= level]
+        reached = [p for p in live if reached_level(p["phase"]) >= level]
         if reached:
             milestones.append(
                 {
@@ -791,7 +791,7 @@ def build(
         )
         if lang == "es":
             pages.append({"alt": alternates("home"), "priority": "1.0"})
-        for p in vm["projects"]:
+        for p in vm["projects"] + vm["forks"]:
             title = fmt(T["meta"]["project_title"], name=p["name"])
             desc = fmt(T["meta"]["project_description"], name=p["name"], phase=p["phase_label"])
             url = s["origin"] + s["base"] + path_for(lang, "project", p["slug"])
