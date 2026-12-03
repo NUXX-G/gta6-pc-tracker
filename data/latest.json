@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:23:49Z",
+ "generated": "2026-12-03T15:31:07Z",
  "offline": false,
  "projects": [
   {
@@ -20,12 +20,12 @@
     "exists": true,
     "http_status": 200,
     "full_name": "xcl-dev/xcl",
-    "stars": 9076,
+    "stars": 9077,
     "forks": 1242,
-    "open_issues": 1838,
+    "open_issues": 1839,
     "language": "Rust",
     "license": "GPL-3.0",
-    "pushed_at": "2026-12-03T15:19:42Z",
+    "pushed_at": "2026-12-03T15:30:56Z",
     "created_at": "2026-11-20T20:03:21Z",
     "is_fork": false,
     "default_branch": "main",
@@ -1859,7 +1859,7 @@
     "commits_24h": 64,
     "commits_7d": 926,
     "commits_sampled": 200,
-    "prs_open": 1475,
+    "prs_open": 1476,
     "prs_merged_24h": 15,
     "problem_issues": [
      {
@@ -1939,20 +1939,6 @@
        "nvidia",
        "wave64"
       ]
-     },
-     {
-      "number": 3011,
-      "url": "https://github.com/xcl-dev/xcl/issues/3011",
-      "keywords": [
-       "nvidia"
-      ]
-     },
-     {
-      "number": 3772,
-      "url": "https://github.com/xcl-dev/xcl/issues/3772",
-      "keywords": [
-       "nvidia"
-      ]
      }
     ],
     "releases": [],
@@ -2009,7 +1995,7 @@
    "signals_bad": [
     {
      "code": "crash_issues",
-     "n": 12,
+     "n": 10,
      "evidence": "https://github.com/xcl-dev/xcl/issues"
     }
    ],
@@ -2032,7 +2018,7 @@
      "models": [],
      "evidence": null,
      "known_issue": true,
-     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3772"
+     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/42"
     },
     "amd": {
      "status": "ok_with_issues",
@@ -2041,7 +2027,7 @@
      ],
      "evidence": "https://github.com/xcl-dev/xcl",
      "known_issue": true,
-     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3011"
+     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/42"
     },
     "intel": {
      "status": "untested",
@@ -2240,17 +2226,39 @@
     "full_name": "R0Y00/Xbox2Windows",
     "stars": 2095,
     "forks": 241,
-    "open_issues": 241,
+    "open_issues": 239,
     "language": "Python",
     "license": "MIT",
-    "pushed_at": "2026-12-03T15:18:23Z",
+    "pushed_at": "2026-12-03T15:29:11Z",
     "created_at": "2026-11-20T17:43:52Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 126,
-    "last_commit": "2026-12-03T15:18:22Z",
+    "last_commit": "2026-12-03T15:29:10Z",
     "commits": [
+     {
+      "sha": "d5271c96b8",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/d5271c96b80a1cbd9028b11a5d4074c8c9ba9167",
+      "date": "2026-12-03T15:29:10Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "cdf80d5247",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/cdf80d5247812c404d19977592b1f9cbcee121d2",
+      "date": "2026-12-03T15:24:15Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "loader",
+       "perf",
+       "docs"
+      ]
+     },
      {
       "sha": "2c852a2f43",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/2c852a2f43cfc654c82f83598ee00e5be68f9b05",
@@ -4055,28 +4063,12 @@
       "areas": [
        "shaders"
       ]
-     },
-     {
-      "sha": "6dade96dfe",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/6dade96dfecf127d16abace9eab8a65d69b37415",
-      "date": "2026-12-02T01:50:15Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "0e5fa4d65a",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/0e5fa4d65a4c9c78cca1b263a9459001f49f76b4",
-      "date": "2026-12-02T01:50:05Z",
-      "areas": [
-       "shaders"
-      ]
      }
     ],
-    "commits_24h": 122,
-    "commits_7d": 1400,
+    "commits_24h": 124,
+    "commits_7d": 1402,
     "commits_sampled": 200,
-    "prs_open": 108,
+    "prs_open": 106,
     "prs_merged_24h": 48,
     "problem_issues": [
      {
@@ -4130,29 +4122,29 @@
    },
    "score": 47.5,
    "areas_24h": {
-    "shaders": 74,
-    "gpu": 50,
-    "docs": 47,
-    "loader": 43,
-    "audio": 21,
-    "perf": 14,
-    "vendor": 13,
+    "shaders": 71,
+    "gpu": 51,
+    "docs": 43,
+    "loader": 42,
+    "audio": 20,
+    "perf": 15,
+    "vendor": 12,
     "other": 8,
-    "input": 7
+    "input": 6
    },
    "areas_7d": {
-    "shaders": 124,
-    "gpu": 75,
-    "docs": 64,
-    "loader": 61,
+    "shaders": 123,
+    "gpu": 77,
+    "docs": 66,
+    "loader": 63,
     "audio": 26,
-    "perf": 21,
+    "perf": 22,
     "other": 20,
     "vendor": 18,
     "input": 12
    },
-   "commits_24h": 122,
-   "commits_7d": 1400,
+   "commits_24h": 124,
+   "commits_7d": 1402,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -12976,7 +12968,7 @@
    "signals_bad": [
     {
      "code": "dmca",
-     "evidence": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md"
+     "evidence": null
     }
    ],
    "trackers": [
@@ -13063,7 +13055,7 @@
    "signals_bad": [
     {
      "code": "dmca",
-     "evidence": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md"
+     "evidence": null
     }
    ],
    "trackers": [],
@@ -13470,6 +13462,46 @@
  ],
  "items": [
   {
+   "id": "3317662881c20bf9",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1ybwxof/",
+   "created": "2026-12-03T15:31:07Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1ybwxof",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "b787a145542a8369",
+   "source": "news",
+   "source_label": "vandal.elespanol.com",
+   "url": "https://vandal.elespanol.com/noticia/2026337016/gta-6-tendra-un-lanzamiento-comercial-en-pc-confirma-taketwo/",
+   "created": "2026-12-03T15:30:00Z",
+   "kind": "news",
+   "project": null,
+   "score": null,
+   "comments": null,
+   "lang": "es",
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "community",
+   "headline": "GTA 6 tendrá un 'lanzamiento comercial' en PC: lo acaba de confirmar Take-Two"
+  },
+  {
    "id": "bd4b3fd6314b7cf4",
    "source": "reddit",
    "source_label": "r/GTA",
@@ -13539,7 +13571,7 @@
    "created": "2026-12-03T14:56:10Z",
    "kind": "discussion",
    "project": null,
-   "score": 5,
+   "score": 8,
    "comments": 1,
    "lang": null,
    "by_owner": false,
@@ -13610,29 +13642,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "d2d730182a4baf82",
-   "source": "reddit",
-   "source_label": "r/GTA6",
-   "url": "https://www.reddit.com/r/GTA6/comments/1ybuune/",
-   "created": "2026-12-03T14:02:47Z",
-   "kind": "image",
-   "project": null,
-   "score": 1,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://preview.redd.it/czc3opa5fc5i1.png?width=140&height=78&auto=webp&s=d2aabc8dbd9260788d0605ab9969b6e30502f9f7",
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1ybuune",
-   "subreddit": "GTA6",
-   "credibility": "unverified"
-  },
-  {
    "id": "b9621a646730b5e6",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -13662,29 +13671,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "465848ac008b8801",
-   "source": "reddit",
-   "source_label": "r/GTA6",
-   "url": "https://www.reddit.com/r/GTA6/comments/1ybtu0y/",
-   "created": "2026-12-03T13:16:36Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1ybtu0y",
-   "subreddit": "GTA6",
    "credibility": "unverified"
   },
   {
@@ -13823,23 +13809,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "b787a145542a8369",
-   "source": "news",
-   "source_label": "vandal.elespanol.com",
-   "url": "https://vandal.elespanol.com/noticia/2026337016/gta-6-tendra-un-lanzamiento-comercial-en-pc-confirma-taketwo/",
-   "created": "2026-12-03T10:42:00Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "es",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "GTA 6 tendrá un 'lanzamiento comercial' en PC, confirma Take-Two"
-  },
-  {
    "id": "ecc931b91a056dfe",
    "source": "reddit",
    "source_label": "r/GTA",
@@ -13926,29 +13895,6 @@
    "thumb": "https://files.mastodon.social/media_attachments/files/117/721/423/522/069/093/small/c0a16ce9318b5e8a.webp",
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "7438a284f70c1111",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1ybk9kz/",
-   "created": "2026-12-03T04:07:40Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1ybk9kz",
-   "subreddit": "GTA",
-   "credibility": "false"
   },
   {
    "id": "bce88b8759687409",
@@ -14062,7 +14008,7 @@
    "created": "2026-12-03T01:08:28Z",
    "kind": "discussion",
    "project": null,
-   "score": 1112,
+   "score": 1117,
    "comments": 3,
    "lang": null,
    "by_owner": false,
@@ -14152,17 +14098,6 @@
    "headline": "No es la vida real, es GTA 6: así retrata Leonida un fotógrafo profesional gracias a exprimir el modo foto"
   },
   {
-   "id": "fd91a9c716ff1b50",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=1QiiZoe-Vgo",
-   "thumb": "https://i.ytimg.com/vi/1QiiZoe-Vgo/hqdefault.jpg",
-   "embed": "1QiiZoe-Vgo",
-   "source": "youtube",
-   "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T19:27:16Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "2bdf90d6e1b6640d",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -14177,6 +14112,17 @@
    "thumb": null,
    "embed": null,
    "credibility": "false"
+  },
+  {
+   "id": "fd91a9c716ff1b50",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1QiiZoe-Vgo",
+   "thumb": "https://i.ytimg.com/vi/1QiiZoe-Vgo/hqdefault.jpg",
+   "embed": "1QiiZoe-Vgo",
+   "source": "youtube",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-02T18:35:24Z",
+   "credibility": "unverified"
   },
   {
    "id": "acea32c2bc9fb9da",
@@ -14212,17 +14158,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "ba54353a459b6190",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=xrELM1v867c",
-   "thumb": "https://i.ytimg.com/vi/xrELM1v867c/hqdefault.jpg",
-   "embed": "xrELM1v867c",
-   "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-02T16:27:22Z",
-   "credibility": "false"
-  },
-  {
    "id": "921dd0092091499d",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -14239,14 +14174,36 @@
    "credibility": "unverified"
   },
   {
-   "id": "1983c5020ff5e6a2",
+   "id": "ba54353a459b6190",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=I55jWdntWpw",
-   "thumb": "https://i.ytimg.com/vi/I55jWdntWpw/hqdefault.jpg",
-   "embed": "I55jWdntWpw",
+   "url": "https://www.youtube.com/watch?v=xrELM1v867c",
+   "thumb": "https://i.ytimg.com/vi/xrELM1v867c/hqdefault.jpg",
+   "embed": "xrELM1v867c",
    "source": "youtube",
-   "source_label": "YouTube · Blackset Gaming",
-   "created": "2026-12-02T15:27:16Z",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-12-02T15:35:30Z",
+   "credibility": "false"
+  },
+  {
+   "id": "d3dc45634dde5db2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=AxT4I4tuq6o",
+   "thumb": "https://i.ytimg.com/vi/AxT4I4tuq6o/hqdefault.jpg",
+   "embed": "AxT4I4tuq6o",
+   "source": "youtube",
+   "source_label": "YouTube · Cutter Gamer",
+   "created": "2026-12-02T15:35:24Z",
+   "credibility": "false"
+  },
+  {
+   "id": "e180524fa6a7e698",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
+   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
+   "embed": "XFmJHHy7rlY",
+   "source": "youtube",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-02T15:35:18Z",
    "credibility": "unverified"
   },
   {
@@ -14417,6 +14374,39 @@
    "embed": null,
    "credibility": "false",
    "headline": "GTA 6’s \"best\" PC port hits setback, as developer shares hilarious insight"
+  },
+  {
+   "id": "36c0faf6dd360362",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=LxbP9cTBBOw",
+   "thumb": "https://i.ytimg.com/vi/LxbP9cTBBOw/hqdefault.jpg",
+   "embed": "LxbP9cTBBOw",
+   "source": "youtube",
+   "source_label": "YouTube · Cutter Gamer",
+   "created": "2026-12-01T15:35:32Z",
+   "credibility": "false"
+  },
+  {
+   "id": "97f8f5cd52845f78",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fEB7ND7tk4c",
+   "thumb": "https://i.ytimg.com/vi/fEB7ND7tk4c/hqdefault.jpg",
+   "embed": "fEB7ND7tk4c",
+   "source": "youtube",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-12-01T15:35:28Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "eee0c28db76dbb8e",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
+   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
+   "embed": "7EEhrmG7HOY",
+   "source": "youtube",
+   "source_label": "YouTube · LMGClips",
+   "created": "2026-12-01T15:35:22Z",
+   "credibility": "unverified"
   },
   {
    "id": "550fc483f28c750a",
@@ -14597,6 +14587,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "d4823019868b2427",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3MS0hqvAlgI",
+   "thumb": "https://i.ytimg.com/vi/3MS0hqvAlgI/hqdefault.jpg",
+   "embed": "3MS0hqvAlgI",
+   "source": "youtube",
+   "source_label": "YouTube · Cutter Gamer",
+   "created": "2026-11-30T15:35:30Z",
+   "credibility": "false"
+  },
+  {
    "id": "7db364a74439d9ea",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=aLuWP_O8LuE",
@@ -14604,7 +14605,7 @@
    "embed": "aLuWP_O8LuE",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-11-30T15:27:22Z",
+   "created": "2026-11-30T15:35:28Z",
    "credibility": "false"
   },
   {
@@ -14834,6 +14835,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "548608f764774339",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VLhnTv59Xhk",
+   "thumb": "https://i.ytimg.com/vi/VLhnTv59Xhk/hqdefault.jpg",
+   "embed": "VLhnTv59Xhk",
+   "source": "youtube",
+   "source_label": "YouTube · Jokamutta",
+   "created": "2026-11-29T15:35:32Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "753d734a6e9952be",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -14978,6 +14990,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "124de4078f393862",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=L_4BJfus8WY",
+   "thumb": "https://i.ytimg.com/vi/L_4BJfus8WY/hqdefault.jpg",
+   "embed": "L_4BJfus8WY",
+   "source": "youtube",
+   "source_label": "YouTube · Cutter Gamer",
+   "created": "2026-11-28T15:35:30Z",
+   "credibility": "false"
+  },
+  {
    "id": "54063dc2b8ee28fc",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -15025,17 +15048,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "9175f396969254b9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XQXeT9cPU1k",
-   "thumb": "https://i.ytimg.com/vi/XQXeT9cPU1k/hqdefault.jpg",
-   "embed": "XQXeT9cPU1k",
-   "source": "youtube",
-   "source_label": "YouTube · Stack Future",
-   "created": "2026-11-27T15:27:22Z",
    "credibility": "unverified"
   },
   {
@@ -15173,6 +15185,21 @@
   }
  ],
  "events": [
+  {
+   "kind": "commits",
+   "n": 2,
+   "areas": [
+    "gpu",
+    "loader",
+    "docs"
+   ],
+   "created": "2026-12-03T15:29:10Z",
+   "url": "https://github.com/R0Y00/Xbox2Windows/commits",
+   "project": "xbox2windows",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "xbox2windows-commits-2026-12-03T15:29:10Z"
+  },
   {
    "kind": "commits",
    "n": 1,
@@ -18238,8 +18265,10 @@
  ],
  "media": [
   "fd91a9c716ff1b50",
-  "1983c5020ff5e6a2",
-  "9175f396969254b9"
+  "e180524fa6a7e698",
+  "97f8f5cd52845f78",
+  "eee0c28db76dbb8e",
+  "548608f764774339"
  ],
  "media_items": [
   {
@@ -18250,42 +18279,68 @@
    "embed": "1QiiZoe-Vgo",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T19:27:16Z",
+   "created": "2026-12-02T18:35:24Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "1983c5020ff5e6a2",
+   "id": "e180524fa6a7e698",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=I55jWdntWpw",
-   "thumb": "https://i.ytimg.com/vi/I55jWdntWpw/hqdefault.jpg",
-   "embed": "I55jWdntWpw",
+   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
+   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
+   "embed": "XFmJHHy7rlY",
    "source": "youtube",
-   "source_label": "YouTube · Blackset Gaming",
-   "created": "2026-12-02T15:27:16Z",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-02T15:35:18Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "9175f396969254b9",
+   "id": "97f8f5cd52845f78",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XQXeT9cPU1k",
-   "thumb": "https://i.ytimg.com/vi/XQXeT9cPU1k/hqdefault.jpg",
-   "embed": "XQXeT9cPU1k",
+   "url": "https://www.youtube.com/watch?v=fEB7ND7tk4c",
+   "thumb": "https://i.ytimg.com/vi/fEB7ND7tk4c/hqdefault.jpg",
+   "embed": "fEB7ND7tk4c",
    "source": "youtube",
-   "source_label": "YouTube · Stack Future",
-   "created": "2026-11-27T15:27:22Z",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-12-01T15:35:28Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "eee0c28db76dbb8e",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
+   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
+   "embed": "7EEhrmG7HOY",
+   "source": "youtube",
+   "source_label": "YouTube · LMGClips",
+   "created": "2026-12-01T15:35:22Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "548608f764774339",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VLhnTv59Xhk",
+   "thumb": "https://i.ytimg.com/vi/VLhnTv59Xhk/hqdefault.jpg",
+   "embed": "VLhnTv59Xhk",
+   "source": "youtube",
+   "source_label": "YouTube · Jokamutta",
+   "created": "2026-11-29T15:35:32Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   }
  ],
  "press": [
+  "b787a145542a8369",
   "9aeba70503db7450",
   "c71ef5a5089f4362",
-  "b787a145542a8369",
   "1b375850e95c2df3",
   "cd86c6e7a241fa13",
   "34d77b8d470cbcc9",
@@ -19379,18 +19434,6 @@
   },
   {
    "code": "clone",
-   "repo": "kleZ799/clipmint",
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "Androtim/MiniVI",
    "reasons": [
     {
@@ -19466,10 +19509,6 @@
   },
   {
    "code": "hoax",
-   "item": "7438a284f70c1111"
-  },
-  {
-   "code": "hoax",
    "item": "95ff91029e0df822"
   },
   {
@@ -19482,19 +19521,23 @@
   },
   {
    "code": "hoax",
+   "item": "d3dc45634dde5db2"
+  },
+  {
+   "code": "hoax",
    "item": "a84b43bb906b4336"
   },
   {
    "code": "hoax",
+   "item": "36c0faf6dd360362"
+  },
+  {
+   "code": "hoax",
+   "item": "d4823019868b2427"
+  },
+  {
+   "code": "hoax",
    "item": "7db364a74439d9ea"
-  },
-  {
-   "code": "hoax",
-   "item": "98b9062e3df612b6"
-  },
-  {
-   "code": "hoax",
-   "item": "8c9c53744e68edfd"
   },
   {
    "code": "gta_notice",
@@ -19590,7 +19633,7 @@
  "stats": {
   "dropped_legal": 54,
   "dropped_spoiler": 12,
-  "http_calls": 371
+  "http_calls": 373
  },
  "phase_changes": [
   {
@@ -19811,8 +19854,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-03T15:24:23Z",
-  "lag_h": -0.0,
+  "newest": "2026-12-03T15:31:07Z",
+  "lag_h": 0.0,
   "stale": false
  }
 }
