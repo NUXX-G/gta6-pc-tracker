@@ -1,55 +1,34 @@
 {
- "generated": "2026-12-03T15:39:06Z",
+ "generated": "2026-12-03T16:02:57Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 8285,
+   "stars": 8288,
    "created_at": "2026-11-21T23:16:41Z",
    "pushed_at": "2026-12-03T15:00:45Z",
    "age_days": 11,
    "language": "JavaScript",
-   "size_kb": 7595,
+   "size_kb": 7604,
    "has_code": true,
    "commits": 453,
    "first_seen": "2026-11-24T13:01:19Z",
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.026
-  },
-  {
-   "full_name": "readmet3xt-lab/foxhound",
-   "url": "https://github.com/readmet3xt-lab/foxhound",
-   "stars": 3358,
-   "created_at": "2026-11-26T21:26:45Z",
-   "pushed_at": "2026-12-03T14:23:00Z",
-   "age_days": 6,
-   "language": "Rust",
-   "size_kb": 46763,
-   "has_code": true,
-   "commits": 595,
-   "first_seen": "2026-12-01T21:26:08Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.047
+   "similarity": 0.029
   },
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
    "stars": 1598,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-03T15:40:04Z",
+   "pushed_at": "2026-12-03T16:03:38Z",
    "age_days": 10,
    "language": "Rust",
-   "size_kb": 30288,
+   "size_kb": 34557,
    "has_code": true,
-   "commits": 3572,
+   "commits": 3573,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -63,14 +42,14 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 1085,
+   "stars": 1095,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-03T14:20:09Z",
+   "pushed_at": "2026-12-03T15:48:46Z",
    "age_days": 8,
    "language": "C#",
    "size_kb": 4805,
    "has_code": true,
-   "commits": 226,
+   "commits": 227,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -79,12 +58,12 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.034
+   "similarity": 0.041
   },
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1018,
+   "stars": 1019,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-02T23:40:09Z",
    "age_days": 11,
@@ -123,12 +102,29 @@
      "code": "password"
     }
    ],
+   "similarity": 0.059
+  },
+  {
+   "full_name": "VectorAdvisor/Grand-Version-6-Pc-Edition",
+   "url": "https://github.com/VectorAdvisor/Grand-Version-6-Pc-Edition",
+   "stars": 428,
+   "created_at": "2026-10-15T02:08:47Z",
+   "pushed_at": "2026-12-03T15:02:41Z",
+   "age_days": 49,
+   "language": "Python",
+   "size_kb": 9,
+   "has_code": false,
+   "commits": 3,
+   "first_seen": "2026-12-03T15:32:55Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
    "similarity": 0.035
   },
   {
    "full_name": "tyr0nsur/Darner",
    "url": "https://github.com/tyr0nsur/Darner",
-   "stars": 425,
+   "stars": 428,
    "created_at": "2026-11-25T00:06:55Z",
    "pushed_at": "2026-12-03T07:40:07Z",
    "age_days": 8,
@@ -144,7 +140,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.044
+   "similarity": 0.094
   },
   {
    "full_name": "PlutonusDev/OpenEra",
@@ -168,26 +164,9 @@
    "similarity": 0.077
   },
   {
-   "full_name": "VectorAdvisor/Grand-Version-6-Pc-Edition",
-   "url": "https://github.com/VectorAdvisor/Grand-Version-6-Pc-Edition",
-   "stars": 227,
-   "created_at": "2026-10-15T02:08:47Z",
-   "pushed_at": "2026-12-03T15:02:41Z",
-   "age_days": 49,
-   "language": "Python",
-   "size_kb": 0,
-   "has_code": false,
-   "commits": 3,
-   "first_seen": "2026-12-03T15:32:55Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.024
-  },
-  {
    "full_name": "0xjohnnydev/macbox-gdk",
    "url": "https://github.com/0xjohnnydev/macbox-gdk",
-   "stars": 202,
+   "stars": 204,
    "created_at": "2026-12-01T21:10:33Z",
    "pushed_at": "2026-12-03T13:18:57Z",
    "age_days": 1,
@@ -199,17 +178,17 @@
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.039
+   "similarity": 0.046
   },
   {
    "full_name": "ranveersoni98/Xenora",
    "url": "https://github.com/ranveersoni98/Xenora",
    "stars": 198,
    "created_at": "2026-11-22T03:52:19Z",
-   "pushed_at": "2026-12-03T15:34:37Z",
+   "pushed_at": "2026-12-03T16:01:58Z",
    "age_days": 11,
    "language": "Rust",
-   "size_kb": 25360,
+   "size_kb": 27148,
    "has_code": true,
    "commits": 7425,
    "first_seen": "2026-11-25T16:12:59Z",
@@ -233,7 +212,7 @@
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.059
+   "similarity": 0.169
   },
   {
    "full_name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
@@ -254,40 +233,19 @@
      "code": "blocklist"
     }
    ],
-   "similarity": 0.045
-  },
-  {
-   "full_name": "ToLIManl/VIctory-Hydra",
-   "url": "https://github.com/ToLIManl/VIctory-Hydra",
-   "stars": 151,
-   "created_at": "2026-11-27T12:19:26Z",
-   "pushed_at": "2026-12-03T01:49:20Z",
-   "age_days": 6,
-   "language": "Rust",
-   "size_kb": 6999,
-   "has_code": true,
-   "commits": 64,
-   "first_seen": "2026-11-27T20:23:31Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.06
+   "similarity": 0.059
   },
   {
    "full_name": "Guernica4u/GTA6-PC-Port-Archive",
    "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
    "stars": 88,
    "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-03T15:37:03Z",
+   "pushed_at": "2026-12-03T15:44:16Z",
    "age_days": 9,
    "language": "Rust",
-   "size_kb": 9486621,
+   "size_kb": 9545439,
    "has_code": true,
-   "commits": 204,
+   "commits": 205,
    "first_seen": "2026-12-01T21:26:08Z",
    "flagged": true,
    "inspected": true,
@@ -296,24 +254,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.033
-  },
-  {
-   "full_name": "caiocpl/victory-low-end",
-   "url": "https://github.com/caiocpl/victory-low-end",
-   "stars": 63,
-   "created_at": "2026-11-30T01:48:04Z",
-   "pushed_at": "2026-12-03T15:28:58Z",
-   "age_days": 3,
-   "language": "Rust",
-   "size_kb": 7975,
-   "has_code": true,
-   "commits": 1848,
-   "first_seen": "2026-11-30T23:47:07Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.035
+   "similarity": 0.038
   },
   {
    "full_name": "Androtim/MiniVI",
@@ -323,7 +264,7 @@
    "pushed_at": "2026-12-03T15:16:24Z",
    "age_days": 7,
    "language": "Rust",
-   "size_kb": 3996,
+   "size_kb": 3825,
    "has_code": true,
    "commits": 67,
    "first_seen": "2026-12-02T17:33:45Z",
@@ -334,7 +275,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.031
+   "similarity": 0.055
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -352,61 +293,6 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.174
-  },
-  {
-   "full_name": "kylepelham/El1xr",
-   "url": "https://github.com/kylepelham/El1xr",
-   "stars": 39,
-   "created_at": "2026-11-27T14:39:35Z",
-   "pushed_at": "2026-12-01T06:29:41Z",
-   "age_days": 6,
-   "language": "Python",
-   "size_kb": 24315,
-   "has_code": true,
-   "commits": 2703,
-   "first_seen": "2026-11-29T09:32:07Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.038
-  },
-  {
-   "full_name": "n-romanovich/NVIctory",
-   "url": "https://github.com/n-romanovich/NVIctory",
-   "stars": 35,
-   "created_at": "2026-11-28T01:12:17Z",
-   "pushed_at": "2026-12-02T23:23:57Z",
-   "age_days": 5,
-   "language": "Rust",
-   "size_kb": 45380,
-   "has_code": true,
-   "commits": 476,
-   "first_seen": "2026-12-02T17:33:45Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.041
-  },
-  {
-   "full_name": "IAmNotSiob/leonida-ce",
-   "url": "https://github.com/IAmNotSiob/leonida-ce",
-   "stars": 31,
-   "created_at": "2026-11-24T01:22:10Z",
-   "pushed_at": "2026-12-02T07:45:43Z",
-   "age_days": 9,
-   "language": "Python",
-   "size_kb": 54163,
-   "has_code": true,
-   "commits": 11475,
-   "first_seen": "2026-12-02T17:33:45Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.094
   },
   {
    "full_name": "Deya012/VIvid",
@@ -428,36 +314,19 @@
   {
    "full_name": "Lesloo/longroad",
    "url": "https://github.com/Lesloo/longroad",
-   "stars": 16,
+   "stars": 18,
    "created_at": "2026-12-01T21:37:01Z",
    "pushed_at": "2026-12-03T14:53:59Z",
    "age_days": 1,
    "language": "Rust",
-   "size_kb": 4089,
+   "size_kb": 3726,
    "has_code": true,
    "commits": 15,
    "first_seen": "2026-12-03T15:19:59Z",
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.043
-  },
-  {
-   "full_name": "XaviFortes/Copperframe",
-   "url": "https://github.com/XaviFortes/Copperframe",
-   "stars": 15,
-   "created_at": "2026-12-01T22:51:23Z",
-   "pushed_at": "2026-12-03T14:42:21Z",
-   "age_days": 1,
-   "language": "Rust",
-   "size_kb": 3809,
-   "has_code": true,
-   "commits": 10,
-   "first_seen": "2026-12-03T13:55:47Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.055
+   "similarity": 0.085
   },
   {
    "full_name": "devadobe11-pixel/victory-series-s-profile",
@@ -478,7 +347,134 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.039
+   "similarity": 0.047
+  },
+  {
+   "full_name": "fitgirlrecomp/FitGirl",
+   "url": "https://github.com/fitgirlrecomp/FitGirl",
+   "stars": 11,
+   "created_at": "2026-11-26T18:49:58Z",
+   "pushed_at": "2026-12-02T00:33:58Z",
+   "age_days": 6,
+   "language": "C++",
+   "size_kb": 1433,
+   "has_code": true,
+   "commits": 116,
+   "first_seen": "2026-12-03T16:06:40Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.046
+  },
+  {
+   "full_name": "NitricAcidDev/Omega-VI",
+   "url": "https://github.com/NitricAcidDev/Omega-VI",
+   "stars": 9,
+   "created_at": "2026-11-24T16:48:14Z",
+   "pushed_at": "2026-12-03T09:03:30Z",
+   "age_days": 8,
+   "language": "Rust",
+   "size_kb": 8525,
+   "has_code": true,
+   "commits": 199,
+   "first_seen": "2026-12-03T16:06:40Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.043
+  },
+  {
+   "full_name": "CODE-THEJ/game-scarlett-master",
+   "url": "https://github.com/CODE-THEJ/game-scarlett-master",
+   "stars": 9,
+   "created_at": "2026-12-02T15:52:28Z",
+   "pushed_at": "2026-12-02T16:20:09Z",
+   "age_days": 1,
+   "language": null,
+   "size_kb": 4,
+   "has_code": false,
+   "commits": 4,
+   "first_seen": "2026-12-03T16:06:40Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "hosting"
+    }
+   ],
+   "similarity": 0.023
+  },
+  {
+   "full_name": "Mizushi148/MizuBox",
+   "url": "https://github.com/Mizushi148/MizuBox",
+   "stars": 8,
+   "created_at": "2026-11-22T18:25:09Z",
+   "pushed_at": "2026-11-22T18:31:35Z",
+   "age_days": 10,
+   "language": "C++",
+   "size_kb": 1509,
+   "has_code": true,
+   "commits": 4,
+   "first_seen": "2026-12-03T16:06:40Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.071
+  },
+  {
+   "full_name": "reversed-coffee/xcompat",
+   "url": "https://github.com/reversed-coffee/xcompat",
+   "stars": 6,
+   "created_at": "2026-11-26T06:29:14Z",
+   "pushed_at": "2026-12-03T13:18:34Z",
+   "age_days": 7,
+   "language": "C++",
+   "size_kb": 753,
+   "has_code": true,
+   "commits": 82,
+   "first_seen": "2026-12-03T16:06:40Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.075
+  },
+  {
+   "full_name": "gustavsi/X2Linux",
+   "url": "https://github.com/gustavsi/X2Linux",
+   "stars": 5,
+   "created_at": "2026-11-27T20:12:36Z",
+   "pushed_at": "2026-12-03T15:21:49Z",
+   "age_days": 5,
+   "language": "Rust",
+   "size_kb": 6165,
+   "has_code": true,
+   "commits": 118,
+   "first_seen": "2026-12-03T16:06:40Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.041
+  },
+  {
+   "full_name": "0Arbor0/Arbor-mix",
+   "url": "https://github.com/0Arbor0/Arbor-mix",
+   "stars": 5,
+   "created_at": "2026-12-02T12:18:09Z",
+   "pushed_at": "2026-12-02T18:18:31Z",
+   "age_days": 1,
+   "language": "Rust",
+   "size_kb": 3051,
+   "has_code": true,
+   "commits": 4,
+   "first_seen": "2026-12-03T16:06:40Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.245
   }
  ],
  "forks_flagged": [
@@ -537,6 +533,98 @@
    ],
    "similarity": 1.0,
    "similar_to": "OpenCommunityEdition/OpenScarlett"
+  },
+  {
+   "full_name": "norahwalker2409/onyx",
+   "flagged": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.629,
+   "similar_to": "readmet3xt-lab/foxhound"
+  },
+  {
+   "full_name": "SOGA05/foxhound-MFG",
+   "flagged": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.843,
+   "similar_to": "readmet3xt-lab/foxhound"
+  },
+  {
+   "full_name": "QuickdrawGuy/foxhound-rtx30-8gb",
+   "flagged": true,
+   "reasons": [
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.143,
+   "similar_to": "readmet3xt-lab/foxhound"
+  },
+  {
+   "full_name": "Rookie-Kai/VIctory-Hydra",
+   "flagged": true,
+   "reasons": [
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 1.0,
+   "similar_to": "ToLIManl/VIctory-Hydra"
+  },
+  {
+   "full_name": "xonix97/VIctory-Hydra",
+   "flagged": true,
+   "reasons": [
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 1.0,
+   "similar_to": "ToLIManl/VIctory-Hydra"
+  },
+  {
+   "full_name": "WolfyOnClouds/leonida",
+   "flagged": true,
+   "reasons": [
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.944,
+   "similar_to": "ProjectLeonida/mandy"
+  },
+  {
+   "full_name": "PSNBenchmark/mandy-rtx3050",
+   "flagged": true,
+   "reasons": [
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.881,
+   "similar_to": "ProjectLeonida/mandy"
   }
  ]
 }

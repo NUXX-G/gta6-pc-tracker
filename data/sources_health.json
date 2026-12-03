@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-03T15:39:06Z",
+ "generated": "2026-12-03T16:02:57Z",
  "sources": {
   "github": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
-   "items": 17,
+   "items": 29,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
@@ -12,7 +12,7 @@
    "lag_h": null
   },
   "dmca": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
    "items": 199,
    "error": null,
@@ -22,7 +22,7 @@
    "lag_h": null
   },
   "trackers": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
    "items": 3,
    "error": null,
@@ -32,7 +32,7 @@
    "lag_h": null
   },
   "discovery": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
    "items": 25,
    "error": null,
@@ -42,7 +42,7 @@
    "lag_h": null
   },
   "hn": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
    "items": 9,
    "error": null,
@@ -52,7 +52,7 @@
    "lag_h": null
   },
   "bluesky": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": "2026-11-24T16:38:16Z",
    "items": 76,
    "error": null,
@@ -62,7 +62,7 @@
    "lag_h": null
   },
   "mastodon": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
    "items": 12,
    "error": null,
@@ -72,7 +72,7 @@
    "lag_h": null
   },
   "lemmy": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
    "items": 41,
    "error": null,
@@ -82,19 +82,19 @@
    "lag_h": null
   },
   "news": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
-   "items": 21,
+   "items": 22,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
-   "note": 204,
+   "note": 207,
    "lag_h": null
   },
   "youtube": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
-   "items": 16,
+   "items": 9,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
@@ -113,14 +113,14 @@
    "lag_h": null
   },
   "arcticshift": {
-   "last_ok": "2026-12-03T15:39:06Z",
+   "last_ok": "2026-12-03T16:02:57Z",
    "last_fail": null,
-   "items": 13,
+   "items": 17,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
-   "note": "8 ok / 1 failed requests",
-   "lag_h": 5.3
+   "note": "10 ok / 1 failed requests",
+   "lag_h": 1.4
   },
   "pullpush": {
    "last_ok": null,
