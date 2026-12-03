@@ -78,7 +78,7 @@
     <p class="section__lead">{{ T.sections.projects_lead }}</p>
   </header>
   <ol class="projects">
-    {% for p in projects %}
+    {% for p in live_projects %}
     <li class="pcard card pcard--{{ p.status }}">
       <div class="pcard__top">
         <span class="pcard__rank" aria-hidden="true">{{ loop.index }}</span>
@@ -104,6 +104,30 @@
     </li>
     {% endfor %}
   </ol>
+  {% if forks %}
+  <div id="forks" class="forks">
+    <h3 class="h-sub">{{ T.forks.title }} <span class="count">{{ forks|length }}</span></h3>
+    <p class="section__lead">{{ T.forks.lead }}</p>
+    <ol class="projects">
+      {% for f in forks %}{{ m.fork_card(f, T) }}{% endfor %}
+    </ol>
+  </div>
+  {% endif %}
+  {% if removed_projects %}
+  <div id="removed" class="removed">
+    <h3 class="h-sub">{{ T.sections.removed }} <span class="count">{{ removed_projects|length }}</span></h3>
+    <p class="section__lead">{{ T.sections.removed_lead }}</p>
+    <ul class="removed__list">
+      {% for p in removed_projects %}
+      <li class="removed__item card">
+        <p class="removed__name"><a href="{{ site.base }}{{ path_for(lang, 'project', p.slug) }}">{{ p.name }}</a> {{ m.status_badge(p.status, p.status_label) }}</p>
+        <p class="removed__last"><span class="muted">{{ T.sections.removed_last }}:</span> {{ p.phase_label }} · {{ p.phase_name }} <span class="muted">({{ p.score|round|int }} %)</span></p>
+        {% if p.notice_url %}<p class="removed__notice"><a href="{{ p.notice_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.sections.removed_notice }} ↗</a>{% if p.dmca and p.dmca.date %} <span class="muted">· {{ p.dmca.date }}</span>{% endif %}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
 </section>
 
 {# PRESS #}
@@ -214,6 +238,7 @@
   </header>
   <p class="tracker-links">{% for t in trackers %}{% if t.url %}<a class="chip chip--link{{ ' is-off' if not t.ok }}" href="{{ t.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ t.name }} ↗</a>{% endif %}{% endfor %}</p>
   {% for t in trackers if not t.ok %}<p class="note">{{ fmt(T.sections.external_blocked, name=t.name) }}</p>{% endfor %}
+  {% if external_others %}<p class="note">{{ fmt(T.sections.external_others, n=external_others) }}</p>{% endif %}
   {% if external %}
   {% set tnames = trackers|selectattr('ok')|map(attribute='name')|list %}
   <div class="table-wrap">
@@ -223,11 +248,10 @@
     {% for r in external %}
     <tr>
       <th scope="row" data-label="{{ T.project.repo }}">
-        {% if r.slug %}<a href="{{ site.base }}{{ path_for(lang, 'project', r.slug) }}">{{ r.name }}</a>{% else %}<span class="plain-name">{{ r.name }}</span>{% endif %}
-        {% if r.url %}<a class="evidence" href="{{ r.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ r.repo }} ↗</a>{% elif not r.repo %}<small class="note">{{ T.sections.external_private }}</small>{% endif %}
+        <a href="{{ site.base }}{{ path_for(lang, 'project', r.slug) }}">{{ r.name }}</a>
       </th>
       {% for n in tnames %}<td data-label="{{ n }}">{% if n in r.stages %}{% if r.stages[n] %}{{ fmt(T.sections.external_stage, n=r.stages[n]) }}{% else %}<span class="muted">{{ T.sections.external_watch }}</span>{% endif %}{% else %}<span class="muted">—</span>{% endif %}</td>{% endfor %}
-      <td data-label="{{ T.project.status }}">{% if r.slug %}<span class="badge badge--active">{{ T.sections.external_tracked }}</span>{% else %}<span class="badge badge--muted">{{ T.sections.external_not }}</span>{% endif %}</td>
+      <td data-label="{{ T.project.status }}"><span class="badge badge--{{ r.status or 'active' }}">{{ r.status_label or T.sections.external_tracked }}</span></td>
     </tr>
     {% endfor %}
     </tbody>
@@ -243,19 +267,7 @@
     <p class="section__lead">{{ T.sections.radar_lead }}</p>
   </header>
   {% if radar %}
-  <div class="table-wrap">
-  <table class="rtable radar">
-    <thead><tr><th scope="col">Repo</th><th scope="col">{{ T.radar.stars }}</th><th scope="col">{{ T.radar.age }}</th><th scope="col">{{ T.radar.commits }}</th><th scope="col">{{ T.radar.code }}</th></tr></thead>
-    <tbody>
-    {% for c in radar[:8] %}{{ m.radar_row(c, T) }}{% endfor %}
-    </tbody>
-  </table>
-  </div>
-  {% if radar|length > 8 %}
-  <details class="more"><summary>{{ T.sections.more }} ({{ radar|length - 8 }})</summary>
-    <div class="table-wrap"><table class="rtable radar"><tbody>{% for c in radar[8:] %}{{ m.radar_row(c, T) }}{% endfor %}</tbody></table></div>
-  </details>
-  {% endif %}
+  <p class="note">{{ fmt(T.sections.radar_count, n=radar|length) }}</p>
   {% else %}<p class="empty">{{ T.sections.radar_empty }}</p>{% endif %}
 </section>
 

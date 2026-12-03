@@ -11,6 +11,9 @@ from typing import Any
 
 from common import I18N_DIR, config, load_yaml, parse_time
 
+# Repos that no longer answer (DMCA takedown or deleted): kept on record, never ranked or linked.
+REMOVED_STATES = ("dmca", "missing")
+
 _i18n: dict[str, dict[str, Any]] = {}
 
 
@@ -197,10 +200,38 @@ def project_view(T: dict[str, Any], lang: str, p: dict[str, Any], now: datetime)
         "estimates_view": estimates,
         "claims_view": claims,
         "status_label": T["states"].get(p["status"], p["status"]),
+        "removed": p["status"] in REMOVED_STATES,
+        "notice_url": (p.get("dmca") or {}).get("url"),
         "last_commit_rel": rel_time(T, gh.get("last_commit"), now),
         "areas_24h_view": [(T["areas"].get(a, a), n) for a, n in p["areas_24h"].items()],
         "areas_7d_view": [(T["areas"].get(a, a), n) for a, n in p["areas_7d"].items()],
         "rows_view": [(T["stages"].get(r["stage"], r["stage"]), r["state"]) for r in gh.get("status_rows", [])],
+    }
+
+
+def fork_view(T: dict[str, Any], lang: str, f: dict[str, Any]) -> dict[str, Any]:
+    """An anonymous fork of a taken-down project (config/forks.yml): never a name, owner or URL."""
+    from analyze import score_for
+
+    phase = {"level": int(f["phase"]["level"]), "partial": bool(f["phase"].get("partial"))}
+    kind = f.get("kind", "layer")
+    return {
+        "id": f["id"],
+        "parent": f.get("parent"),
+        "label": fmt(T["forks"]["label"], parent=f["parent_name"], letter=f["letter"]),
+        "kind": kind,
+        "kind_label": T["approach"].get(kind, kind),
+        "checked": f.get("checked", ""),
+        "phase": phase,
+        "score": score_for(phase["level"], phase["partial"]),
+        "phase_label": phase_short(T, phase),
+        "phase_name": phase_name(T, phase["level"]),
+        "note": f["phase"].get(f"note_{lang}", ""),
+        "approach": f.get(f"approach_{lang}", ""),
+        "technical": f.get(f"technical_{lang}", ""),
+        "requirements": f.get(f"requirements_{lang}", ""),
+        "good": [s[lang] for s in f.get("strengths", [])],
+        "bad": [s[lang] for s in f.get("weaknesses", [])],
     }
 
 

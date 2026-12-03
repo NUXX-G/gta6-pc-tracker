@@ -14,7 +14,7 @@ from common import Http, HttpError, config, log, now_utc
 
 API = "https://api.github.com/repos/github/dmca"
 NAME_HINTS = re.compile(r"take-?two|rockstar|gta|grand-theft|leonida|victory|xbox", re.IGNORECASE)
-MAX_FILES = 15
+MAX_FILES = 40  # Take-Two alone filed 11 notices on 2026-12-01
 
 
 def _month_dirs() -> list[str]:

@@ -1,6 +1,6 @@
 # Manual blocklist. Anything here is never linked and is shown (if at all) as plain text with a warning.
 # repos: "owner/name" (case-insensitive). owners: whole accounts. domains: never linked or stored.
-repos: []
+repos: [aashiqkhan9568-ctrl/project-leonida-gta-vi-port]  # HTML lure with a PowerShell "install" button (2026-12-03)
 owners: []
 domains: []
 # names: projects listed by external trackers that we never show (e.g. private builds nobody can reproduce).

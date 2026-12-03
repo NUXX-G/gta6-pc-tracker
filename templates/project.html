@@ -17,8 +17,17 @@
       {{ m.meter(p.score) }}
       <p class="hero__phase">{{ p.phase_label }} · <strong>{{ p.phase_name }}</strong> <span class="muted">({{ p.phase_tech }})</span></p>
     </div>
+    {% if p.removed %}
+    <div class="removed-banner" role="note">
+      <p><strong>{{ T.project.removed_title }}.</strong>
+      {% if p.status == 'dmca' %}{{ T.project.removed_dmca }}{% else %}{{ fmt(T.project.removed_missing, code=p.gh.http_status or '404') }}{% endif %}
+      {% if p.notice_url %} <a href="{{ p.notice_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.sections.removed_notice }} ↗</a>{% endif %}</p>
+    </div>
+    {% endif %}
     <p class="sheet__actions">
-      {% if not p.private %}
+      {% if p.removed %}
+      <code class="sheet__repo"><s>{{ p.repo }}</s></code>
+      {% elif not p.private %}
       <a class="btn" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project.repo_btn }} ↗</a>
       <code class="sheet__repo">{{ p.repo }}</code>
       {% else %}
@@ -37,6 +46,18 @@
     </dl>
     {% endif %}
   </header>
+  {% set own_forks = forks|selectattr('parent', 'equalto', p.slug)|list %}
+  {% if own_forks %}
+  <section class="sheet__block forks-mini" aria-labelledby="h-own-forks">
+    <h2 id="h-own-forks" class="h-card">{{ T.forks.on_project }} <span class="count">{{ own_forks|length }}</span></h2>
+    <p class="muted">{{ T.forks.on_project_lead }}</p>
+    <ul class="forks-mini__list">
+      {% for f in own_forks %}
+      <li><a href="{{ site.base }}{{ path_for(lang, 'home') }}#fork-{{ f.id }}">{{ f.label }}</a> <span class="muted">· {{ f.phase_label }} · {{ f.score|round|int }} %</span><br><small>{{ f.note }}</small></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 
   {% if p.claims_view %}
   <aside class="banner" role="note">

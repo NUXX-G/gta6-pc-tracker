@@ -850,3 +850,33 @@ def test_status_page_lists_each_reddit_layer(site):
     assert "built-in method" not in text
     home = (site / "en" / "index.html").read_text(encoding="utf-8")
     assert "partial data" in home and "r/memes" not in home
+
+
+# ---------------------------------------------------------------- taken-down repos
+
+
+def _victory_cfg():
+    return next(p for p in load_yaml(ROOT / "config" / "projects.yml")["projects"] if p["slug"] == "victory")
+
+
+def test_http_451_without_notice_counts_as_dmca():
+    gh = {"exists": False, "http_status": 451}
+    p = analyze.analyse_project(_victory_cfg(), gh, {}, {}, [], {})
+    assert p["status"] == "dmca"
+    assert p["dmca"]["url"] == analyze.DMCA_INDEX
+
+
+def test_earlier_dmca_hit_is_kept_while_repo_is_down():
+    notice = {
+        "name": "2026-12-01-take-two-6.md",
+        "url": "https://github.com/github/dmca/blob/x.md",
+        "date": "2026-12-01",
+    }
+    p = analyze.analyse_project(_victory_cfg(), {"exists": False, "http_status": 404}, {"dmca": notice}, {}, [], {})
+    assert p["status"] == "dmca"
+    assert p["dmca"] == notice
+
+
+def test_plain_404_is_missing_not_dmca():
+    p = analyze.analyse_project(_victory_cfg(), {"exists": False, "http_status": 404}, {}, {}, [], {})
+    assert p["status"] == "missing"

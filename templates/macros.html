@@ -183,3 +183,26 @@
 <p class="reddit-note" role="status">{{ fmt(T.reddit.fresh, rel=rs.newest_rel) }}</p>
 {% endif %}
 {%- endmacro %}
+
+{% macro fork_card(f, T) -%}
+<li class="pcard card fork" id="fork-{{ f.id }}">
+  <div class="pcard__top">
+    <h3 class="pcard__name">{{ f.label }}</h3>
+    <p class="pcard__pct"><span class="num">{{ f.score|round|int }}</span>%</p>
+  </div>
+  <p class="pcard__tags"><span class="kind kind--{{ f.kind }}">{{ f.kind_label }}</span> <span class="muted fork__checked">{{ T.forks.checked }} {{ f.checked }}</span></p>
+  <div class="pcard__phase">{{ phasebar(f.phase, T) }}<span class="pcard__phaselabel">{{ f.phase_label }} · {{ f.phase_name }}</span></div>
+  <p class="pcard__goal">{{ f.note }}</p>
+  <details class="pcard__details">
+    <summary>{{ T.forks.details }}</summary>
+    <dl class="pcard__facts">
+      <div><dt>{{ T.forks.how }}</dt><dd>{{ f.approach }}</dd></div>
+      <div><dt>{{ T.forks.tech }}</dt><dd>{{ f.technical }}</dd></div>
+      {% if f.requirements %}<div><dt>{{ T.forks.req }}</dt><dd>{{ f.requirements }}</dd></div>{% endif %}
+      {% if f.good %}<div class="fact--good"><dt>{{ T.forks.good }}</dt><dd><ul class="fork__list">{% for g in f.good %}<li>{{ g }}</li>{% endfor %}</ul></dd></div>{% endif %}
+      {% if f.bad %}<div class="fact--bad"><dt>{{ T.forks.bad }}</dt><dd><ul class="fork__list">{% for b in f.bad %}<li>{{ b }}</li>{% endfor %}</ul></dd></div>{% endif %}
+    </dl>
+  </details>
+  <p class="pcard__links"><span class="muted fork__nolink">{{ T.forks.no_link }}</span></p>
+</li>
+{%- endmacro %}

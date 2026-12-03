@@ -53,7 +53,7 @@ hero:
   answer_partial: Partially
   answer_yes: 'Yes'
   tagline_no: Not yet, pal. Nobody has got past phase {phase} of 7.
-  tagline_partial: 'Getting there: something runs, but not well enough to call it playable.'
+  tagline_partial: 'Getting there: some builds already move around the open world, but none at a steady 30 fps tested on many machines.'
   tagline_yes: A project reports stable play. Check the evidence before believing anyone.
   leader: Leading project
   phase: Phase
@@ -94,7 +94,7 @@ states:
   active: active
   stale: stalled > 48 h
   missing: gone
-  dmca: DMCA
+  dmca: taken down (DMCA)
   unknown: no data
   private: private
 project_card:
@@ -127,6 +127,7 @@ sections:
   radar: New on the radar
   radar_lead: 'Repos found automatically. Unreviewed: they never enter the ranking on their own.'
   radar_empty: No new candidates this hour.
+  radar_count: '{n} new repos under review. We do not list them by name: most are forks of taken-down repos, and the most advanced are already summarised above, unnamed.'
   deeper: Dig deeper
   deeper_lead: Press, trackers, threads and docs worth your time.
   weekly: Hot threads this week
@@ -140,6 +141,10 @@ sections:
   history_empty: No phase changes recorded yet.
   older: Older entries
   system: Source status
+  removed: Taken down
+  removed_lead: 'Projects whose repository is no longer available: removed by a DMCA notice (HTTP 451) or deleted by their owners. They do not count towards the ranking and we do not link copies or re-uploads.'
+  removed_last: Last known state
+  removed_notice: See DMCA notice
   press: In the media
   press_lead: 'What newspapers and specialist sites publish. Headlines are third-party: shown as each outlet published them, with its name, and they are not ours nor verified by us. They pass our legal and spoiler filters; links are external.'
   press_empty: No outlet has published anything that passes the filters this week.
@@ -156,6 +161,7 @@ sections:
   external_lead: Projects listed by GTA VI PC Race and PortWatch VI, with the stage each gives them (out of 7). We use their data to find projects and cross-check phases; their text is not copied.
   external_empty: The external trackers did not respond in this update.
   external_tracked: on our list
+  external_others: 'Those trackers also follow {n} more projects we do not list by name here: almost all are forks of taken-down repos (the most advanced are summarised, unnamed, under “Forks of taken-down projects”) or builds with no public code.'
   external_not: not on our list yet
   external_private: private code
   external_watch: watchlist
@@ -307,6 +313,9 @@ project:
   forks: Forks
   contributors: Contributors
   last_commit: Last commit
+  removed_dmca: 'This repository was taken down from GitHub by a DMCA notice. What follows is the last state we could check; it is no longer updated and we do not link copies or re-uploads.'
+  removed_missing: 'This repository no longer exists (HTTP {code}). What follows is the last state we could check; it is no longer updated.'
+  removed_title: Repository taken down
   goal: What they want to achieve
   how: How they do it
   tech_detail: Technical detail
@@ -514,3 +523,18 @@ reddit:
 press:
   third_party: "Third-party"
   headline_by: "Original headline by {outlet}, as published. Not ours and not verified by us."
+forks:
+  title: Forks of taken-down projects
+  lead: 'After the DMCA takedowns, progress carried on in forks and derivatives. These are the most advanced, without names or links: only what they achieve and how. They are dated manual snapshots (not updated hourly) and the figures are each project''s own, not verified.'
+  label: '{parent} fork · {letter}'
+  checked: Checked on
+  no_link: No link to the repository, by editorial choice.
+  how: How it works
+  tech: Technical detail
+  req: Requirements
+  good: What looks good
+  bad: What looks bad
+  details: See details
+  on_project: 'Forks of this project that are still moving'
+  on_project_lead: 'No names or links. Their full cards are on the home page.'
+  furthest: Most advanced

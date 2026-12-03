@@ -306,7 +306,14 @@ def main(argv: list[str] | None = None) -> int:
                 dmca.get("hits", {}),
             )
         )
-    projects.sort(key=lambda x: (-x["score"], x.get("priority", 99), -(x["gh"].get("stars") or 0)))
+    projects.sort(
+        key=lambda x: (
+            x["status"] in ("dmca", "missing"),  # repos that are gone go last, whatever their last known phase
+            -x["score"],
+            x.get("priority", 99),
+            -(x["gh"].get("stars") or 0),
+        )
+    )
     max_reached = max((analyze.reached_level(p["phase"]) for p in projects), default=0)
     credibility.apply(items, max_reached, tracked_repos)
     # A thread confirmed by the project itself is "confirmed"

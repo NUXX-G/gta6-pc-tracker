@@ -1,11 +1,13 @@
 name: Hourly update and deploy
 
 on:
-  # GitHub's scheduler can drop or delay runs (none fired here for the repo's first hours), so there are two slots
-  # per hour; the "Freshness guard" step skips the second one when the data is already less than 40 minutes old.
+  # GitHub's scheduler drops many runs (in late Nov 2026 only one slot in 6-20 fired), so there are four slots per
+  # hour on off-peak minutes; the "Freshness guard" step skips a slot when the data is less than 40 minutes old.
   schedule:
-    - cron: "17 * * * *"
-    - cron: "47 * * * *"
+    - cron: "7 * * * *"
+    - cron: "22 * * * *"
+    - cron: "37 * * * *"
+    - cron: "52 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

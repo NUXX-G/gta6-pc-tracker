@@ -184,6 +184,9 @@ def _areas(commits: list[dict[str, Any]], hours: int, now) -> dict[str, int]:
     return dict(sorted(counts.items(), key=lambda kv: -kv[1]))
 
 
+DMCA_INDEX = "https://github.com/github/dmca"
+
+
 def analyse_project(
     project: dict[str, Any],
     gh: dict[str, Any] | None,
@@ -213,6 +216,13 @@ def analyse_project(
 
     exists = base.get("exists", True)
     dmca = dmca_hits.get(project["slug"])
+    if not dmca and base and not exists:
+        # The notice scan only covers two months: keep an earlier hit while the repo stays down.
+        dmca = prev.get("dmca")
+        if not dmca and base.get("http_status") == 451:
+            # 451 = "Repository access blocked": a legal takedown even if no notice we opened names this repo
+            # (GitHub disables whole fork networks without listing every fork).
+            dmca = {"name": "HTTP 451", "url": DMCA_INDEX, "date": None}
     private = not project.get("repo")
     if private:
         status = "private"

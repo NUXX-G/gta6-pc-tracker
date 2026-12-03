@@ -20,6 +20,7 @@ from summarize import (
     event_title,
     feed_entries,
     fmt,
+    fork_view,
     hero,
     i18n,
     in_window,
@@ -282,9 +283,20 @@ def view_model(
 ) -> dict[str, Any]:
     T = i18n(lang)
     now = parse_time(data["generated"])
-    names = {p["slug"]: p["name"] for p in data["projects"]}
-    projects = [project_view(T, lang, p, now) for p in data["projects"]]
-    leader = projects[0] if projects else None
+    # Snapshots can still hold projects removed from config/projects.yml since: skip them until the next run.
+    tracked = {x["slug"] for x in config("projects")["projects"]}
+    data_projects = [p for p in data["projects"] if p["slug"] in tracked]
+    names = {p["slug"]: p["name"] for p in data_projects}
+    projects = [project_view(T, lang, p, now) for p in data_projects]
+    live = [p for p in projects if not p["removed"]]
+    removed = [p for p in projects if p["removed"]]
+    leader = live[0] if live else None
+    forks = sorted(
+        (fork_view(T, lang, f) for f in (config("forks") or {}).get("forks", [])),
+        key=lambda f: (-f["score"], f["label"]),
+    )
+    # The page's answer and "max phase" use the furthest public progress, anonymous forks included.
+    furthest = max([x for x in [leader, forks[0] if forks else None] if x], key=lambda x: x["score"], default=None)
     items_by_id = {i["id"]: i for i in data["items"]}
 
     entries = [_entry(T, e, names, now, True) for e in data["events"]]
@@ -323,7 +335,7 @@ def view_model(
             )
             continue
         best = None
-        for p in projects:
+        for p in live:
             for est in p["estimates"]:
                 if (
                     est["to"] == level
@@ -513,7 +525,9 @@ def view_model(
         "exe_source": _safe_link(ms.get("exe_leak_source")),
     }
 
-    gpu_faq = [{"name": p["name"], "req": p["requirements"]} for p in projects if p["requirements"]]
+    gpu_faq = [{"name": p["name"], "req": p["requirements"]} for p in live if p["requirements"]]
+    ext_all = external_view(T, data.get("external", []), names)
+    st = {p["slug"]: p for p in projects}
     max_reached = data.get("max_reached", 0)
     ticker = [e for e in entries if e["credibility"] != "false"][:3]
     faq = list(T["faq"]) + list(T.get("faq_extra", []))
@@ -522,10 +536,13 @@ def view_model(
         "lang": lang,
         "now_iso": data["generated"],
         "projects": projects,
+        "live_projects": live,
+        "removed_projects": removed,
         "leader": leader,
-        "hero": hero(T, leader, max_reached),
-        "max_phase_label": phase_short(T, leader["phase"]) if leader else "—",
-        "max_phase_name": phase_name(T, leader["phase"]["level"]) if leader else "",
+        "hero": hero(T, furthest, max(max_reached, furthest["phase"]["level"] if furthest else 0)),
+        "max_phase_label": phase_short(T, furthest["phase"]) if furthest else "—",
+        "max_phase_name": phase_name(T, furthest["phase"]["level"]) if furthest else "",
+        "forks": forks,
         "count_hour": len(hour),
         "count_day": len(day),
         "news_hour": _group(hour, names, T),
@@ -546,7 +563,18 @@ def view_model(
         "ticker": ticker,
         "entries": entries,
         "names": names,
-        "external": external_view(T, data.get("external", []), names),
+        # Only rows we track are listed: untracked ones are mostly forks of taken-down repos, which the site
+        # never names or links (see config/forks.yml); they are summarised as a count.
+        "external": [
+            {
+                **r,
+                "status": st.get(r["slug"], {}).get("status"),
+                "status_label": st.get(r["slug"], {}).get("status_label"),
+            }
+            for r in ext_all
+            if r["slug"] in st
+        ],
+        "external_others": sum(1 for r in ext_all if r["slug"] not in st),
         "trackers": trackers_view,
         "reddit_status": reddit_status,
         "reddit_partial": reddit_partial,
@@ -609,7 +637,7 @@ def home_jsonld(T, vm, s, lang) -> str:
             "@type": "ItemList",
             "name": T["sections"]["projects"],
             "itemListOrder": "https://schema.org/ItemListOrderDescending",
-            "numberOfItems": len(vm["projects"]),
+            "numberOfItems": len(vm["live_projects"]),
             "itemListElement": [
                 {
                     "@type": "ListItem",
@@ -617,7 +645,7 @@ def home_jsonld(T, vm, s, lang) -> str:
                     "name": p["name"],
                     "url": s["origin"] + s["base"] + path_for(lang, "project", p["slug"]),
                 }
-                for i, p in enumerate(vm["projects"])
+                for i, p in enumerate(vm["live_projects"])
             ],
         },
         faq_jsonld(T, vm),

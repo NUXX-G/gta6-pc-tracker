@@ -262,6 +262,17 @@ html[data-theme="day"] .meter__fill { filter: none; }
 .pcard__more { margin-top: auto; font-weight: 700; text-decoration: none; text-transform: none; letter-spacing: 0; font-size: var(--fs-1); }
 .pcard--missing, .pcard--dmca { opacity: .75; }
 
+/* taken-down repos: listed apart, never ranked */
+.removed { margin-top: var(--s-5); }
+.removed .h-sub .count { font-size: var(--fs-1); color: var(--muted); margin-left: var(--s-1); }
+.removed__list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s-2); }
+.removed__item { padding: var(--s-3); opacity: .85; border-style: dashed; }
+.removed__item p { margin: 0 0 var(--s-1); }
+.removed__name { font-weight: 700; }
+.removed__last, .removed__notice { font-size: var(--fs-1); }
+.removed-banner { margin: var(--s-3) 0; padding: var(--s-3); border-radius: var(--radius); border: 1px solid color-mix(in srgb, var(--bad) 55%, var(--line)); background: color-mix(in srgb, var(--bad) 10%, var(--surface)); }
+.removed-banner p { margin: 0; }
+
 /* news */
 .tabs__list { display: flex; gap: var(--s-2); margin-bottom: var(--s-3); }
 .tabs__list button { font: 700 var(--fs-1) var(--font); text-transform: none; letter-spacing: 0; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: var(--s-2) var(--s-3); cursor: pointer; }
@@ -727,3 +738,14 @@ html[data-theme="day"] .sky { opacity: .7; }
 .tag--partial { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, var(--line)); }
 .tag--third { color: var(--muted); border-style: dashed; text-transform: uppercase; white-space: nowrap; }
 .press__by { margin: 0; font-size: var(--fs-1); color: var(--muted); font-style: italic; }
+
+/* anonymous forks of taken-down projects */
+.forks { margin-top: var(--s-6); }
+.forks .h-sub .count, .forks-mini .count { font-size: var(--fs-1); color: var(--muted); margin-left: var(--s-1); }
+.fork { border-left: 3px solid color-mix(in srgb, var(--violet) 70%, var(--line)); }
+.fork__checked, .fork__nolink { font-size: var(--fs-1); }
+.fork__list { margin: 0; padding-left: 1.1em; }
+.fork__list li + li { margin-top: var(--s-1); }
+.forks-mini { margin-top: var(--s-4); }
+.forks-mini__list { list-style: none; padding: 0; margin: var(--s-3) 0 0; display: grid; gap: var(--s-2); }
+.forks-mini__list li { padding: var(--s-2) var(--s-3); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }

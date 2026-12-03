@@ -45,12 +45,12 @@ projects:
 
   - name: XCL
     slug: xcl
-    repo: ivall/xcl
+    repo: xcl-dev/xcl
     language: Rust
     priority: 2
-    phase: {level: 5, partial: true,
-            note_es: "Arranca en unos 4 s y muestra menús y ajustes a 30 fps estables; un fork con el mismo código (Palmwave) mide la carga del mundo. Su propio README dice que aún no llega a la partida.",
-            note_en: "Starts in about 4 s and shows menus and settings at a steady 30 fps; a fork on the same code (Palmwave) measures world loading. Its own README says gameplay is not reached yet."}
+    phase: {level: 6, partial: true,
+            note_es: "Con el juego, su mundo 3D ya carga y se ve, con algunos artefactos gráficos, a unos 5 fps; los menús van a 30 fps estables. En GPU AMD se usa una rama aparte.",
+            note_en: "With the game, its 3D world now loads and is visible, with some graphical artifacts, at about 5 fps; menus run at a steady 30 fps. AMD GPUs use a separate branch."}
     goal_es: "Capa de compatibilidad general (al estilo Wine/Proton) para ejecutar en Windows juegos de Xbox Series que poseas."
     goal_en: "General compatibility layer (in the spirit of Wine/Proton) to run Xbox Series games you own on Windows."
     approach_es: "Sin emulación de CPU: reimplementa las bibliotecas de sistema de la consola y recompila el código de GPU RDNA2 a HLSL y DXIL."
@@ -63,20 +63,20 @@ projects:
     article_es:
       - "XCL no nació para un solo juego: es una capa de compatibilidad general para juegos de Xbox Series, en el espíritu de Wine o Proton. Antes de GTA VI ya ejecutaba otros títulos de la consola de principio a fin, y por eso su base es de las más sólidas. Palmwave es un fork directo de su código."
       - "Funciona así: el código del juego corre directamente en tu CPU y XCL reimplementa por debajo las piezas que solo existen en la consola (el núcleo del sistema, la memoria compartida entre CPU y GPU, DirectStorage, el mando, el audio). La parte más espectacular es su recompilador de shaders: convierte el código de la GPU RDNA2 de la consola en HLSL y luego en DXIL, y traduce el 100 % de los programas del paquete de shaders del juego."
-      - "Con GTA VI arranca en unos 4 segundos y muestra sus menús y ajustes a 30 fps estables. Su propia tabla dice que aún no llega a la partida; un fork con el mismo código mide la carga del mundo, por eso lo situamos a medio camino de la fase 5."
+      - "Con GTA VI arranca en unos 4 segundos y muestra sus menús y ajustes a 30 fps estables. Ahora su propia tabla dice que el mundo 3D ya carga y se ve, con algunos artefactos gráficos, a unos 5 fps, así que lo situamos a medio camino de la fase 6. Es, además, el proyecto avanzado que sigue en pie con más apoyo: se mudó a una organización propia y ronda las 9.000 estrellas."
       - "Qué vigilar: el paso de los menús al mundo y el consumo de memoria, que ya ronda los 15 GB en menús."
     article_en:
       - "XCL was not built for one game: it is a general compatibility layer for Xbox Series games, in the spirit of Wine or Proton. Before GTA VI it already ran other console titles from start to end, which is why its foundation is one of the strongest. Palmwave is a direct fork of its code."
       - "It works like this: the game's code runs straight on your CPU and XCL reimplements underneath the pieces that only exist on the console (the system kernel, memory shared between CPU and GPU, DirectStorage, the gamepad, audio). The most impressive part is its shader recompiler: it turns the console's RDNA2 GPU code into HLSL and then DXIL, and translates 100% of the programs in the game's shader pack."
-      - "With GTA VI it starts in about 4 seconds and shows its menus and settings at a steady 30 fps. Its own table says gameplay is not reached yet; a fork on the same code measures world loading, so we place it half-way into phase 5."
+      - "With GTA VI it starts in about 4 seconds and shows its menus and settings at a steady 30 fps. Its own table now says the 3D world loads and is visible, with some graphical artifacts, at about 5 fps, so we place it half-way into phase 6. It is also the advanced project still standing with the most support: it moved to its own organisation and has around 9,000 stars."
       - "What to watch: the step from menus to the world, and memory use, already around 15 GB in the menus."
     strengths:
-      - {es: "Ya ejecuta otros juegos de Xbox Series completos (Minecraft Preview, Unicorn Overlord), lo que avala la base.", en: "Already runs other Xbox Series games fully (Minecraft Preview, Unicorn Overlord), which backs the foundation.", evidence: "https://github.com/ivall/xcl#games"}
-      - {es: "Traduce el 100 % de los shaders del juego objetivo y tiene más de 370 tests automáticos.", en: "Translates 100% of the target game's shaders and has 370+ automated tests.", evidence: "https://github.com/ivall/xcl#highlights"}
-      - {es: "Menús estables a 30 fps y arranque en unos 4 s.", en: "Stable menus at 30 fps and about 4 s to start.", evidence: "https://github.com/ivall/xcl#games"}
+      - {es: "Ya ejecuta otros juegos de Xbox Series completos (Minecraft Preview, Unicorn Overlord), lo que avala la base.", en: "Already runs other Xbox Series games fully (Minecraft Preview, Unicorn Overlord), which backs the foundation.", evidence: "https://github.com/xcl-dev/xcl#games"}
+      - {es: "Traduce el 100 % de los shaders del juego objetivo y tiene más de 370 tests automáticos.", en: "Translates 100% of the target game's shaders and has 370+ automated tests.", evidence: "https://github.com/xcl-dev/xcl#highlights"}
+      - {es: "Menús estables a 30 fps y arranque en unos 4 s.", en: "Stable menus at 30 fps and about 4 s to start.", evidence: "https://github.com/xcl-dev/xcl#games"}
     weaknesses:
-      - {es: "Todavía no llega a la partida; algunas pipelines mesh del minimapa se rechazan.", en: "Gameplay not reached yet; some minimap mesh pipelines are refused.", evidence: "https://github.com/ivall/xcl#games"}
-      - {es: "Consumo de memoria alto (~15 GB comprometidos ya en los menús).", en: "High memory use (~15 GB committed already in the menus).", evidence: "https://github.com/ivall/xcl#games"}
+      - {es: "El mundo se ve pero va a unos 5 fps, con artefactos gráficos y aún inestable.", en: "The world is visible but runs at about 5 fps, with graphical artifacts and still unstable.", evidence: "https://github.com/xcl-dev/xcl#games"}
+      - {es: "Consumo de memoria alto (~15 GB comprometidos ya en los menús).", en: "High memory use (~15 GB committed already in the menus).", evidence: "https://github.com/xcl-dev/xcl#games"}
 
   - name: Five Star Recomp
     slug: five-star-recomp
@@ -215,40 +215,6 @@ projects:
       - {es: "El arranque del ejecutable original, los menús y la partida siguen sin verificar.", en: "Startup of the original executable, menus and gameplay remain unverified.", evidence: "https://github.com/R0Y00/Xbox2Windows"}
       - {es: "Enfoque de investigación: avanza por piezas aisladas, no hacia un port completo a corto plazo.", en: "Research focus: it advances in isolated pieces, not towards a full port in the short term.", evidence: "https://github.com/R0Y00/Xbox2Windows"}
 
-  - name: Leonida Continued
-    slug: leonida-continued
-    repo: ubiquitarianism/leonida
-    language: Python
-    priority: 7
-    phase: {level: 1, partial: false,
-            note_es: "Preparación completa (shaders traducidos y validados, assets exportados); el README dice que el juego aún no arranca.",
-            note_en: "Preparation done (shaders translated and validated, assets exported); the README says the game does not boot yet."}
-    goal_es: "Continuar en abierto Leonida, el port de Xbox a PC por recompilación estática."
-    goal_en: "Carry on Leonida, the static-recompilation Xbox-to-PC port, in the open."
-    approach_es: "Recompilación estática: el código x86-64 se ejecuta de forma nativa y los programas de GPU RDNA2 se traducen a SPIR-V para Vulkan."
-    approach_en: "Static recompilation: x86-64 code runs natively and RDNA2 GPU programs are translated to SPIR-V for Vulkan."
-    technical_es: "Los 26.503 shaders se traducen a SPIR-V y pasan spirv-val; 23.841 son wave64 (exactos en AMD; en NVIDIA e Intel se emulan); exportación de modelos, texturas y audio; cargador PE y shims probados con un ejecutable sustituto; D3D12 de Xbox sobre Vulkan en curso."
-    technical_en: "All 26,503 shaders translate to SPIR-V and pass spirv-val; 23,841 are wave64 (exact on AMD; emulated on NVIDIA and Intel); model, texture and audio export; PE loader and shims tested with a stand-in executable; Xbox D3D12 on Vulkan in progress."
-    requirements_es: "GPU con Vulkan; wave64 nativo solo en AMD (en NVIDIA e Intel, emulado)."
-    requirements_en: "Vulkan GPU; native wave64 only on AMD (emulated on NVIDIA and Intel)."
-    kind: recomp
-    article_es:
-      - "Leonida fue el primer gran proyecto de recompilación de GTA VI. Su creador lo dejó y el repositorio original desapareció; esta continuación conserva todo su historial y le ha sumado cientos de commits nuevos."
-      - "Su enfoque: el código x86-64 corre de forma nativa y los programas de GPU RDNA2 se traducen a SPIR-V para Vulkan, la API gráfica multiplataforma. Su gran logro heredado es el trabajo de shaders: los 26.503 se traducen y pasan el validador oficial de Vulkan."
-      - "El problema es que su README sigue diciendo que el juego no arranca. Tiene la preparación hecha (shaders y exportación de modelos, texturas y audio), pero no el runtime que pone el juego en marcha."
-      - "Qué vigilar: si alguno de sus colaboradores consigue el arranque. Palmetto, otra continuación, ya ha avanzado más por ese camino."
-    article_en:
-      - "Leonida was the first big GTA VI recompilation project. Its creator stepped away and the original repository disappeared; this continuation keeps its full record and has added hundreds of new commits."
-      - "Its approach: x86-64 code runs natively and RDNA2 GPU programs are translated to SPIR-V for Vulkan, the cross-platform graphics API. Its big inherited achievement is the shader work: all 26,503 translate and pass Vulkan's official validator."
-      - "The problem is that its README still says the game does not boot. It has the preparation done (shaders, plus model, texture and audio export), but not the runtime that sets the game going."
-      - "What to watch: whether one of its contributors gets it to boot. Palmetto, another continuation, has gone further down that road."
-    strengths:
-      - {es: "Conserva el historial completo del Leonida original y su trabajo de shaders validado.", en: "Keeps the original Leonida's full history and its validated shader work.", evidence: "https://github.com/ubiquitarianism/leonida#project-status"}
-      - {es: "Pruebas del traductor de shaders en más de 30 combinaciones de GPU y driver.", en: "Shader translator tests on more than 30 GPU and driver combinations.", evidence: "https://github.com/ubiquitarianism/leonida#project-status"}
-    weaknesses:
-      - {es: "Según su README, el juego todavía no arranca.", en: "According to its README, the game does not boot yet.", evidence: "https://github.com/ubiquitarianism/leonida#project-status"}
-      - {es: "El autor original abandonó el proyecto; continuidad incierta.", en: "The original author left; continuity is uncertain.", evidence: "https://vgtimes.com/gaming-news/175543-gta-6-reaches-the-boot-stage-on-pc-as-leonida-creator-quits.html"}
-
   - name: Leonida (Reforge)
     slug: leonida-reforge
     repo: LeonidaReforge/Leonida
@@ -346,7 +312,7 @@ projects:
       - "What to watch: whether it can move that memory into VRAM without going over the card's 16 GB, and whether the patches that switch parts of the game off stop being needed."
     strengths:
       - {es: "Mediciones muy precisas de qué frena cada frame del mundo.", en: "Very precise measurements of what slows each world frame.", evidence: "https://github.com/fablinoo/palmwave#status"}
-      - {es: "Hereda la base de XCL, que ya ejecuta otros juegos completos.", en: "Inherits XCL's base, which already runs other full games.", evidence: "https://github.com/ivall/xcl"}
+      - {es: "Hereda la base de XCL, que ya ejecuta otros juegos completos.", en: "Inherits XCL's base, which already runs other full games.", evidence: "https://github.com/xcl-dev/xcl"}
     weaknesses:
       - {es: "Necesita parches que apagan partes del juego para avanzar.", en: "Needs patches that switch parts of the game off to progress.", evidence: "https://github.com/fablinoo/palmwave#status"}
       - {es: "El mundo no se ve todavía y la VRAM se queda corta.", en: "The world is not visible yet and VRAM runs short.", evidence: "https://github.com/fablinoo/palmwave#status"}
@@ -384,40 +350,6 @@ projects:
     weaknesses:
       - {es: "Con el juego reciente aún no llega a los menús.", en: "With the newer game it does not reach the menus yet.", evidence: "https://github.com/OpenCommunityEdition/OpenScarlett#tested-games"}
       - {es: "El audio de los procesadores de la consola está en silencio.", en: "Audio from the console's sound processors is silent.", evidence: "https://github.com/OpenCommunityEdition/OpenScarlett#project-status"}
-
-  - name: "PercyScarlett"
-    slug: percyscarlett
-    repo: rpatty-dev/PercyScarlett
-    language: "Rust"
-    priority: 12
-    phase: {level: 4, partial: false,
-            note_es: "Con un ejecutable sin modificar muestra el selector de cuenta, vídeo a todo color y las pantallas de configuración inicial, e informa de streaming del mundo. Retiró sus capturas y ya no nombra el título.",
-            note_en: "On an unmodified executable it shows the account picker, full-colour video and first-time setup screens, and reports world streaming. It withdrew its screenshots and no longer names the title."}
-    goal_es: "Capa de traducción en Rust para ejecutar juegos de Xbox Series sin cifrar en Windows 10/11."
-    goal_en: "Rust translation layer to run unencrypted Xbox Series games on Windows 10/11."
-    approach_es: "Mapea el juego dentro de su propio proceso y le da las piezas exclusivas de consola: D3D12.X, memoria XMem, runtime de Xbox, entrada, audio, almacenamiento y red."
-    approach_en: "Maps the game inside its own process and supplies the console-only pieces: D3D12.X, XMem memory, the Xbox runtime, input, audio, storage and networking."
-    technical_es: "Cargador PE propio, réplica de listas de comandos D3D12.X sobre D3D12 de PC, traductor de shaders RDNA2 de vertex y pixel a SM 6.6 y espejo de memoria en VRAM. Con Minecraft (build de Series) crea, guarda y recarga mundos."
-    technical_en: "Own PE loader, D3D12.X command lists replayed on PC D3D12, an RDNA2 vertex and pixel shader lifter to SM 6.6 and a VRAM memory mirror. With Minecraft (Series build) it creates, saves and reloads worlds."
-    requirements_es: "Windows 10/11 x64, el GDK de Microsoft para registrar el juego y modo desarrollador."
-    requirements_en: "Windows 10/11 x64, Microsoft's GDK to register the game, and Developer Mode."
-    kind: layer
-    article_es:
-      - "PercyScarlett es una capa de traducción escrita en Rust con una interfaz pensada para usuarios: biblioteca de juegos, botón de comprobar y botón de lanzar. Su README llama al objetivo \"TheBig6\" con un guiño."
-      - "Como VIctory o XCL, no emula la CPU: carga el juego en su proceso y responde por la consola. Traduce los shaders de vértices y píxeles de la GPU RDNA2 a un formato de PC y reproduce las órdenes gráficas de la consola en Direct3D 12."
-      - "Con Minecraft en su versión de Series ya juega dentro del mundo a unos 45–50 fps en una RTX 2060 SUPER. Con GTA VI muestra el selector de cuenta, el vídeo y las pantallas de configuración inicial, y dice cargar el mundo por detrás."
-      - "Ojo: el proyecto ofrece releases con un ejecutable propio para facilitar su uso. Descárgalo solo desde su página oficial de GitHub, nunca de webs o vídeos de terceros."
-    article_en:
-      - "PercyScarlett is a translation layer written in Rust with a user-facing interface: a game library, a check button and a launch button. Its README calls the target \"TheBig6\" with a wink."
-      - "Like VIctory or XCL, it does not emulate the CPU: it loads the game into its process and answers for the console. It translates the RDNA2 GPU's vertex and pixel shaders into a PC format and replays the console's graphics commands on Direct3D 12."
-      - "With the Series build of Minecraft it already plays in-world at about 45–50 fps on an RTX 2060 SUPER. With GTA VI it shows the account picker, the video and the first-time setup screens, and says it streams the world behind them."
-      - "Careful: the project ships releases with its own executable to make it easier to use. Get it only from its official GitHub page, never from third-party sites or videos."
-    strengths:
-      - {es: "Juega Minecraft (build de Series) dentro del mundo.", en: "Plays Minecraft (Series build) in-world.", evidence: "https://github.com/rpatty-dev/PercyScarlett#status"}
-      - {es: "Interfaz sencilla con autocomprobación que abre un informe en GitHub.", en: "Simple interface with a self-test that opens a GitHub report.", evidence: "https://github.com/rpatty-dev/PercyScarlett#using-it"}
-    weaknesses:
-      - {es: "Retiró sus capturas del juego: lo publicado hoy no se puede contrastar.", en: "It withdrew its game screenshots: what is published today cannot be checked.", evidence: "https://vuyp.github.io/gta6-pc-race/"}
-      - {es: "Solo traduce shaders de vértices y píxeles; el resto, en curso.", en: "Only vertex and pixel shaders translate; the rest is in progress.", evidence: "https://github.com/rpatty-dev/PercyScarlett#status"}
 
   - name: "OpenScarlett"
     slug: openscarlett
