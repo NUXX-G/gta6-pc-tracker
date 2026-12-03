@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T15:18:13Z",
+ "generated": "2026-12-03T15:23:49Z",
  "offline": false,
  "projects": [
   {
@@ -22,10 +22,10 @@
     "full_name": "xcl-dev/xcl",
     "stars": 9076,
     "forks": 1242,
-    "open_issues": 1839,
+    "open_issues": 1838,
     "language": "Rust",
     "license": "GPL-3.0",
-    "pushed_at": "2026-12-03T15:16:33Z",
+    "pushed_at": "2026-12-03T15:19:42Z",
     "created_at": "2026-11-20T20:03:21Z",
     "is_fork": false,
     "default_branch": "main",
@@ -2240,7 +2240,7 @@
     "full_name": "R0Y00/Xbox2Windows",
     "stars": 2095,
     "forks": 241,
-    "open_issues": 240,
+    "open_issues": 241,
     "language": "Python",
     "license": "MIT",
     "pushed_at": "2026-12-03T15:18:23Z",
@@ -4073,10 +4073,10 @@
       ]
      }
     ],
-    "commits_24h": 123,
+    "commits_24h": 122,
     "commits_7d": 1400,
     "commits_sampled": 200,
-    "prs_open": 107,
+    "prs_open": 108,
     "prs_merged_24h": 48,
     "problem_issues": [
      {
@@ -4151,7 +4151,7 @@
     "vendor": 18,
     "input": 12
    },
-   "commits_24h": 123,
+   "commits_24h": 122,
    "commits_7d": 1400,
    "signals_good": [
     {
@@ -8531,7 +8531,7 @@
      }
     ],
     "commits_24h": 17,
-    "commits_7d": 1017,
+    "commits_7d": 1016,
     "commits_sampled": 200,
     "prs_open": 20,
     "prs_merged_24h": 9,
@@ -8631,7 +8631,7 @@
     "other": 10
    },
    "commits_24h": 17,
-   "commits_7d": 1017,
+   "commits_7d": 1016,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -8644,7 +8644,7 @@
     {
      "code": "activity_down",
      "n24": 17,
-     "avg": 166.7,
+     "avg": 166.5,
      "evidence": "https://github.com/brcly/TuxBox/commits"
     },
     {
@@ -13470,6 +13470,52 @@
  ],
  "items": [
   {
+   "id": "bd4b3fd6314b7cf4",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1ybwrsd/",
+   "created": "2026-12-03T15:24:23Z",
+   "kind": "image",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://preview.redd.it/5235wvf84d5i1.jpeg?width=1080&auto=webp&s=06d9e2f804b815ce92ed66479c37dc189f5eb8b9",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1ybwrsd",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "819e8c20782411b1",
+   "source": "reddit",
+   "source_label": "r/GTA6",
+   "url": "https://www.reddit.com/r/GTA6/comments/1ybwppc/",
+   "created": "2026-12-03T15:21:57Z",
+   "kind": "video",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": "4KFtltOe5Uk",
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1ybwppc",
+   "subreddit": "GTA6",
+   "credibility": "unverified"
+  },
+  {
    "id": "a7c5ec76eceafa9d",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -13493,7 +13539,7 @@
    "created": "2026-12-03T14:56:10Z",
    "kind": "discussion",
    "project": null,
-   "score": 4,
+   "score": 5,
    "comments": 1,
    "lang": null,
    "by_owner": false,
@@ -13694,17 +13740,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "a8584582ebf6656c",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=X4THzEMNhLU",
-   "thumb": "https://i.ytimg.com/vi/X4THzEMNhLU/hqdefault.jpg",
-   "embed": "X4THzEMNhLU",
-   "source": "youtube",
-   "source_label": "YouTube · Blade YT",
-   "created": "2026-12-03T12:22:36Z",
    "credibility": "unverified"
   },
   {
@@ -14124,7 +14159,7 @@
    "embed": "1QiiZoe-Vgo",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T19:22:30Z",
+   "created": "2026-12-02T19:27:16Z",
    "credibility": "unverified"
   },
   {
@@ -14184,7 +14219,7 @@
    "embed": "xrELM1v867c",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-02T16:22:30Z",
+   "created": "2026-12-02T16:27:22Z",
    "credibility": "false"
   },
   {
@@ -14211,18 +14246,7 @@
    "embed": "I55jWdntWpw",
    "source": "youtube",
    "source_label": "YouTube · Blackset Gaming",
-   "created": "2026-12-02T15:22:36Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "e180524fa6a7e698",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
-   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
-   "embed": "XFmJHHy7rlY",
-   "source": "youtube",
-   "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T15:22:24Z",
+   "created": "2026-12-02T15:27:16Z",
    "credibility": "unverified"
   },
   {
@@ -14323,6 +14347,29 @@
    "credibility": "unverified"
   },
   {
+   "id": "e2831e54e76f269b",
+   "source": "reddit",
+   "source_label": "r/pcgaming",
+   "url": "https://www.reddit.com/r/pcgaming/comments/1yabwgk/",
+   "created": "2026-12-01T19:01:19Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "full",
+   "post_id": "1yabwgk",
+   "subreddit": "pcgaming",
+   "credibility": "unverified"
+  },
+  {
    "id": "865a25058783ae96",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -14370,28 +14417,6 @@
    "embed": null,
    "credibility": "false",
    "headline": "GTA 6’s \"best\" PC port hits setback, as developer shares hilarious insight"
-  },
-  {
-   "id": "97f8f5cd52845f78",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=fEB7ND7tk4c",
-   "thumb": "https://i.ytimg.com/vi/fEB7ND7tk4c/hqdefault.jpg",
-   "embed": "fEB7ND7tk4c",
-   "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-01T15:22:24Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "eee0c28db76dbb8e",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
-   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
-   "embed": "7EEhrmG7HOY",
-   "source": "youtube",
-   "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T15:22:22Z",
-   "credibility": "unverified"
   },
   {
    "id": "550fc483f28c750a",
@@ -14579,7 +14604,7 @@
    "embed": "aLuWP_O8LuE",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-11-30T15:22:28Z",
+   "created": "2026-11-30T15:27:22Z",
    "credibility": "false"
   },
   {
@@ -15003,6 +15028,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "9175f396969254b9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XQXeT9cPU1k",
+   "thumb": "https://i.ytimg.com/vi/XQXeT9cPU1k/hqdefault.jpg",
+   "embed": "XQXeT9cPU1k",
+   "source": "youtube",
+   "source_label": "YouTube · Stack Future",
+   "created": "2026-11-27T15:27:22Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "51ae247eb8cb9a21",
    "source": "hn",
    "source_label": "Hacker News",
@@ -15134,27 +15170,15 @@
    "embed": null,
    "credibility": "community",
    "headline": "While gamers wait for GTA 6's PC port, modders have already bypassed its 30 FPS limit on jailbroken PS5 consoles"
-  },
-  {
-   "id": "719b2c02021c8ad8",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=NESB8sRHAWI",
-   "thumb": "https://i.ytimg.com/vi/NESB8sRHAWI/hqdefault.jpg",
-   "embed": "NESB8sRHAWI",
-   "source": "youtube",
-   "source_label": "YouTube · GitTube",
-   "created": "2026-11-26T15:22:39Z",
-   "credibility": "unverified"
   }
  ],
  "events": [
   {
    "kind": "commits",
-   "n": 9,
+   "n": 1,
    "areas": [
-    "docs",
-    "gpu",
-    "loader"
+    "loader",
+    "docs"
    ],
    "created": "2026-12-03T15:18:22Z",
    "url": "https://github.com/R0Y00/Xbox2Windows/commits",
@@ -18213,28 +18237,11 @@
   "b8e21fdd27ef55a2"
  ],
  "media": [
-  "a8584582ebf6656c",
   "fd91a9c716ff1b50",
   "1983c5020ff5e6a2",
-  "e180524fa6a7e698",
-  "97f8f5cd52845f78",
-  "eee0c28db76dbb8e",
-  "719b2c02021c8ad8"
+  "9175f396969254b9"
  ],
  "media_items": [
-  {
-   "id": "a8584582ebf6656c",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=X4THzEMNhLU",
-   "thumb": "https://i.ytimg.com/vi/X4THzEMNhLU/hqdefault.jpg",
-   "embed": "X4THzEMNhLU",
-   "source": "youtube",
-   "source_label": "YouTube · Blade YT",
-   "created": "2026-12-03T12:22:36Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
   {
    "id": "fd91a9c716ff1b50",
    "kind": "video",
@@ -18243,7 +18250,7 @@
    "embed": "1QiiZoe-Vgo",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T19:22:30Z",
+   "created": "2026-12-02T19:27:16Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -18256,59 +18263,20 @@
    "embed": "I55jWdntWpw",
    "source": "youtube",
    "source_label": "YouTube · Blackset Gaming",
-   "created": "2026-12-02T15:22:36Z",
+   "created": "2026-12-02T15:27:16Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "e180524fa6a7e698",
+   "id": "9175f396969254b9",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
-   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
-   "embed": "XFmJHHy7rlY",
+   "url": "https://www.youtube.com/watch?v=XQXeT9cPU1k",
+   "thumb": "https://i.ytimg.com/vi/XQXeT9cPU1k/hqdefault.jpg",
+   "embed": "XQXeT9cPU1k",
    "source": "youtube",
-   "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T15:22:24Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "97f8f5cd52845f78",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=fEB7ND7tk4c",
-   "thumb": "https://i.ytimg.com/vi/fEB7ND7tk4c/hqdefault.jpg",
-   "embed": "fEB7ND7tk4c",
-   "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-01T15:22:24Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "eee0c28db76dbb8e",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
-   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
-   "embed": "7EEhrmG7HOY",
-   "source": "youtube",
-   "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T15:22:22Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "719b2c02021c8ad8",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=NESB8sRHAWI",
-   "thumb": "https://i.ytimg.com/vi/NESB8sRHAWI/hqdefault.jpg",
-   "embed": "NESB8sRHAWI",
-   "source": "youtube",
-   "source_label": "YouTube · GitTube",
-   "created": "2026-11-26T15:22:39Z",
+   "source_label": "YouTube · Stack Future",
+   "created": "2026-11-27T15:27:22Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -19555,7 +19523,7 @@
   },
   {
    "code": "dropped",
-   "n": 55
+   "n": 54
   }
  ],
  "trackers": [
@@ -19620,9 +19588,9 @@
  },
  "max_reached": 5,
  "stats": {
-  "dropped_legal": 55,
+  "dropped_legal": 54,
   "dropped_spoiler": 12,
-  "http_calls": 447
+  "http_calls": 371
  },
  "phase_changes": [
   {
@@ -19843,8 +19811,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-03T14:44:38Z",
-  "lag_h": 0.6,
+  "newest": "2026-12-03T15:24:23Z",
+  "lag_h": -0.0,
   "stale": false
  }
 }
