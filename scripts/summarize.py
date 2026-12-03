@@ -126,7 +126,10 @@ def project_view(T: dict[str, Any], lang: str, p: dict[str, Any], now: datetime)
     strengths = [{"text": s[lang], "evidence": s["evidence"], "manual": True} for s in cfg.get("strengths", [])]
     weaknesses = [{"text": s[lang], "evidence": s["evidence"], "manual": True} for s in cfg.get("weaknesses", [])]
     good = [{"text": signal_text(T, s), "evidence": s["evidence"], "manual": False} for s in p["signals_good"]]
-    bad = [{"text": signal_text(T, s), "evidence": s["evidence"], "manual": False} for s in p["signals_bad"]]
+    bad = [
+        {"text": signal_text(T, s), "evidence": None if s["code"] == "dmca" else s["evidence"], "manual": False}
+        for s in p["signals_bad"]
+    ]
     estimates = []
     for e in p["estimates"]:
         if e.get("stale"):

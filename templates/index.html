@@ -113,7 +113,6 @@
       <li class="removed__item card">
         <p class="removed__name"><a href="{{ site.base }}{{ path_for(lang, 'project', p.slug) }}">{{ p.name }}</a> {{ m.status_badge(p.status, p.status_label) }}</p>
         <p class="removed__last"><span class="muted">{{ T.sections.removed_last }}:</span> {{ p.phase_label }} · {{ p.phase_name }} <span class="muted">({{ p.score|round|int }} %)</span></p>
-        {% if p.notice_url %}<p class="removed__notice"><a href="{{ p.notice_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.sections.removed_notice }} ↗</a>{% if p.dmca and p.dmca.date %} <span class="muted">· {{ p.dmca.date }}</span>{% endif %}</p>{% endif %}
       </li>
       {% endfor %}
     </ul>

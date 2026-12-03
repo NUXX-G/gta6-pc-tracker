@@ -83,24 +83,6 @@ links:
     title_en: "GamesRadar: an unofficial port is scrapped after its chat server goes down"
     why_es: "Otra versión del cierre de Leonida; la causa sigue sin confirmar."
     why_en: "Another account of Leonida's shutdown; the cause remains unconfirmed."
-  - url: "https://www.notebookcheck.net/As-GTA-6-PC-port-gets-closer-to-becoming-playable-Rockstar-is-reportedly-taking-action-against-modders-and-Discord-communities.1458181.0.html"
-    type: press
-    lang: en
-    project: null
-    date: "2026-11-24"
-    title_es: "Notebookcheck: informes de acciones contra comunidades de modding"
-    title_en: "Notebookcheck: reports of action against modding communities"
-    why_es: "Contexto legal: por qué algunos repos desaparecen sin aviso DMCA público."
-    why_en: "Legal context: why some repos vanish without a public DMCA notice."
-  - url: "https://vgtimes.com/gaming-news/175557-take-two-targets-hundreds-of-unofficial-gta-5-ports-on-github.html"
-    type: press
-    lang: en
-    project: null
-    date: "2026-11-24"
-    title_es: "VGTimes: Take-Two retira cientos de repos de ports no oficiales de otro título"
-    title_en: "VGTimes: Take-Two removes hundreds of unofficial port repos of another title"
-    why_es: "Precedente útil para entender el riesgo de retirada por DMCA."
-    why_en: "Useful precedent for understanding DMCA takedown risk."
   - url: "https://vgtimes.com/gaming-news/175531-unverified-gta-6-pc-videos-show-menus-not-gameplay.html"
     type: press
     lang: en
@@ -146,15 +128,6 @@ links:
     title_en: "Hacker News: technical discussion of the executable surfacing"
     why_es: "Comentarios de gente de emulación y recompilación sobre la viabilidad."
     why_en: "Comments from emulation and recompilation people on feasibility."
-  - url: "https://news.ycombinator.com/item?id=50622638"
-    type: thread
-    lang: en
-    project: leonida-continued
-    date: "2026-11-24"
-    title_es: "Hacker News: debate sobre la retirada del repositorio de Leonida"
-    title_en: "Hacker News: discussion of the Leonida repository removal"
-    why_es: "Discusión sobre DMCA, GitHub y continuidad de los proyectos."
-    why_en: "Discussion of DMCA, GitHub and project continuity."
   - url: "https://github.com/Marvisak/VIctory/blob/main/docs/architecture.md"
     type: repo
     lang: en
@@ -209,12 +182,3 @@ links:
     title_en: "Five Star Recomp: wiki status page"
     why_es: "Detalle y cifras del avance, más completo que el README."
     why_en: "Details and numbers on progress, fuller than the README."
-  - url: "https://github.com/github/dmca"
-    type: repo
-    lang: en
-    project: null
-    date: null
-    title_es: "Registro público de avisos DMCA de GitHub"
-    title_en: "GitHub's public DMCA notice log"
-    why_es: "Donde se comprueba si una retirada fue por DMCA o la hizo su autor."
-    why_en: "Where to check whether a removal was a DMCA notice or the author's own decision."

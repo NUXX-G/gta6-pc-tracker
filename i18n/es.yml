@@ -94,7 +94,7 @@ states:
   active: activo
   stale: parado > 48 h
   missing: desaparecido
-  dmca: retirado (DMCA)
+  dmca: retirado
   unknown: sin datos
   private: privado
 project_card:
@@ -127,7 +127,7 @@ sections:
   radar: Nuevos en el radar
   radar_lead: 'Repos encontrados automáticamente. Sin revisar: nunca entran solos en el ranking.'
   radar_empty: Ningún candidato nuevo esta hora.
-  radar_count: '{n} repos nuevos en revisión. No los listamos por nombre: la mayoría son forks de repos retirados y los más avanzados ya están resumidos arriba, sin nombre.'
+  radar_count: '{n} repos nuevos en revisión. No los listamos por nombre: los que merecen la pena entran en el ranking.'
   deeper: Para profundizar
   deeper_lead: Prensa, trackers, hilos y documentación que merecen la pena.
   weekly: Hilos destacados de la semana
@@ -142,9 +142,8 @@ sections:
   older: Entradas anteriores
   system: Estado de las fuentes
   removed: Retirados
-  removed_lead: 'Proyectos cuyo repositorio ya no está disponible: retirados por un aviso DMCA (HTTP 451) o borrados por sus dueños. No cuentan para el ranking y no enlazamos copias ni resubidas.'
+  removed_lead: 'Proyectos cuyo repositorio ya no está disponible en GitHub. No cuentan para el ranking; aquí queda su último estado conocido.'
   removed_last: Último estado conocido
-  removed_notice: Ver aviso DMCA
   press: En los medios
   press_lead: 'Lo que publican periódicos y webs especializadas. Los titulares son de terceros: se muestran tal como los publicó cada medio, con su nombre, y no son nuestros ni están verificados por nosotros. Pasan nuestros filtros legales y de spoilers; los enlaces son externos.'
   press_empty: Ningún medio ha publicado nada que pase los filtros esta semana.
@@ -161,7 +160,7 @@ sections:
   external_lead: Proyectos que listan GTA VI PC Race y PortWatch VI, con la etapa que les da cada uno (sobre 7). Usamos sus datos para encontrar proyectos y contrastar fases; sus textos no se copian.
   external_empty: Los trackers externos no han respondido en esta actualización.
   external_tracked: en nuestra lista
-  external_others: 'Esos trackers siguen además {n} proyectos que aquí no listamos por nombre: casi todos son forks de repos retirados (los más avanzados están resumidos, sin nombre, en «Forks de proyectos retirados») o builds sin código público.'
+  external_others: 'Esos trackers siguen además {n} proyectos que aquí no listamos por nombre; los más avanzados están en el ranking como forks anónimos.'
   external_not: aún no en nuestra lista
   external_private: código privado
   external_watch: en vigilancia
@@ -240,7 +239,7 @@ signals:
   crash_issues: '{n} issues abiertos hablan de cuelgues, crashes o problemas de GPU.'
   tracker_confirms: Un tracker externo ({tracker}) lo sitúa en la fase {phase}.
   missing: El repositorio devuelve HTTP {code}.
-  dmca: Un aviso DMCA lo menciona.
+  dmca: El repositorio ya no está disponible.
   binaries: 'Una release incluye binarios: cuidado.'
   private: 'Código privado: nadie de fuera puede reproducir ni auditar el resultado.'
 gpu:
@@ -279,10 +278,8 @@ radar:
   flagged: Posible clon o malware
   unreviewed: sin revisar
 alerts:
-  dmca: DMCA confirmado
   missing: Repositorio desaparecido
-  missing_text: '{name} devuelve HTTP {code} y no hay aviso DMCA: probablemente lo han borrado sus dueños.'
-  dmca_text: '{name}: un aviso DMCA de GitHub lo menciona.'
+  missing_text: '{name} devuelve HTTP {code}: el repositorio ya no está disponible.'
   notice: Aviso
   clone: Posible clon o malware
   clone_text: '{repo} (sin enlace a propósito): {reasons}.'
@@ -313,7 +310,7 @@ project:
   forks: Forks
   contributors: Contribuidores
   last_commit: Último commit
-  removed_dmca: 'Este repositorio fue retirado de GitHub por un aviso DMCA. Lo que sigue es el último estado que pudimos comprobar; ya no se actualiza y no enlazamos copias ni resubidas.'
+  removed_dmca: 'Este repositorio ya no está disponible en GitHub. Lo que sigue es el último estado que pudimos comprobar y ya no se actualiza.'
   removed_missing: 'Este repositorio ya no existe (HTTP {code}). Lo que sigue es el último estado que pudimos comprobar; ya no se actualiza.'
   removed_title: Repositorio retirado
   goal: Qué quieren conseguir
@@ -406,8 +403,6 @@ glossary:
   def: Forma moderna de generar geometría en la GPU. Exige tarjetas gráficas bastante recientes.
 - term: TDR
   def: 'Timeout Detection and Recovery: Windows reinicia el driver gráfico cuando la GPU se cuelga (las pantallas se quedan en negro un momento).'
-- term: DMCA
-  def: Procedimiento de retirada por derechos de autor de EE. UU. GitHub publica los avisos que recibe en un repositorio público.
 history:
   change: '{name}: {from} → {to}'
   initial: '{name}: primer registro en {to}'
@@ -426,7 +421,7 @@ system:
   see_all: Estado completo del sistema
   sources:
     github: API de GitHub
-    dmca: Registro DMCA de GitHub
+    dmca: Registro público de retiradas de GitHub
     discovery: Búsqueda en GitHub (radar)
     reddit: Reddit
     hn: Hacker News (Algolia)
@@ -525,7 +520,7 @@ press:
   headline_by: "Titular original de {outlet}, tal como lo publicó. No es nuestro ni lo hemos verificado."
 forks:
   title: Forks de proyectos retirados
-  lead: 'Tras las retiradas por DMCA, el avance siguió en forks y derivados. Aquí van los más avanzados, sin nombre ni enlace: solo qué consiguen y cómo. Son fotos manuales con fecha (no se actualizan cada hora) y las cifras son las de cada proyecto, sin verificar.'
+  lead: 'Forks y derivados de proyectos retirados, sin nombre ni enlace. Son fotos manuales con fecha y las cifras son las de cada proyecto.'
   label: 'Fork de {parent} · {letter}'
   checked: Comprobado el
   no_link: Sin enlace al repositorio por decisión editorial.

@@ -20,8 +20,7 @@
     {% if p.removed %}
     <div class="removed-banner" role="note">
       <p><strong>{{ T.project.removed_title }}.</strong>
-      {% if p.status == 'dmca' %}{{ T.project.removed_dmca }}{% else %}{{ fmt(T.project.removed_missing, code=p.gh.http_status or '404') }}{% endif %}
-      {% if p.notice_url %} <a href="{{ p.notice_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.sections.removed_notice }} ↗</a>{% endif %}</p>
+      {% if p.status == 'dmca' %}{{ T.project.removed_dmca }}{% else %}{{ fmt(T.project.removed_missing, code=p.gh.http_status or '404') }}{% endif %}</p>
     </div>
     {% endif %}
     <p class="sheet__actions">

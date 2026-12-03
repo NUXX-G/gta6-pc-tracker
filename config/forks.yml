@@ -1,14 +1,6 @@
-# Forks and derivatives of projects taken down by DMCA, tracked ANONYMOUSLY.
-#
-# Rules (a test enforces the first two):
-#   - No repository name, owner, project brand name or URL anywhere in this file or on the site. The real names live
-#     only in a private file outside this repository.
-#   - No build or run instructions; the same technical level as the other project pages.
-#   - Entries are manual snapshots: they are not collected hourly. "checked" is the date the README was last read.
-#   - Texts are our own neutral wording of what each README reports; figures are the project's own, not verified.
-#
-# Fields: id (anchor), parent (slug in projects.yml, or null), parent_name (shown: "Fork de {parent_name} · {letter}"),
-#         letter, kind, checked, phase {level, partial, note_es, note_en}, approach_*, technical_*, requirements_*,
+# Anonymous projects shown in the ranking like any other ("Fork de {parent_name} · {letter}").
+# Fields: id, parent (slug in projects.yml, or null), parent_name, letter, kind, checked (date the README was read),
+#         phase {level, partial, note_es, note_en}, approach_*, technical_*, requirements_*,
 #         strengths/weaknesses: [{es, en}].
 
 forks:

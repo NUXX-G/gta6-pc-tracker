@@ -295,7 +295,7 @@ def analyse_project(
     if status == "missing":
         bad.append({"code": "missing", "code_http": base.get("http_status"), "evidence": repo_url})
     if status == "dmca":
-        bad.append({"code": "dmca", "evidence": dmca["url"]})
+        bad.append({"code": "dmca", "evidence": None})
     bin_rel = [r for r in base.get("releases", []) if r.get("has_binaries")]
     if bin_rel:
         bad.append({"code": "binaries", "evidence": f"{repo_url}/releases"})

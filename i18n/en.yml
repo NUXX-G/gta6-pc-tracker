@@ -94,7 +94,7 @@ states:
   active: active
   stale: stalled > 48 h
   missing: gone
-  dmca: taken down (DMCA)
+  dmca: taken down
   unknown: no data
   private: private
 project_card:
@@ -127,7 +127,7 @@ sections:
   radar: New on the radar
   radar_lead: 'Repos found automatically. Unreviewed: they never enter the ranking on their own.'
   radar_empty: No new candidates this hour.
-  radar_count: '{n} new repos under review. We do not list them by name: most are forks of taken-down repos, and the most advanced are already summarised above, unnamed.'
+  radar_count: '{n} new repos under review. We do not list them by name: the ones worth it join the ranking.'
   deeper: Dig deeper
   deeper_lead: Press, trackers, threads and docs worth your time.
   weekly: Hot threads this week
@@ -142,9 +142,8 @@ sections:
   older: Older entries
   system: Source status
   removed: Taken down
-  removed_lead: 'Projects whose repository is no longer available: removed by a DMCA notice (HTTP 451) or deleted by their owners. They do not count towards the ranking and we do not link copies or re-uploads.'
+  removed_lead: 'Projects whose repository is no longer available on GitHub. They do not count towards the ranking; their last known state stays here.'
   removed_last: Last known state
-  removed_notice: See DMCA notice
   press: In the media
   press_lead: 'What newspapers and specialist sites publish. Headlines are third-party: shown as each outlet published them, with its name, and they are not ours nor verified by us. They pass our legal and spoiler filters; links are external.'
   press_empty: No outlet has published anything that passes the filters this week.
@@ -161,7 +160,7 @@ sections:
   external_lead: Projects listed by GTA VI PC Race and PortWatch VI, with the stage each gives them (out of 7). We use their data to find projects and cross-check phases; their text is not copied.
   external_empty: The external trackers did not respond in this update.
   external_tracked: on our list
-  external_others: 'Those trackers also follow {n} more projects we do not list by name here: almost all are forks of taken-down repos (the most advanced are summarised, unnamed, under “Forks of taken-down projects”) or builds with no public code.'
+  external_others: 'Those trackers also follow {n} more projects we do not list by name; the most advanced are in the ranking as anonymous forks.'
   external_not: not on our list yet
   external_private: private code
   external_watch: watchlist
@@ -240,7 +239,7 @@ signals:
   crash_issues: '{n} open issues mention crashes, hangs or GPU problems.'
   tracker_confirms: An external tracker ({tracker}) places it at phase {phase}.
   missing: The repository returns HTTP {code}.
-  dmca: A DMCA notice mentions it.
+  dmca: The repository is no longer available.
   binaries: 'A release ships binaries: be careful.'
   private: 'Private code: nobody outside can reproduce or audit the result.'
 gpu:
@@ -279,10 +278,8 @@ radar:
   flagged: Possible clone or malware
   unreviewed: unreviewed
 alerts:
-  dmca: DMCA confirmed
   missing: Repository gone
-  missing_text: '{name} returns HTTP {code} and there is no DMCA notice: probably removed by its owners.'
-  dmca_text: '{name}: a GitHub DMCA notice mentions it.'
+  missing_text: '{name} returns HTTP {code}: the repository is no longer available.'
   notice: Notice
   clone: Possible clone or malware
   clone_text: '{repo} (not linked on purpose): {reasons}.'
@@ -313,7 +310,7 @@ project:
   forks: Forks
   contributors: Contributors
   last_commit: Last commit
-  removed_dmca: 'This repository was taken down from GitHub by a DMCA notice. What follows is the last state we could check; it is no longer updated and we do not link copies or re-uploads.'
+  removed_dmca: 'This repository is no longer available on GitHub. What follows is the last state we could check and it is no longer updated.'
   removed_missing: 'This repository no longer exists (HTTP {code}). What follows is the last state we could check; it is no longer updated.'
   removed_title: Repository taken down
   goal: What they want to achieve
@@ -406,8 +403,6 @@ glossary:
   def: A modern way to build geometry on the GPU. It needs fairly recent graphics cards.
 - term: TDR
   def: 'Timeout Detection and Recovery: Windows resets the graphics driver when the GPU hangs (screens go black for a moment).'
-- term: DMCA
-  def: A US copyright takedown procedure. GitHub publishes the notices it receives in a public repository.
 history:
   change: '{name}: {from} → {to}'
   initial: '{name}: first recorded at {to}'
@@ -426,7 +421,7 @@ system:
   see_all: Full system status
   sources:
     github: GitHub API
-    dmca: GitHub DMCA log
+    dmca: GitHub's public removals log
     discovery: GitHub search (radar)
     reddit: Reddit
     hn: Hacker News (Algolia)
@@ -525,7 +520,7 @@ press:
   headline_by: "Original headline by {outlet}, as published. Not ours and not verified by us."
 forks:
   title: Forks of taken-down projects
-  lead: 'After the DMCA takedowns, progress carried on in forks and derivatives. These are the most advanced, without names or links: only what they achieve and how. They are dated manual snapshots (not updated hourly) and the figures are each project''s own, not verified.'
+  lead: 'Forks and derivatives of taken-down projects, without names or links. Dated manual snapshots; the figures are each project''s own.'
   label: '{parent} fork · {letter}'
   checked: Checked on
   no_link: No link to the repository, by editorial choice.

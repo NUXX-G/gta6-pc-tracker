@@ -374,21 +374,12 @@ def view_model(
     hoaxes = 0
     for a in data["alerts"]:
         c = a["code"]
-        if c == "dmca":
-            alerts_view.append(
-                {
-                    "kind": "bad",
-                    "title": T["alerts"]["dmca"],
-                    "text": fmt(T["alerts"]["dmca_text"], name=a["name"]),
-                    "url": _safe_link(a["url"]),
-                }
-            )
-        elif c == "missing":
+        if c in ("dmca", "missing"):
             alerts_view.append(
                 {
                     "kind": "gone",
                     "title": T["alerts"]["missing"],
-                    "text": fmt(T["alerts"]["missing_text"], name=a["name"], code=a.get("http") or "?"),
+                    "text": fmt(T["alerts"]["missing_text"], name=a["name"], code=a.get("http") or 451),
                 }
             )
         elif c == "binaries":
