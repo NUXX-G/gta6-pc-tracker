@@ -214,7 +214,7 @@ def project_view(T: dict[str, Any], lang: str, p: dict[str, Any], now: datetime)
 
 def fork_view(T: dict[str, Any], lang: str, f: dict[str, Any]) -> dict[str, Any]:
     """An anonymous fork of a taken-down project (config/forks.yml), shaped like project_view so every template
-    treats it as a normal project. It never carries a name, owner or URL of the real repository."""
+    treats it as a normal project. With `name` and `repo` set it shows the real name and links the repository."""
     from analyze import score_for
 
     phase = {"level": int(f["phase"]["level"]), "partial": bool(f["phase"].get("partial"))}
@@ -226,7 +226,7 @@ def fork_view(T: dict[str, Any], lang: str, f: dict[str, Any]) -> dict[str, Any]
     parent = f.get("parent")
     return {
         "slug": "fork-" + f["id"],
-        "name": fmt(T["forks"]["label"], parent=f["parent_name"], letter=f["letter"]),
+        "name": f.get("name") or fmt(T["forks"]["label"], parent=f["parent_name"], letter=f["letter"]),
         "anonymous": True,
         "private": True,
         "removed": False,
@@ -239,8 +239,8 @@ def fork_view(T: dict[str, Any], lang: str, f: dict[str, Any]) -> dict[str, Any]
         "based_on_view": [{"slug": parent, "name": all_cfg[parent]["name"]}] if parent in all_cfg else [],
         "article": [],
         "link": None,
-        "url": None,
-        "repo": "",
+        "url": f"https://github.com/{f['repo']}" if f.get("repo") else None,
+        "repo": f.get("repo", ""),
         "goal": note,
         "approach": f.get(f"approach_{lang}", ""),
         "technical": f.get(f"technical_{lang}", ""),

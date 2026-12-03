@@ -29,6 +29,9 @@
       {% elif not p.private %}
       <a class="btn" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project.repo_btn }} ↗</a>
       <code class="sheet__repo">{{ p.repo }}</code>
+      {% elif p.anonymous and p.url %}
+      <a class="btn" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project.repo_btn }} ↗</a>
+      <code class="sheet__repo">{{ p.repo }}</code> <span class="muted">{{ T.forks.checked }} {{ p.checked }}</span>
       {% elif p.anonymous %}
       <span class="badge badge--muted">{{ T.forks.no_link }}</span> <span class="muted">{{ T.forks.checked }} {{ p.checked }}</span>
       {% else %}

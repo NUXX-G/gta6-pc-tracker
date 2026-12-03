@@ -1,10 +1,12 @@
 # Anonymous projects shown in the ranking like any other ("Fork de {parent_name} · {letter}").
-# Fields: id, parent (slug in projects.yml, or null), parent_name, letter, kind, checked (date the README was read),
+# Fields: id, name, repo (owner/name on GitHub), parent (slug in projects.yml, or null), parent_name, letter, kind, checked (date the README was read),
 #         phase {level, partial, note_es, note_en}, approach_*, technical_*, requirements_*,
 #         strengths/weaknesses: [{es, en}].
 
 forks:
   - id: victory-a
+    name: "El1xr"
+    repo: kylepelham/El1xr
     parent: victory
     parent_name: VIctory
     letter: A
@@ -27,6 +29,8 @@ forks:
       - {es: "Aún no llega a 30 fps (~42 ms por frame frente a 33,3).", en: "Not at 30 fps yet (~42 ms per frame against 33.3)."}
 
   - id: victory-b
+    name: "Copperframe"
+    repo: XaviFortes/Copperframe
     parent: victory
     parent_name: VIctory
     letter: B
@@ -49,6 +53,8 @@ forks:
       - {es: "Medido sobre todo en una sola tarjeta (RX 7900 XT).", en: "Measured mostly on a single card (RX 7900 XT)."}
 
   - id: victory-c
+    name: "foxhound"
+    repo: readmet3xt-lab/foxhound
     parent: victory
     parent_name: VIctory
     letter: C
@@ -71,6 +77,8 @@ forks:
       - {es: "En portátiles con 8 GB se queda por debajo de 30 fps en cualquier modo.", en: "On 8 GB laptops it stays under 30 fps in every mode."}
 
   - id: victory-d
+    name: "VIctory-Hydra"
+    repo: ToLIManl/VIctory-Hydra
     parent: victory
     parent_name: VIctory
     letter: D
@@ -93,6 +101,8 @@ forks:
       - {es: "Mezcla parches de muchos forks: cuesta saber qué aporta cada uno.", en: "Mixes patches from many forks: hard to tell what each one brings."}
 
   - id: victory-e
+    name: "Leonida Continued"
+    repo: ubiquitarianism/leonida
     parent: victory
     parent_name: VIctory
     letter: E
@@ -114,6 +124,8 @@ forks:
       - {es: "Va a la mitad del frame rate de la consola, más o menos.", en: "Runs at about half the console's frame rate."}
 
   - id: victory-f
+    name: "NVIctory"
+    repo: n-romanovich/NVIctory
     parent: victory
     parent_name: VIctory
     letter: F
@@ -136,6 +148,8 @@ forks:
       - {es: "12 fps reales a 4K: la cifra de 32 incluye frames generados.", en: "12 real fps at 4K: the 32 figure includes generated frames."}
 
   - id: victory-g
+    name: "LucVIa"
+    repo: Lkxex/LucVIa
     parent: victory
     parent_name: VIctory
     letter: G
@@ -157,6 +171,8 @@ forks:
       - {es: "Rendimiento sostenido en todo el prólogo sin verificar.", en: "Sustained performance across the whole prologue not verified."}
 
   - id: victory-h
+    name: "victory-low-end"
+    repo: caiocpl/victory-low-end
     parent: victory
     parent_name: VIctory
     letter: H
@@ -177,6 +193,8 @@ forks:
       - {es: "El driver se reinició dos veces en unas dos horas de juego.", en: "The driver reset twice in about two hours of play."}
 
   - id: victory-i
+    name: "ArcLab"
+    repo: TeoAra/ArcLab
     parent: victory
     parent_name: VIctory
     letter: I
@@ -197,6 +215,8 @@ forks:
       - {es: "Faltan superficies, hay artefactos triangulares y la carga de texturas va lenta.", en: "Missing surfaces, triangle artifacts and slow texture streaming."}
 
   - id: victory-j
+    name: "PercyScarlett"
+    repo: rpatty-dev/PercyScarlett
     parent: victory
     parent_name: VIctory
     letter: J
@@ -217,6 +237,8 @@ forks:
       - {es: "2–3 fps: lejos de ser jugable.", en: "2–3 fps: far from playable."}
 
   - id: victory-k
+    name: "sixseven"
+    repo: fabionfsc/sixseven
     parent: victory
     parent_name: VIctory
     letter: K
@@ -237,6 +259,8 @@ forks:
       - {es: "Sin cifras públicas de hasta dónde llega: la fase es una estimación nuestra a partir de su base.", en: "No public figures on how far it gets: the phase is our estimate from its base."}
 
   - id: leonida-a
+    name: "leonida-ce"
+    repo: IAmNotSiob/leonida-ce
     parent: null
     parent_name: Leonida
     letter: A

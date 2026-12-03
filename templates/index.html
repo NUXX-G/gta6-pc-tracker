@@ -99,7 +99,7 @@
       </details>
       <p class="pcard__links">
         <a class="pcard__more" href="{{ site.base }}{{ path_for(lang, 'project', p.slug) }}">{{ T.project_card.full }} <span aria-hidden="true">→</span></a>
-        {% if not p.private %}<a class="pcard__repo" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project_card.repo }} ↗<span class="sr-only"> {{ p.repo }}</span></a>{% elif p.anonymous %}<span class="pcard__repo muted">{{ T.forks.no_link_short }}</span>{% else %}<span class="pcard__repo muted">{{ T.project_card.private }}</span>{% endif %}
+        {% if not p.private %}<a class="pcard__repo" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project_card.repo }} ↗<span class="sr-only"> {{ p.repo }}</span></a>{% elif p.anonymous and p.url %}<a class="pcard__repo" href="{{ p.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ T.project_card.repo }} ↗<span class="sr-only"> {{ p.repo }}</span></a>{% elif p.anonymous %}<span class="pcard__repo muted">{{ T.forks.no_link_short }}</span>{% else %}<span class="pcard__repo muted">{{ T.project_card.private }}</span>{% endif %}
       </p>
     </li>
     {% endfor %}
