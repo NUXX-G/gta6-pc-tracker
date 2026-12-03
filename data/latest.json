@@ -1,253 +1,12 @@
 {
- "generated": "2026-12-03T13:53:29Z",
+ "generated": "2026-12-03T15:18:13Z",
  "offline": false,
  "projects": [
   {
-   "slug": "victory",
-   "name": "VIctory",
-   "repo": "Marvisak/VIctory",
-   "url": "https://github.com/Marvisak/VIctory",
-   "private": false,
-   "kind": "layer",
-   "based_on": [],
-   "priority": 1,
-   "status": "dmca",
-   "available": true,
-   "gh": {
-    "slug": "victory",
-    "repo": "Marvisak/VIctory",
-    "url": "https://github.com/Marvisak/VIctory",
-    "http_status": 451,
-    "exists": false
-   },
-   "auto_phase": {
-    "level": 5,
-    "partial": false
-   },
-   "phase": {
-    "level": 5,
-    "partial": false,
-    "source": "manual"
-   },
-   "score": 70.0,
-   "areas_24h": {},
-   "areas_7d": {},
-   "commits_24h": 0,
-   "commits_7d": 0,
-   "signals_good": [
-    {
-     "code": "tracker_confirms",
-     "tracker": "GTA VI PC Race",
-     "phase": 7,
-     "evidence": "https://vuyp.github.io/gta6-pc-race/"
-    }
-   ],
-   "signals_bad": [
-    {
-     "code": "dmca",
-     "evidence": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md"
-    }
-   ],
-   "trackers": [
-    {
-     "tracker": "GTA VI PC Race",
-     "url": "https://vuyp.github.io/gta6-pc-race/",
-     "phase": 7
-    },
-    {
-     "tracker": "PortWatch VI",
-     "url": "https://portwatch-vi.xyz/",
-     "phase": 4
-    }
-   ],
-   "claims": [],
-   "gpu": {
-    "nvidia": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "amd": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "intel": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    }
-   },
-   "estimates": [
-    {
-     "to": 6,
-     "stale": true
-    },
-    {
-     "to": 7,
-     "stale": true
-    }
-   ],
-   "dmca": {
-    "name": "2026-12-01-take-two-6.md",
-    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md",
-    "date": "2026-12-01"
-   }
-  },
-  {
-   "slug": "anyxboxx",
-   "name": "AnyXboxX",
-   "repo": "LooperSalty/AnyXboxX",
-   "url": "https://github.com/LooperSalty/AnyXboxX",
-   "private": false,
-   "kind": "emulator",
-   "based_on": [
-    "victory"
-   ],
-   "priority": 4,
-   "status": "dmca",
-   "available": true,
-   "gh": {
-    "slug": "anyxboxx",
-    "repo": "LooperSalty/AnyXboxX",
-    "url": "https://github.com/LooperSalty/AnyXboxX",
-    "http_status": 451,
-    "exists": false
-   },
-   "auto_phase": {
-    "level": 5,
-    "partial": false
-   },
-   "phase": {
-    "level": 5,
-    "partial": false,
-    "source": "manual"
-   },
-   "score": 70.0,
-   "areas_24h": {},
-   "areas_7d": {},
-   "commits_24h": 0,
-   "commits_7d": 0,
-   "signals_good": [],
-   "signals_bad": [
-    {
-     "code": "dmca",
-     "evidence": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md"
-    }
-   ],
-   "trackers": [],
-   "claims": [],
-   "gpu": {
-    "nvidia": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "amd": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "intel": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    }
-   },
-   "estimates": [
-    {
-     "to": 6,
-     "stale": true
-    },
-    {
-     "to": 7,
-     "stale": true
-    }
-   ],
-   "dmca": {
-    "name": "2026-12-01-take-two-3.md",
-    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md",
-    "date": "2026-12-01"
-   }
-  },
-  {
-   "slug": "palmwave",
-   "name": "Palmwave",
-   "repo": "fablinoo/palmwave",
-   "url": "https://github.com/fablinoo/palmwave",
-   "private": false,
-   "kind": "layer",
-   "based_on": [
-    "xcl"
-   ],
-   "priority": 10,
-   "status": "missing",
-   "available": true,
-   "gh": {
-    "slug": "palmwave",
-    "repo": "fablinoo/palmwave",
-    "url": "https://github.com/fablinoo/palmwave",
-    "http_status": 404,
-    "exists": false
-   },
-   "auto_phase": {
-    "level": 5,
-    "partial": false
-   },
-   "phase": {
-    "level": 5,
-    "partial": false,
-    "source": "manual"
-   },
-   "score": 70.0,
-   "areas_24h": {},
-   "areas_7d": {},
-   "commits_24h": 0,
-   "commits_7d": 0,
-   "signals_good": [],
-   "signals_bad": [
-    {
-     "code": "missing",
-     "code_http": 404,
-     "evidence": "https://github.com/fablinoo/palmwave"
-    }
-   ],
-   "trackers": [],
-   "claims": [],
-   "gpu": {
-    "nvidia": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "amd": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "intel": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    }
-   },
-   "estimates": [
-    {
-     "to": 6,
-     "stale": true
-    },
-    {
-     "to": 7,
-     "stale": true
-    }
-   ],
-   "dmca": null
-  },
-  {
    "slug": "xcl",
    "name": "XCL",
-   "repo": "ivall/xcl",
-   "url": "https://github.com/ivall/xcl",
+   "repo": "xcl-dev/xcl",
+   "url": "https://github.com/xcl-dev/xcl",
    "private": false,
    "kind": "layer",
    "based_on": [],
@@ -256,17 +15,17 @@
    "available": true,
    "gh": {
     "slug": "xcl",
-    "repo": "ivall/xcl",
-    "url": "https://github.com/ivall/xcl",
+    "repo": "xcl-dev/xcl",
+    "url": "https://github.com/xcl-dev/xcl",
     "exists": true,
     "http_status": 200,
     "full_name": "xcl-dev/xcl",
-    "stars": 9072,
-    "forks": 1241,
-    "open_issues": 1832,
+    "stars": 9076,
+    "forks": 1242,
+    "open_issues": 1839,
     "language": "Rust",
     "license": "GPL-3.0",
-    "pushed_at": "2026-12-03T13:51:33Z",
+    "pushed_at": "2026-12-03T15:16:33Z",
     "created_at": "2026-11-20T20:03:21Z",
     "is_fork": false,
     "default_branch": "main",
@@ -2097,15 +1856,45 @@
       ]
      }
     ],
-    "commits_24h": 65,
-    "commits_7d": 937,
+    "commits_24h": 64,
+    "commits_7d": 926,
     "commits_sampled": 200,
-    "prs_open": 1469,
+    "prs_open": 1475,
     "prs_merged_24h": 15,
     "problem_issues": [
      {
       "number": 3779,
       "url": "https://github.com/xcl-dev/xcl/issues/3779",
+      "keywords": [
+       "nvidia",
+       "wave64"
+      ]
+     },
+     {
+      "number": 3220,
+      "url": "https://github.com/xcl-dev/xcl/issues/3220",
+      "keywords": [
+       "nvidia"
+      ]
+     },
+     {
+      "number": 2541,
+      "url": "https://github.com/xcl-dev/xcl/issues/2541",
+      "keywords": [
+       "wave64"
+      ]
+     },
+     {
+      "number": 2562,
+      "url": "https://github.com/xcl-dev/xcl/issues/2562",
+      "keywords": [
+       "crash",
+       "nvidia"
+      ]
+     },
+     {
+      "number": 3788,
+      "url": "https://github.com/xcl-dev/xcl/issues/3788",
       "keywords": [
        "nvidia",
        "wave64"
@@ -2175,19 +1964,19 @@
     "partial": false
    },
    "phase": {
-    "level": 5,
+    "level": 6,
     "partial": true,
     "source": "manual"
    },
-   "score": 62.5,
+   "score": 75.0,
    "areas_24h": {
-    "gpu": 31,
+    "gpu": 30,
     "loader": 20,
-    "shaders": 14,
     "other": 14,
+    "shaders": 13,
     "audio": 13,
-    "vendor": 7,
     "perf": 6,
+    "vendor": 6,
     "docs": 3,
     "input": 3
    },
@@ -2202,13 +1991,13 @@
     "docs": 15,
     "input": 9
    },
-   "commits_24h": 65,
-   "commits_7d": 937,
+   "commits_24h": 64,
+   "commits_7d": 926,
    "signals_good": [
     {
      "code": "contributors_up",
-     "n": 10,
-     "evidence": "https://github.com/ivall/xcl/graphs/contributors"
+     "n": 8,
+     "evidence": "https://github.com/xcl-dev/xcl/graphs/contributors"
     },
     {
      "code": "tracker_confirms",
@@ -2220,120 +2009,8 @@
    "signals_bad": [
     {
      "code": "crash_issues",
-     "n": 8,
-     "evidence": "https://github.com/ivall/xcl/issues"
-    }
-   ],
-   "trackers": [
-    {
-     "tracker": "GTA VI PC Race",
-     "url": "https://vuyp.github.io/gta6-pc-race/",
-     "phase": 5
-    }
-   ],
-   "claims": [],
-   "gpu": {
-    "nvidia": {
-     "status": "issues",
-     "models": [],
-     "evidence": null,
-     "known_issue": true,
-     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3772"
-    },
-    "amd": {
-     "status": "ok_with_issues",
-     "models": [
-      "RX 9070"
-     ],
-     "evidence": "https://github.com/ivall/xcl",
-     "known_issue": true,
-     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3011"
-    },
-    "intel": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    }
-   },
-   "estimates": [
-    {
-     "to": 5,
-     "from": 4,
-     "steps": 1,
-     "min_days": 2,
-     "max_days": 10,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "7–30"
-    },
-    {
-     "to": 6,
-     "from": 4,
-     "steps": 2,
-     "min_days": 12,
-     "max_days": 52,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "14–60"
-    },
-    {
-     "to": 7,
-     "from": 4,
-     "steps": 3,
-     "min_days": 33,
-     "max_days": 178,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "30–180"
-    }
-   ],
-   "dmca": null
-  },
-  {
-   "slug": "five-star-recomp",
-   "name": "Five Star Recomp",
-   "repo": "ThatRecompDev/five-star-recomp",
-   "url": "https://github.com/ThatRecompDev/five-star-recomp",
-   "private": false,
-   "kind": "recomp",
-   "based_on": [],
-   "priority": 3,
-   "status": "missing",
-   "available": true,
-   "gh": {
-    "slug": "five-star-recomp",
-    "repo": "ThatRecompDev/five-star-recomp",
-    "url": "https://github.com/ThatRecompDev/five-star-recomp",
-    "http_status": 404,
-    "exists": false
-   },
-   "auto_phase": {
-    "level": 4,
-    "partial": false
-   },
-   "phase": {
-    "level": 5,
-    "partial": true,
-    "source": "manual"
-   },
-   "score": 62.5,
-   "areas_24h": {},
-   "areas_7d": {},
-   "commits_24h": 0,
-   "commits_7d": 0,
-   "signals_good": [
-    {
-     "code": "tracker_confirms",
-     "tracker": "GTA VI PC Race",
-     "phase": 5,
-     "evidence": "https://vuyp.github.io/gta6-pc-race/"
-    }
-   ],
-   "signals_bad": [
-    {
-     "code": "missing",
-     "code_http": 404,
-     "evidence": "https://github.com/ThatRecompDev/five-star-recomp"
+     "n": 12,
+     "evidence": "https://github.com/xcl-dev/xcl/issues"
     }
    ],
    "trackers": [
@@ -2351,263 +2028,20 @@
    "claims": [],
    "gpu": {
     "nvidia": {
-     "status": "untested",
+     "status": "issues",
      "models": [],
-     "evidence": null
-    },
-    "amd": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "intel": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    }
-   },
-   "estimates": [
-    {
-     "to": 5,
-     "stale": true
-    },
-    {
-     "to": 6,
-     "stale": true
-    },
-    {
-     "to": 7,
-     "stale": true
-    }
-   ],
-   "dmca": null
-  },
-  {
-   "slug": "percyscarlett",
-   "name": "PercyScarlett",
-   "repo": "rpatty-dev/PercyScarlett",
-   "url": "https://github.com/rpatty-dev/PercyScarlett",
-   "private": false,
-   "kind": "layer",
-   "based_on": [],
-   "priority": 12,
-   "status": "stale",
-   "available": true,
-   "gh": {
-    "slug": "percyscarlett",
-    "repo": "rpatty-dev/PercyScarlett",
-    "url": "https://github.com/rpatty-dev/PercyScarlett",
-    "exists": true,
-    "http_status": 200,
-    "full_name": "rpatty-dev/PercyScarlett",
-    "stars": 55,
-    "forks": 5,
-    "open_issues": 1,
-    "language": "Rust",
-    "license": "GPL-2.0",
-    "pushed_at": "2026-11-29T15:28:54Z",
-    "created_at": "2026-11-21T16:49:38Z",
-    "is_fork": false,
-    "default_branch": "main",
-    "archived": false,
-    "contributors": 2,
-    "last_commit": "2026-11-29T15:28:50Z",
-    "commits": [
-     {
-      "sha": "0c7868b90e",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/commit/0c7868b90e224e7a152c8feb5339084fe10573b5",
-      "date": "2026-11-29T15:28:50Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "3b108eeb9c",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/commit/3b108eeb9c951f28c61aa83b145505271215b216",
-      "date": "2026-11-29T15:14:04Z",
-      "areas": [
-       "shaders",
-       "loader"
-      ]
-     },
-     {
-      "sha": "500858f940",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/commit/500858f9400157ff4894fa1ea55ff7c42ffe3fa3",
-      "date": "2026-11-29T15:14:03Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "0e1096f3b1",
-      "url": "https://github.com/rpatty-dev/PercyScarlett/commit/0e1096f3b1110cd9fe105ff1fccd98d94189fc1a",
-      "date": "2026-11-29T15:14:02Z",
-      "areas": [
-       "loader"
-      ]
-     }
-    ],
-    "commits_24h": 0,
-    "commits_7d": 4,
-    "commits_sampled": 4,
-    "prs_open": 0,
-    "prs_merged_24h": 0,
-    "problem_issues": [
-     {
-      "number": 16,
-      "url": "https://github.com/rpatty-dev/PercyScarlett/issues/16",
-      "keywords": [
-       "crash"
-      ]
-     }
-    ],
-    "releases": [
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v1.0.1",
-      "date": "2026-11-29T15:28:58Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v1.0.0",
-      "date": "2026-11-25T09:55:43Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.9.0",
-      "date": "2026-11-23T14:12:57Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.4.0",
-      "date": "2026-11-22T22:31:29Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.11",
-      "date": "2026-11-22T19:04:01Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.10",
-      "date": "2026-11-22T18:48:04Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.9",
-      "date": "2026-11-22T18:42:41Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.8",
-      "date": "2026-11-22T18:40:12Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.7",
-      "date": "2026-11-22T18:37:35Z",
-      "has_binaries": true
-     },
-     {
-      "url": "https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.6",
-      "date": "2026-11-22T18:33:50Z",
-      "has_binaries": true
-     }
-    ],
-    "readme_hash": "754eea8ed7116dfa",
-    "status_rows": [
-     {
-      "stage": "other",
-      "state": "partial",
-      "hash": "214a44c89c4baa65"
-     },
-     {
-      "stage": "loader",
-      "state": "partial",
-      "hash": "f53d66bb5453d391"
-     },
-     {
-      "stage": "gpu",
-      "state": "partial",
-      "hash": "e8fce78de4e1e3c3"
-     },
-     {
-      "stage": "shaders",
-      "state": "partial",
-      "hash": "8f36159ae842b10c"
-     },
-     {
-      "stage": "other",
-      "state": "partial",
-      "hash": "f8b985277a7f58a2"
-     }
-    ]
-   },
-   "auto_phase": {
-    "level": 4,
-    "partial": false
-   },
-   "phase": {
-    "level": 4,
-    "partial": false,
-    "source": "manual"
-   },
-   "score": 55.0,
-   "areas_24h": {},
-   "areas_7d": {
-    "loader": 3,
-    "docs": 1,
-    "shaders": 1,
-    "gpu": 1
-   },
-   "commits_24h": 0,
-   "commits_7d": 4,
-   "signals_good": [
-    {
-     "code": "tracker_confirms",
-     "tracker": "GTA VI PC Race",
-     "phase": 5,
-     "evidence": "https://vuyp.github.io/gta6-pc-race/"
-    }
-   ],
-   "signals_bad": [
-    {
-     "code": "stale",
-     "h": 94,
-     "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
-    },
-    {
-     "code": "binaries",
-     "evidence": "https://github.com/rpatty-dev/PercyScarlett/releases"
-    }
-   ],
-   "trackers": [
-    {
-     "tracker": "GTA VI PC Race",
-     "url": "https://vuyp.github.io/gta6-pc-race/",
-     "phase": 5
-    },
-    {
-     "tracker": "PortWatch VI",
-     "url": "https://portwatch-vi.xyz/",
-     "phase": 1
-    }
-   ],
-   "claims": [],
-   "gpu": {
-    "nvidia": {
-     "status": "ok",
-     "models": [
-      "RTX 2060 SUPER"
-     ],
-     "evidence": "https://github.com/rpatty-dev/PercyScarlett"
+     "evidence": null,
+     "known_issue": true,
+     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3772"
     },
     "amd": {
      "status": "ok_with_issues",
-     "models": [],
-     "evidence": "https://github.com/rpatty-dev/PercyScarlett",
+     "models": [
+      "RX 9070"
+     ],
+     "evidence": "https://github.com/xcl-dev/xcl",
      "known_issue": true,
-     "evidence_issue": "https://github.com/rpatty-dev/PercyScarlett/issues/16"
+     "evidence_issue": "https://github.com/xcl-dev/xcl/issues/3011"
     },
     "intel": {
      "status": "untested",
@@ -2617,16 +2051,24 @@
    },
    "estimates": [
     {
-     "to": 5,
-     "stale": true
-    },
-    {
      "to": 6,
-     "stale": true
+     "from": 5,
+     "steps": 1,
+     "min_days": 5,
+     "max_days": 21,
+     "activity": "high",
+     "factor": 0.7,
+     "per": "14–60"
     },
     {
      "to": 7,
-     "stale": true
+     "from": 5,
+     "steps": 2,
+     "min_days": 26,
+     "max_days": 147,
+     "activity": "high",
+     "factor": 0.7,
+     "per": "30–180"
     }
    ],
    "dmca": null
@@ -2718,7 +2160,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 228,
+     "h": 230,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -2798,17 +2240,109 @@
     "full_name": "R0Y00/Xbox2Windows",
     "stars": 2095,
     "forks": 241,
-    "open_issues": 247,
+    "open_issues": 240,
     "language": "Python",
     "license": "MIT",
-    "pushed_at": "2026-12-03T13:42:18Z",
+    "pushed_at": "2026-12-03T15:18:23Z",
     "created_at": "2026-11-20T17:43:52Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 126,
-    "last_commit": "2026-12-03T13:42:18Z",
+    "last_commit": "2026-12-03T15:18:22Z",
     "commits": [
+     {
+      "sha": "2c852a2f43",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2c852a2f43cfc654c82f83598ee00e5be68f9b05",
+      "date": "2026-12-03T15:18:22Z",
+      "areas": [
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "4b2c8343de",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4b2c8343de9b8bf1228271a7d8df4f3369260896",
+      "date": "2026-12-03T15:03:52Z",
+      "areas": [
+       "shaders"
+      ]
+     },
+     {
+      "sha": "2e0a7690d7",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/2e0a7690d7ac5bb8bb29dec821711a1fa2c3bd87",
+      "date": "2026-12-03T15:03:27Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "b78e10dfa9",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/b78e10dfa94a2b2e9bac61a039d89241860c670a",
+      "date": "2026-12-03T14:57:31Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "loader",
+       "perf",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "adfc0d9455",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/adfc0d9455a3da318e6a561d0d5c93254314b7fb",
+      "date": "2026-12-03T14:20:34Z",
+      "areas": [
+       "gpu",
+       "input",
+       "loader",
+       "docs"
+      ]
+     },
+     {
+      "sha": "8b486709ce",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/8b486709ce51be64aaa05c1345f560caa1a9cd05",
+      "date": "2026-12-03T14:19:38Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "perf",
+       "docs"
+      ]
+     },
+     {
+      "sha": "e7277aa47f",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/e7277aa47fc40e846954f9e3037e0afb5c210e32",
+      "date": "2026-12-03T13:59:37Z",
+      "areas": [
+       "gpu",
+       "docs"
+      ]
+     },
+     {
+      "sha": "8da4af9f7d",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/8da4af9f7d3f15b5e98661fe6d360b07ccfa87b7",
+      "date": "2026-12-03T13:59:24Z",
+      "areas": [
+       "shaders",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "ebc5c5642b",
+      "url": "https://github.com/R0Y00/Xbox2Windows/commit/ebc5c5642b7dc9bcd315810f52d00225e8eedf5b",
+      "date": "2026-12-03T13:59:10Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "docs"
+      ]
+     },
      {
       "sha": "7b3212a9c0",
       "url": "https://github.com/R0Y00/Xbox2Windows/commit/7b3212a9c0567e0753d3e800f3b749af5029ea57",
@@ -4537,85 +4071,13 @@
       "areas": [
        "shaders"
       ]
-     },
-     {
-      "sha": "abf69c7d25",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/abf69c7d25657b2f5db6fe040add56f40ba95be3",
-      "date": "2026-12-02T01:49:59Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "259b9a48d2",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/259b9a48d29f90819c548bd7a6bf02835d66b53d",
-      "date": "2026-12-02T01:49:51Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "4d69582aa6",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/4d69582aa63e747e9452df1cb0b6ca135350d347",
-      "date": "2026-12-02T01:49:44Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "12c7ad10ac",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/12c7ad10ac7ec8abcaa08da781e71b1deb0dfd2b",
-      "date": "2026-12-02T00:52:35Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "9962639e33",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/9962639e330eb4c94302111024413f7c6f03a965",
-      "date": "2026-12-02T00:08:51Z",
-      "areas": [
-       "shaders"
-      ]
-     },
-     {
-      "sha": "c026e83358",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/c026e833588b3656959dcd40a9de58637d16f20b",
-      "date": "2026-12-02T00:08:51Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "7613015944",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/761301594410ba29cfd6047a464e31f256854b05",
-      "date": "2026-12-01T23:33:07Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "37b04396be",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/37b04396be688e4589308b35284a4a5e9b04d5ff",
-      "date": "2026-12-01T23:21:26Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "a9917fcfc0",
-      "url": "https://github.com/R0Y00/Xbox2Windows/commit/a9917fcfc019f6dca51255989f3e81bec9ba735a",
-      "date": "2026-12-01T23:15:34Z",
-      "areas": [
-       "other"
-      ]
      }
     ],
-    "commits_24h": 114,
-    "commits_7d": 1397,
+    "commits_24h": 123,
+    "commits_7d": 1400,
     "commits_sampled": 200,
-    "prs_open": 114,
-    "prs_merged_24h": 47,
+    "prs_open": 107,
+    "prs_merged_24h": 48,
     "problem_issues": [
      {
       "number": 3911,
@@ -4635,6 +4097,13 @@
      {
       "number": 3224,
       "url": "https://github.com/R0Y00/Xbox2Windows/issues/3224",
+      "keywords": [
+       "wave64"
+      ]
+     },
+     {
+      "number": 1,
+      "url": "https://github.com/R0Y00/Xbox2Windows/issues/1",
       "keywords": [
        "wave64"
       ]
@@ -4661,29 +4130,29 @@
    },
    "score": 47.5,
    "areas_24h": {
-    "shaders": 70,
-    "gpu": 44,
-    "docs": 39,
-    "loader": 38,
+    "shaders": 74,
+    "gpu": 50,
+    "docs": 47,
+    "loader": 43,
     "audio": 21,
-    "perf": 12,
-    "vendor": 10,
-    "other": 9,
-    "input": 6
+    "perf": 14,
+    "vendor": 13,
+    "other": 8,
+    "input": 7
    },
    "areas_7d": {
-    "shaders": 122,
-    "gpu": 71,
-    "loader": 57,
-    "docs": 56,
+    "shaders": 124,
+    "gpu": 75,
+    "docs": 64,
+    "loader": 61,
     "audio": 26,
-    "other": 24,
-    "perf": 19,
-    "vendor": 15,
-    "input": 11
+    "perf": 21,
+    "other": 20,
+    "vendor": 18,
+    "input": 12
    },
-   "commits_24h": 114,
-   "commits_7d": 1397,
+   "commits_24h": 123,
+   "commits_7d": 1400,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -4695,7 +4164,7 @@
    "signals_bad": [
     {
      "code": "crash_issues",
-     "n": 3,
+     "n": 4,
      "evidence": "https://github.com/R0Y00/Xbox2Windows/issues"
     },
     {
@@ -4731,7 +4200,7 @@
      ],
      "evidence": "https://github.com/R0Y00/Xbox2Windows",
      "known_issue": true,
-     "evidence_issue": "https://github.com/R0Y00/Xbox2Windows/issues/2413"
+     "evidence_issue": "https://github.com/R0Y00/Xbox2Windows/issues/1"
     },
     "amd": {
      "status": "ok_with_issues",
@@ -4747,7 +4216,7 @@
      ],
      "evidence": "https://github.com/R0Y00/Xbox2Windows",
      "known_issue": true,
-     "evidence_issue": "https://github.com/R0Y00/Xbox2Windows"
+     "evidence_issue": "https://github.com/R0Y00/Xbox2Windows/issues/1"
     },
     "intel": {
      "status": "ok",
@@ -4915,7 +4384,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 196,
+     "h": 197,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -6775,7 +6244,7 @@
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 280,
+    "commits_7d": 278,
     "commits_sampled": 200,
     "prs_open": 2,
     "prs_merged_24h": 0,
@@ -6948,7 +6417,7 @@
     "input": 3
    },
    "commits_24h": 0,
-   "commits_7d": 280,
+   "commits_7d": 278,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -6961,7 +6430,7 @@
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 46.7,
+     "avg": 46.3,
      "evidence": "https://github.com/californiaAlmonds/OpenScarlett/commits"
     },
     {
@@ -7069,7 +6538,7 @@
     "full_name": "brcly/TuxBox",
     "stars": 423,
     "forks": 61,
-    "open_issues": 39,
+    "open_issues": 40,
     "language": "Rust",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-03T01:05:21Z",
@@ -9062,24 +8531,24 @@
      }
     ],
     "commits_24h": 17,
-    "commits_7d": 1033,
+    "commits_7d": 1017,
     "commits_sampled": 200,
-    "prs_open": 19,
+    "prs_open": 20,
     "prs_merged_24h": 9,
     "problem_issues": [
+     {
+      "number": 663,
+      "url": "https://github.com/brcly/TuxBox/issues/663",
+      "keywords": [
+       "crash"
+      ]
+     },
      {
       "number": 666,
       "url": "https://github.com/brcly/TuxBox/issues/666",
       "keywords": [
        "crash",
        "nvidia"
-      ]
-     },
-     {
-      "number": 663,
-      "url": "https://github.com/brcly/TuxBox/issues/663",
-      "keywords": [
-       "crash"
       ]
      },
      {
@@ -9162,7 +8631,7 @@
     "other": 10
    },
    "commits_24h": 17,
-   "commits_7d": 1033,
+   "commits_7d": 1017,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -9175,7 +8644,7 @@
     {
      "code": "activity_down",
      "n24": 17,
-     "avg": 169.3,
+     "avg": 166.7,
      "evidence": "https://github.com/brcly/TuxBox/commits"
     },
     {
@@ -10857,7 +10326,7 @@
     },
     {
      "code": "stale",
-     "h": 125,
+     "h": 126,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -11228,8 +10697,7 @@
       "url": "https://github.com/luizwidmer/palmetto/commit/687bfb3673753b042a004c2e864d547ee16a019e",
       "date": "2026-11-28T10:50:26Z",
       "areas": [
-       "gpu",
-       "docs"
+       "gpu"
       ]
      },
      {
@@ -11248,8 +10716,7 @@
       "areas": [
        "gpu",
        "loader",
-       "vendor",
-       "docs"
+       "vendor"
       ]
      },
      {
@@ -12167,8 +11634,7 @@
       "date": "2026-11-26T19:44:20Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -12179,8 +11645,7 @@
        "gpu",
        "input",
        "loader",
-       "vendor",
-       "docs"
+       "vendor"
       ]
      },
      {
@@ -12188,8 +11653,7 @@
       "url": "https://github.com/luizwidmer/palmetto/commit/87ca21f6137731386f1721e5ab23bb21eeb5105e",
       "date": "2026-11-26T19:01:51Z",
       "areas": [
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -12198,8 +11662,7 @@
       "date": "2026-11-26T17:55:37Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -12208,8 +11671,7 @@
       "date": "2026-11-26T17:33:50Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -12254,8 +11716,7 @@
       "areas": [
        "gpu",
        "loader",
-       "vendor",
-       "docs"
+       "vendor"
       ]
      },
      {
@@ -12266,8 +11727,7 @@
        "gpu",
        "shaders",
        "loader",
-       "perf",
-       "docs"
+       "perf"
       ]
      },
      {
@@ -12276,35 +11736,13 @@
       "date": "2026-11-26T15:43:22Z",
       "areas": [
        "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "5fde128269",
-      "url": "https://github.com/luizwidmer/palmetto/commit/5fde128269cf5dc366602e70b34251a29f11e4f4",
-      "date": "2026-11-26T14:25:12Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "6087fbbb57",
-      "url": "https://github.com/luizwidmer/palmetto/commit/6087fbbb576538c1305edae04f0bb9f226e246ee",
-      "date": "2026-11-26T14:25:11Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "perf",
-       "docs"
+       "loader"
       ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 142,
-    "commits_sampled": 142,
+    "commits_7d": 140,
+    "commits_sampled": 140,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -12385,18 +11823,18 @@
    "score": 25.0,
    "areas_24h": {},
    "areas_7d": {
-    "docs": 116,
-    "gpu": 96,
-    "loader": 90,
+    "docs": 104,
+    "gpu": 94,
+    "loader": 88,
     "shaders": 16,
     "vendor": 15,
-    "perf": 14,
+    "perf": 13,
     "input": 12,
     "audio": 9,
     "other": 2
    },
    "commits_24h": 0,
-   "commits_7d": 142,
+   "commits_7d": 140,
    "signals_good": [
     {
      "code": "tracker_confirms",
@@ -12409,12 +11847,12 @@
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 23.7,
+     "avg": 23.3,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     },
     {
      "code": "stale",
-     "h": 116,
+     "h": 117,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -12438,102 +11876,6 @@
       "RTX 4090"
      ],
      "evidence": "https://github.com/luizwidmer/palmetto"
-    },
-    "amd": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "intel": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    }
-   },
-   "estimates": [
-    {
-     "to": 3,
-     "stale": true
-    },
-    {
-     "to": 4,
-     "stale": true
-    },
-    {
-     "to": 5,
-     "stale": true
-    },
-    {
-     "to": 6,
-     "stale": true
-    },
-    {
-     "to": 7,
-     "stale": true
-    }
-   ],
-   "dmca": null
-  },
-  {
-   "slug": "g6recomp",
-   "name": "G6Recomp",
-   "repo": "Kajcsi/G6Recomp",
-   "url": "https://github.com/Kajcsi/G6Recomp",
-   "private": false,
-   "kind": "layer",
-   "based_on": [],
-   "priority": 17,
-   "status": "missing",
-   "available": true,
-   "gh": {
-    "slug": "g6recomp",
-    "repo": "Kajcsi/G6Recomp",
-    "url": "https://github.com/Kajcsi/G6Recomp",
-    "http_status": 404,
-    "exists": false
-   },
-   "auto_phase": {
-    "level": 4,
-    "partial": true
-   },
-   "phase": {
-    "level": 2,
-    "partial": false,
-    "source": "manual"
-   },
-   "score": 25.0,
-   "areas_24h": {},
-   "areas_7d": {},
-   "commits_24h": 0,
-   "commits_7d": 0,
-   "signals_good": [],
-   "signals_bad": [
-    {
-     "code": "missing",
-     "code_http": 404,
-     "evidence": "https://github.com/Kajcsi/G6Recomp"
-    }
-   ],
-   "trackers": [],
-   "claims": [
-    {
-     "auto": {
-      "level": 4,
-      "partial": true
-     },
-     "phase": {
-      "level": 2,
-      "partial": false,
-      "source": "manual"
-     },
-     "evidence": "https://github.com/Kajcsi/G6Recomp#readme"
-    }
-   ],
-   "gpu": {
-    "nvidia": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
     },
     "amd": {
      "status": "untested",
@@ -12636,7 +11978,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 181,
+     "h": 183,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -12690,2110 +12032,6 @@
    "dmca": null
   },
   {
-   "slug": "leonida-continued",
-   "name": "Leonida Continued",
-   "repo": "ubiquitarianism/leonida",
-   "url": "https://github.com/ubiquitarianism/leonida",
-   "private": false,
-   "kind": "recomp",
-   "based_on": [],
-   "priority": 7,
-   "status": "active",
-   "available": true,
-   "gh": {
-    "slug": "leonida-continued",
-    "repo": "ubiquitarianism/leonida",
-    "url": "https://github.com/ubiquitarianism/leonida",
-    "exists": true,
-    "http_status": 200,
-    "full_name": "ProjectLeonida/mandy",
-    "stars": 5317,
-    "forks": 1168,
-    "open_issues": 362,
-    "language": "Python",
-    "license": "GPL-3.0",
-    "pushed_at": "2026-12-03T12:43:24Z",
-    "created_at": "2026-11-23T23:54:39Z",
-    "is_fork": false,
-    "default_branch": "main",
-    "archived": false,
-    "contributors": 1033,
-    "last_commit": "2026-12-03T11:14:57Z",
-    "commits": [
-     {
-      "sha": "b053a1813c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/b053a1813c8980c4357d51bbe6e69a35dc8c476c",
-      "date": "2026-12-03T11:14:57Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "ba9e65ceca",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ba9e65ceca8f91fa5e254ddb421e4a9e4886347e",
-      "date": "2026-12-03T11:10:45Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "8f0e6e5c8e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/8f0e6e5c8e27ca7adf904b393899233953c1dccf",
-      "date": "2026-12-03T11:04:26Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "63baede940",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/63baede94001e305af87338e1502292be8a77e06",
-      "date": "2026-12-03T11:04:24Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "7cc1c18e16",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/7cc1c18e16e19a538e6445b35b905393b408d62b",
-      "date": "2026-12-03T10:58:32Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "1521629a2d",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1521629a2d650221b5720303d8413153351577d7",
-      "date": "2026-12-03T10:56:12Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1f4fdeccfd",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1f4fdeccfd75f16c0cb5f82717c24c869a1db33a",
-      "date": "2026-12-03T10:56:12Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "6e97990505",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/6e979905054be3ba9737883fe8e205501a2183b7",
-      "date": "2026-12-03T10:52:49Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "e9cc6e9211",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/e9cc6e921189d2cdb58a38ffef605fdc9621eaa1",
-      "date": "2026-12-03T10:50:45Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "0f66375920",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0f66375920b108e264a652ca6ebf8bb0e299703e",
-      "date": "2026-12-03T10:48:42Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "786f52d46e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/786f52d46e7a2f16db2409cb36f4fa1d0ecd23dd",
-      "date": "2026-12-03T10:45:42Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "6916f6a2eb",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/6916f6a2eb2772c1f558add84a4f8c0873a965ec",
-      "date": "2026-12-03T10:43:57Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "f5bcf2588a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f5bcf2588aaff82044732e92e7f8cf5f2d3d1c81",
-      "date": "2026-12-03T10:38:17Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "ea761afc75",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ea761afc756cc1b431e58f6d0e2ba7c5f17f2a2e",
-      "date": "2026-12-03T10:37:33Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "0476fb493a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0476fb493ab5ebeb8d9cedc0cfb02a5d8c57fac3",
-      "date": "2026-12-03T10:31:26Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "58a3a61324",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/58a3a61324b8360b28c4eb6cbf6b8706a01a36ed",
-      "date": "2026-12-03T10:31:09Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "8c1120c6e3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/8c1120c6e3ef6e9142092562053273aa99a42fe5",
-      "date": "2026-12-03T10:28:55Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "82bc7b66b9",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/82bc7b66b9d0ef6f369fcf2141aee61165e783a3",
-      "date": "2026-12-03T10:27:06Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "bfd03e7f3d",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/bfd03e7f3d8b88654bb9121fce7aa55def97689b",
-      "date": "2026-12-03T10:23:04Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "9a7c22f302",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9a7c22f302092b9c7dfbe7ac4a1a6910bf64e4a3",
-      "date": "2026-12-03T10:23:01Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "ac5af89b6e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ac5af89b6e7aa32caad335bef571a32efeb1a4f4",
-      "date": "2026-12-03T10:08:15Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "fb80a4adc0",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/fb80a4adc0a8c312edc8636eebb0c286f9d699a2",
-      "date": "2026-12-03T10:04:55Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "68145772e1",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/68145772e1caa8691478a3a08d7bd180915ffe41",
-      "date": "2026-12-03T10:01:25Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "d9b618f101",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d9b618f10150f275c30088e4769c1acbf1d8d689",
-      "date": "2026-12-03T04:13:32Z",
-      "areas": [
-       "gpu",
-       "perf",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "aec7489e33",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/aec7489e33fec2d8d5f73be1b294396a2019ee19",
-      "date": "2026-12-03T04:00:28Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "9fa65d1e71",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9fa65d1e71f7eb2dfd8981282460fa6ecb56853f",
-      "date": "2026-12-03T03:54:15Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "69925a7c0c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/69925a7c0c6a073e0c1f6db20d3e7617c3834f23",
-      "date": "2026-12-03T03:46:07Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "29085dbf2b",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/29085dbf2bb2dec80e9e8d86926fc7f3bbed97f3",
-      "date": "2026-12-03T03:34:06Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "f88239534c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f88239534c33fd1633ff1eab8876b0f1d3363b28",
-      "date": "2026-12-03T03:34:06Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "96765c480f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/96765c480fb804d5ef45950ddd2b49c3ac7e2ffc",
-      "date": "2026-12-03T03:33:10Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "192a1eec6d",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/192a1eec6d2059f22a7853cd979c05a1c9d559c9",
-      "date": "2026-12-03T03:27:24Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "4b64ba9e41",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/4b64ba9e412740e9e1bce4ad7b90a4214d5c2f05",
-      "date": "2026-12-03T03:19:38Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "b4d0f54ea3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/b4d0f54ea33a829463f3e9e328e3d55207bc6c58",
-      "date": "2026-12-03T03:19:30Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "c8baf9b741",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c8baf9b74142f6a5622c4443572217362929d5d5",
-      "date": "2026-12-03T03:17:38Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "f1e9718e95",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f1e9718e95ed40920eb4bccbc1a03eeba2bd9ee4",
-      "date": "2026-12-03T03:15:54Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "perf",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "516c9eaabf",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/516c9eaabfd9134ef971a9446d6b9fae715e1231",
-      "date": "2026-12-03T03:04:15Z",
-      "areas": [
-       "gpu",
-       "input"
-      ]
-     },
-     {
-      "sha": "14b3748832",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/14b3748832b69986db9b3a2a56639567882ced0d",
-      "date": "2026-12-03T03:03:50Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "78a810cea0",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/78a810cea03bb8128436555f89cd4d07a18f7bf2",
-      "date": "2026-12-03T03:03:48Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "f9b9f7c624",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f9b9f7c624a01333a88de870175cae5135ad65c1",
-      "date": "2026-12-03T03:03:11Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "efa45bab9a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/efa45bab9a54bb1315ec3f1970645fce0f4c944d",
-      "date": "2026-12-03T02:49:05Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "input",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "2ab7c60e8f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2ab7c60e8f5841d32b6cefdc83e7a7f049793079",
-      "date": "2026-12-03T02:44:49Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "2791b77565",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2791b77565a87395477b934c20b4774c108deb14",
-      "date": "2026-12-03T02:43:10Z",
-      "areas": [
-       "gpu",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "636e61f942",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/636e61f9427aeecaa6f7c97aab40b72945a37c7d",
-      "date": "2026-12-03T02:37:16Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "daa7490869",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/daa7490869f1f6f298d3408ba0d5dd610320bea3",
-      "date": "2026-12-03T02:30:16Z",
-      "areas": [
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "c179023f9c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c179023f9c0d1df4d55c845eeada9b0bb874501f",
-      "date": "2026-12-03T02:27:23Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "input"
-      ]
-     },
-     {
-      "sha": "e4af10dc19",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/e4af10dc191f6ce972ffdf2b91fcf1f06caa51c8",
-      "date": "2026-12-03T02:22:52Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "7809f10bf7",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/7809f10bf7461d4c2cb96a3501decfcbd5484a7b",
-      "date": "2026-12-03T02:20:45Z",
-      "areas": [
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "6d9a22f585",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/6d9a22f585a55cc556e073d94f5ba13a4bec56ee",
-      "date": "2026-12-03T02:16:18Z",
-      "areas": [
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "db005c4350",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/db005c43504bd91d71d7ddc2cb3e7cc8dd1d1e51",
-      "date": "2026-12-03T02:14:09Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "beb1494023",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/beb14940233307082e60863895d1dc6769448e9b",
-      "date": "2026-12-03T02:08:05Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "c22cd85edb",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c22cd85edb9fc97c9b5c1145b7c1e55b420197a7",
-      "date": "2026-12-03T01:56:33Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "de2358e0bd",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/de2358e0bd8ecc3e3107096fe4c1f20801744b90",
-      "date": "2026-12-03T01:56:18Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "a0a3189f3c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/a0a3189f3cacb311a4c84670027ddae9ae3e7881",
-      "date": "2026-12-03T01:27:11Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "94950d4a57",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/94950d4a5751e0b6bfa4efdd12c4365dab990b32",
-      "date": "2026-12-03T01:21:32Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "input",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "d15e048a74",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d15e048a746896621422542b5bce28d08812d101",
-      "date": "2026-12-03T01:11:02Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "6ac3f87aed",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/6ac3f87aedd356149ded38d1e65cf4ebd315c1f4",
-      "date": "2026-12-03T00:55:47Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "fc981a32ee",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/fc981a32ee3f2224d46a1e2c8ef0d783b9dccec7",
-      "date": "2026-12-03T00:39:20Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "1a163523db",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1a163523db487f764f7a62b959cacabea201e35a",
-      "date": "2026-12-03T00:35:38Z",
-      "areas": [
-       "gpu",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "671d0c0faa",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/671d0c0faaa781e798068f2e42e16d27bb2b3dec",
-      "date": "2026-12-03T00:31:34Z",
-      "areas": [
-       "audio",
-       "loader",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "36f5ddbd73",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/36f5ddbd7342d13c067170e7c73e858b713b9c04",
-      "date": "2026-12-03T00:14:59Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "092a069579",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/092a069579bd248c9270066aa752e01d0b9cd943",
-      "date": "2026-12-03T00:08:21Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "33869133e5",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/33869133e58ef02b2ced178863faf5254793b1cb",
-      "date": "2026-12-02T23:59:25Z",
-      "areas": [
-       "audio",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "d5b30be1ca",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d5b30be1caaca0fb6939f6a60a7a017206dc9b94",
-      "date": "2026-12-02T23:59:12Z",
-      "areas": [
-       "gpu",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "4f344387b3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/4f344387b3c416135aa222eb42346ff8da06f4b3",
-      "date": "2026-12-02T23:52:50Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "0bbf39b2cd",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0bbf39b2cd9cb754a6c065b50bbccc608a4c1d91",
-      "date": "2026-12-02T23:52:29Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "6b49e52758",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/6b49e5275880a5cad41b291f9b5e54a3596e9344",
-      "date": "2026-12-02T23:49:02Z",
-      "areas": [
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "1b8a69bec2",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1b8a69bec2244dd85f30c9003fe6cb43f3c4cc71",
-      "date": "2026-12-02T23:47:31Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "3fcd5e4a71",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3fcd5e4a711a8de4944981972e11c3a4ce2aa61a",
-      "date": "2026-12-02T23:42:53Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "c33166faac",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c33166faacf9ae59d48b1ffe20db030d3b529ee8",
-      "date": "2026-12-02T23:38:47Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "dac51566dc",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/dac51566dce9b7204201df60c691073882149090",
-      "date": "2026-12-02T23:38:47Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "c0813bd52f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c0813bd52f5496532858636296eaa6dbce234d39",
-      "date": "2026-12-02T23:38:47Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "ff1b78ce3b",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ff1b78ce3b6ddcaadfb68dfe5d4d0c109e2c83a6",
-      "date": "2026-12-02T23:38:47Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "018567d691",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/018567d69138a0678d8696c1ba504eaac7bef8da",
-      "date": "2026-12-02T23:37:31Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "3dc6c58b3a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3dc6c58b3a5b894afda23d447b4d87bf98be1bd7",
-      "date": "2026-12-02T23:28:15Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "64a2c0184e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/64a2c0184e17bf3f7388013a1c7266903c6543b1",
-      "date": "2026-12-02T23:21:03Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "81efe45669",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/81efe45669c83a4666b3801e8bd69d34adf57442",
-      "date": "2026-12-02T23:05:32Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "7768d10c3c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/7768d10c3cc227a63ab7fde5778f14e542a30601",
-      "date": "2026-12-02T22:54:39Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "5ee2cb1470",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/5ee2cb14703eb74c4589a65e80c28487ae8f69a9",
-      "date": "2026-12-02T22:46:18Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "ef35d683ea",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ef35d683ea9ccca645c84cd31229185283ba7380",
-      "date": "2026-12-02T22:41:08Z",
-      "areas": [
-       "gpu",
-       "shaders"
-      ]
-     },
-     {
-      "sha": "2152ab8c95",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2152ab8c95eefb7d9207eefd56a2a502f65f8d0d",
-      "date": "2026-12-02T22:29:09Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "16243cd6eb",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/16243cd6eb16d70eefa31fd42213daf5a3583ea4",
-      "date": "2026-12-02T22:17:49Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "b83ad54339",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/b83ad54339333e92a9dfc7af1187d8486498cdba",
-      "date": "2026-12-02T22:17:45Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "3e5887f651",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3e5887f651920bddf186a47e9e31a14e57b86b8d",
-      "date": "2026-12-02T22:13:29Z",
-      "areas": [
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "dafad4ca9d",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/dafad4ca9d2142cd771acee0aad5dd8d5fdac144",
-      "date": "2026-12-02T22:11:00Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "2d5ea7bde6",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2d5ea7bde6bbb3f8d84eb16074127aa62f4fd8c7",
-      "date": "2026-12-02T22:05:10Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "a22fa26d64",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/a22fa26d64acfb736d904c2c23b34d61463e5080",
-      "date": "2026-12-02T22:04:46Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "540baab862",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/540baab862505d361b0a2b0de11b14c6449bf466",
-      "date": "2026-12-02T21:50:10Z",
-      "areas": [
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "fa0491296e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/fa0491296ee478b49fbbdfdbc338d0bfe79eb08a",
-      "date": "2026-12-02T21:32:30Z",
-      "areas": [
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "97eefdee4a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/97eefdee4a4ccb4e357159a9bb858143089061c3",
-      "date": "2026-12-02T21:31:03Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "5143858788",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/5143858788886ad8587410d4bad1b212480a0629",
-      "date": "2026-12-02T21:15:26Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "f3865cae87",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f3865cae87c963952067743a2684a9c2c3aaea5b",
-      "date": "2026-12-02T21:15:06Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "bc20b75ba7",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/bc20b75ba7afed75a75947797a61d1f2504f6eae",
-      "date": "2026-12-02T21:15:03Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "1ab90cdfda",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1ab90cdfda07a078c22d4fc175d5f37f234c598b",
-      "date": "2026-12-02T21:14:59Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "372bc71cde",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/372bc71cdeaa72c9b15343d6207f234605eede42",
-      "date": "2026-12-02T21:14:55Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "fe365665c0",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/fe365665c0716d4b404eb6679fc9028e7a122708",
-      "date": "2026-12-02T21:06:53Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "eafa1af149",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/eafa1af1495a8141b0198b826e276d8daff76319",
-      "date": "2026-12-02T21:01:57Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "e9b947b804",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/e9b947b8047cb7485108c8f05561a022929bb1c5",
-      "date": "2026-12-02T21:00:38Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "00a35d6d68",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/00a35d6d68b706231df1c04b92df82c5c08b162f",
-      "date": "2026-12-02T20:43:33Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "8877be372b",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/8877be372bac025153488fc56c2b6122f98ec44d",
-      "date": "2026-12-02T20:43:31Z",
-      "areas": [
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "a51cda3aae",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/a51cda3aae52d41d0e64b19a04ce42921e250ad7",
-      "date": "2026-12-02T20:40:31Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "5a29349f70",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/5a29349f7025bd24ced220ffe64b1da24068336c",
-      "date": "2026-12-02T20:39:46Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "8a9235d02f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/8a9235d02fb0e8c47b00bd6b06ea4741af8d4e11",
-      "date": "2026-12-02T20:36:50Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "26c152ce32",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/26c152ce321782c6626d28a5c97288f4eeeac020",
-      "date": "2026-12-02T20:36:26Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "8ca73c4c8c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/8ca73c4c8c5cdf53c15fe826a39062f96c6662d6",
-      "date": "2026-12-02T20:36:20Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "1bb49101b1",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1bb49101b1992ef3dfe3ebd85383b27fba2dc216",
-      "date": "2026-12-02T20:36:13Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c820dc975a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c820dc975abd8de272efd1ce48d41ea05e621325",
-      "date": "2026-12-02T20:36:06Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "8d82a34ae5",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/8d82a34ae56ca11e499a26ff1e2c834f09100bad",
-      "date": "2026-12-02T20:32:02Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "be65367a77",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/be65367a778c316e92e845a6288cf46f892c389c",
-      "date": "2026-12-02T20:02:27Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "dcf03779a3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/dcf03779a30cc24c6c64f664349e56a7c2f80951",
-      "date": "2026-12-02T19:25:49Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "917cb9e323",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/917cb9e323e3790d67489b67090f311e8d5193ec",
-      "date": "2026-12-02T19:23:02Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "7fcf8f6b5b",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/7fcf8f6b5b2f14142f6dade13d1e9ae16156af27",
-      "date": "2026-12-02T19:13:40Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "79a4dc0eb6",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/79a4dc0eb63bd3d93b8c06b116ea66441c744881",
-      "date": "2026-12-02T19:08:06Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "ab3bf6ecee",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ab3bf6eceeb3f87807f71a0fd42872d503a0a208",
-      "date": "2026-12-02T19:05:38Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "009abfbb18",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/009abfbb18a96690d84db69299946daafd90f2d5",
-      "date": "2026-12-02T18:55:49Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "a269b42675",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/a269b42675f816c42de0d8c0fb0d45e499f97066",
-      "date": "2026-12-02T18:52:47Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "ab38b0136f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ab38b0136f635df5decd5975680d08a11fb9c4ad",
-      "date": "2026-12-02T18:51:21Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1c62cfc626",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1c62cfc626879f8117b68e831f101fdc2256f2a9",
-      "date": "2026-12-02T18:48:52Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "2f2f697c0a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2f2f697c0a6c3bc0c8ff9322a1a0eb78ef55aa98",
-      "date": "2026-12-02T18:28:39Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "b41763227a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/b41763227aeed2d23c98af84bcbc1bddc7acdc90",
-      "date": "2026-12-02T18:08:47Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "f1a5598515",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f1a5598515fe4986b6ee978649e8217ad7b241d7",
-      "date": "2026-12-02T18:08:38Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "cb09b6e461",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/cb09b6e461257cc4ca0cbfd77f02f033cfdee9bd",
-      "date": "2026-12-02T18:03:49Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "bf36bc0347",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/bf36bc0347a29784692949339cb793c463d1d60b",
-      "date": "2026-12-02T17:45:33Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "c182fc3929",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c182fc3929367ff67df91930517d961adb8b5d56",
-      "date": "2026-12-02T17:42:42Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "661b4502e5",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/661b4502e563c68e0bf68c68db87f98b79304ad6",
-      "date": "2026-12-02T17:40:32Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "48593f5456",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/48593f545606e7aca73ee5c841fb9d63d45c5a7f",
-      "date": "2026-12-02T17:38:59Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "a385951dbe",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/a385951dbeed61927e20c60f0d42010ea358cd19",
-      "date": "2026-12-02T17:33:36Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "6b7ff5ee56",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/6b7ff5ee562596a4cc322afa28c6fa4b3a4c1aa2",
-      "date": "2026-12-02T17:32:40Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "4ae1a3c074",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/4ae1a3c0745b1f5f0d8feb74a5f18a972203211d",
-      "date": "2026-12-02T17:30:54Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "9257c340e2",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9257c340e225a0f514ffb96daeff065be27fe75c",
-      "date": "2026-12-02T17:29:40Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "3565b4ed15",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3565b4ed1504e9cbd5689e50a730e18641271b23",
-      "date": "2026-12-02T17:28:05Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "3baaba941e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3baaba941ed5a580f98f935e485ae951bf5ab229",
-      "date": "2026-12-02T17:27:01Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "73669be6e4",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/73669be6e402d92fa6fa2c0c71dd73d136e647fa",
-      "date": "2026-12-02T17:26:53Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "9b6746b808",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9b6746b808912b5966d45325ca358b9a2d9fc1c7",
-      "date": "2026-12-02T17:25:17Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "f848e75701",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f848e75701d7fe5fe4c2ca39aebf9955864e7b36",
-      "date": "2026-12-02T17:21:00Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "83668f06cd",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/83668f06cd51d12a26060a8dbb7c5c1ac96a6602",
-      "date": "2026-12-02T17:20:24Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "0e275a0ac5",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0e275a0ac5f11b9c59c22f0173143df6df99cd87",
-      "date": "2026-12-02T17:20:13Z",
-      "areas": [
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "5287ec6cae",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/5287ec6cae3e5a5197566cd3f8c9d60db9f92c89",
-      "date": "2026-12-02T17:15:59Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "2bb36a3cbf",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2bb36a3cbfd8f5bb1e3b7e4d3774a3a0f216229d",
-      "date": "2026-12-02T17:11:22Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "46dd3c1d43",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/46dd3c1d432c02e9256eb9cc38c5903341ac133c",
-      "date": "2026-12-02T17:06:59Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "9997ae42b1",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9997ae42b1568bffc594ceca4781515b2e1ce90d",
-      "date": "2026-12-02T17:02:52Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "45dc41f95c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/45dc41f95c1cd0dcc29c2c50582e0e9af8a77259",
-      "date": "2026-12-02T16:55:29Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "057cc94d8a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/057cc94d8a7f3050a058dde61396068a11cfa256",
-      "date": "2026-12-02T16:48:13Z",
-      "areas": [
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "2d2ae41b9d",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2d2ae41b9de7838c46f63341c9e0871976a30220",
-      "date": "2026-12-02T16:43:28Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "6641b9945c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/6641b9945c3e55dada65f684b7fb256fc6a78c97",
-      "date": "2026-12-02T16:42:37Z",
-      "areas": [
-       "gpu",
-       "shaders"
-      ]
-     },
-     {
-      "sha": "0413012fac",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0413012fac8510805db75e5c5e8e73573bbcbfa0",
-      "date": "2026-12-02T16:31:59Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "e71aa0ef15",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/e71aa0ef150f286c288d79245e6f419018d6a0f8",
-      "date": "2026-12-02T16:17:09Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "5b1fff821c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/5b1fff821cfa5a812de6a33b09f5938ba3406b52",
-      "date": "2026-12-02T16:08:20Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "db911e3e47",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/db911e3e47dafa95e4393bb8b40cb02964cb9c66",
-      "date": "2026-12-02T16:08:14Z",
-      "areas": [
-       "gpu",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "4910c5c2e4",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/4910c5c2e4d2a24febaa912812d574f588c5d0ff",
-      "date": "2026-12-02T16:04:38Z",
-      "areas": [
-       "shaders",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "23a68aec3e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/23a68aec3e4be31a040580b8100a61aa5cd9d96e",
-      "date": "2026-12-02T15:58:14Z",
-      "areas": [
-       "gpu",
-       "shaders"
-      ]
-     },
-     {
-      "sha": "9d1e8fd30d",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9d1e8fd30d7c9b1d4017ebf347f21dff2ea6e643",
-      "date": "2026-12-02T15:52:13Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "7bc09ed095",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/7bc09ed09568492e86817570f50b5264ce0f6b14",
-      "date": "2026-12-02T15:43:09Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "0d7a451abe",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0d7a451abe0561369d5e1c1b85a4667799276d62",
-      "date": "2026-12-02T15:29:54Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "84f674a9a4",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/84f674a9a46fe618e4d0087353fc5343fb9046ac",
-      "date": "2026-12-02T15:29:26Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "bcaf3097cc",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/bcaf3097ccb74cdcf19411e38e448ab7a18bbf23",
-      "date": "2026-12-02T15:29:26Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "d6078bca87",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d6078bca872937135b218eddcc33812f1de856c6",
-      "date": "2026-12-02T15:28:22Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "3c106eb2ff",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/3c106eb2ff088d1a046db268e340db9f9fb4ed66",
-      "date": "2026-12-02T15:12:48Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "12d66a63a6",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/12d66a63a69c5298fbe884c5763a1422be4711d3",
-      "date": "2026-12-02T15:11:16Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "0d6757b704",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/0d6757b704a20439204e758c2c9f554d8c4cce5f",
-      "date": "2026-12-02T15:10:53Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "b6efbe831e",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/b6efbe831e1e28ef71b5df604611cda2915e6f07",
-      "date": "2026-12-02T15:09:35Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "c155111b77",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/c155111b776e1eca86681c51a7fe4b56a1f0fcd1",
-      "date": "2026-12-02T15:09:32Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "3131819912",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/313181991276e651dfcb2a32e188a7e15515361b",
-      "date": "2026-12-02T14:57:21Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "2cfbe969c9",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2cfbe969c9fac8e2ab0c56b289dabbbc70a36dfa",
-      "date": "2026-12-02T14:57:03Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "83046a713f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/83046a713f555db1a8f6d47d2c5746a48409568c",
-      "date": "2026-12-02T14:48:57Z",
-      "areas": [
-       "gpu",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "43fc605ed6",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/43fc605ed67dc415b85d7724b2563524b4930012",
-      "date": "2026-12-02T14:48:52Z",
-      "areas": [
-       "gpu",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "e25bd77d0f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/e25bd77d0fa85f28f9a8446f04bce2e388071fa6",
-      "date": "2026-12-02T14:38:16Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "acc3507455",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/acc3507455ab10a38e5a49a2c4678a276fbcf31d",
-      "date": "2026-12-02T14:23:56Z",
-      "areas": [
-       "shaders",
-       "docs"
-      ]
-     },
-     {
-      "sha": "1f158fe577",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1f158fe577b947d045bc70187584bc40a13de1bf",
-      "date": "2026-12-02T14:06:08Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "ac2ea358ef",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/ac2ea358efdbf78087878b3dcd0540046f6fc424",
-      "date": "2026-12-02T13:34:41Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "69cd4106ce",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/69cd4106ce292abdeba319787daeac0f2a5aa6ea",
-      "date": "2026-12-02T13:22:25Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "64d0d5398b",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/64d0d5398b58b16eb5edecd458d3f87395e457aa",
-      "date": "2026-12-02T13:22:07Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "2fc7383b92",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/2fc7383b92698c2caede46916542d2c31d061aa5",
-      "date": "2026-12-02T13:21:49Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "72d143c45a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/72d143c45a07a61be2e4b42c8e4c1dd27d9d2141",
-      "date": "2026-12-02T13:21:35Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "21843cef05",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/21843cef054b43d6f00a630131d32be945685a4f",
-      "date": "2026-12-02T13:21:29Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "602397b795",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/602397b795d158ffd47b3681d9276aa19d28a1d9",
-      "date": "2026-12-02T13:21:10Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader"
-      ]
-     },
-     {
-      "sha": "5728300c4f",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/5728300c4fcb1d2150377e87f92c2522aa2a31e5",
-      "date": "2026-12-02T13:20:53Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "9cb1902d39",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9cb1902d3996b43f76a3b261e54a094824acf312",
-      "date": "2026-12-02T13:20:35Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "9e37ae5cc4",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9e37ae5cc44f907f25e62b133515eb8dfc3d45d3",
-      "date": "2026-12-02T13:20:16Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "044339e4c0",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/044339e4c0bc372992da6395edc22510af5f04fc",
-      "date": "2026-12-02T13:19:57Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "09fbadec8a",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/09fbadec8abf06b117177da3b046971a79a9624c",
-      "date": "2026-12-02T13:19:39Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "854fc3441c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/854fc3441c70fcafc108d900e21fed8ffeebed66",
-      "date": "2026-12-02T13:14:22Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "128648cfec",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/128648cfec1c4cbca2b35dc8736d394bb88f2f1b",
-      "date": "2026-12-02T13:14:22Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "01eca4b710",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/01eca4b71002c7f2b36b2cd534eed79687cf04d6",
-      "date": "2026-12-02T13:13:49Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "9069597aa4",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9069597aa42b0d0698a8e0ec62b9849f4bcb20ba",
-      "date": "2026-12-02T13:13:32Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1dfa6dc0f3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/1dfa6dc0f3284fb70b264e5f8814ba6bc8397dd0",
-      "date": "2026-12-02T12:53:08Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "bf78867469",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/bf788674692831df253049621448e76b9ceb613a",
-      "date": "2026-12-02T12:49:10Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "d0bf821fa1",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d0bf821fa1e480d502ef7021d16ba7facc003d92",
-      "date": "2026-12-02T12:47:42Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "d466283c19",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/d466283c19e89415519098cb9a3d6713abd32fc6",
-      "date": "2026-12-02T12:46:52Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "cbd593881d",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/cbd593881d9f4c409b34a1d049caee38f35febca",
-      "date": "2026-12-02T12:45:20Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "23a51c4945",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/23a51c494591a590402abd5be7c1f9f59aed4f04",
-      "date": "2026-12-02T12:22:45Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "f45165e157",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f45165e157b4dd5664b54f59aeca630ed3f66072",
-      "date": "2026-12-02T12:18:00Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "155719f275",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/155719f2755d1dbc89aa46a33abc6aa34a090abb",
-      "date": "2026-12-02T12:09:12Z",
-      "areas": [
-       "gpu",
-       "docs"
-      ]
-     },
-     {
-      "sha": "f6dd2242e0",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f6dd2242e02b5f579d245f1c19dd5150d42e00a1",
-      "date": "2026-12-02T12:03:46Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "f9d4ca9074",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f9d4ca90746256db604de8619c2b69c830801e09",
-      "date": "2026-12-02T11:58:54Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "10fcd88fb3",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/10fcd88fb3222dbbd82a5a6f1eb682ff4e04ecd5",
-      "date": "2026-12-02T11:42:46Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "9b4d718992",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/9b4d718992a343ef680d462203f3038fcef90c79",
-      "date": "2026-12-02T11:31:44Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "7569895a5c",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/7569895a5ca3ca4bf6248dc2370d2d3282f35fa0",
-      "date": "2026-12-02T11:30:24Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "70caa0dcec",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/70caa0dcec50f790b007606696a679c94056a05e",
-      "date": "2026-12-02T11:14:17Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "f17157c8f0",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/f17157c8f03347f7b0e59c02a8faa5db888b12f3",
-      "date": "2026-12-02T11:12:26Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "40ac041833",
-      "url": "https://github.com/ProjectLeonida/mandy/commit/40ac04183322840c953fc120eb9bcba9b6cfb7f5",
-      "date": "2026-12-02T11:08:52Z",
-      "areas": [
-       "other"
-      ]
-     }
-    ],
-    "commits_24h": 168,
-    "commits_7d": 3223,
-    "commits_sampled": 200,
-    "prs_open": 220,
-    "prs_merged_24h": 31,
-    "problem_issues": [
-     {
-      "number": 3312,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3312",
-      "keywords": [
-       "crash"
-      ]
-     },
-     {
-      "number": 3261,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3261",
-      "keywords": [
-       "crash",
-       "device removed"
-      ]
-     },
-     {
-      "number": 3255,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3255",
-      "keywords": [
-       "tdr",
-       "nvidia",
-       "device removed"
-      ]
-     },
-     {
-      "number": 3328,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3328",
-      "keywords": [
-       "nvidia"
-      ]
-     },
-     {
-      "number": 3288,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3288",
-      "keywords": [
-       "crash",
-       "nvidia"
-      ]
-     },
-     {
-      "number": 3264,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3264",
-      "keywords": [
-       "crash",
-       "nvidia",
-       "device removed"
-      ]
-     },
-     {
-      "number": 3281,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3281",
-      "keywords": [
-       "crash",
-       "nvidia"
-      ]
-     },
-     {
-      "number": 3249,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3249",
-      "keywords": [
-       "crash"
-      ]
-     },
-     {
-      "number": 2821,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/2821",
-      "keywords": [
-       "crash",
-       "tdr",
-       "nvidia",
-       "device removed"
-      ]
-     },
-     {
-      "number": 3103,
-      "url": "https://github.com/ProjectLeonida/mandy/issues/3103",
-      "keywords": [
-       "nvidia",
-       "freeze"
-      ]
-     }
-    ],
-    "releases": [],
-    "readme_hash": "953458f59e513743",
-    "status_rows": []
-   },
-   "auto_phase": {
-    "level": 2,
-    "partial": false
-   },
-   "phase": {
-    "level": 1,
-    "partial": false,
-    "source": "manual"
-   },
-   "score": 20.0,
-   "areas_24h": {
-    "audio": 95,
-    "gpu": 83,
-    "docs": 50,
-    "vendor": 44,
-    "loader": 34,
-    "other": 29,
-    "shaders": 22,
-    "perf": 17,
-    "input": 4
-   },
-   "areas_7d": {
-    "audio": 99,
-    "gpu": 97,
-    "docs": 53,
-    "vendor": 45,
-    "other": 42,
-    "loader": 41,
-    "shaders": 23,
-    "perf": 18,
-    "input": 4
-   },
-   "commits_24h": 168,
-   "commits_7d": 3223,
-   "signals_good": [
-    {
-     "code": "stars_up",
-     "n": 498,
-     "evidence": "https://github.com/ubiquitarianism/leonida/stargazers"
-    },
-    {
-     "code": "contributors_up",
-     "n": 10,
-     "evidence": "https://github.com/ubiquitarianism/leonida/graphs/contributors"
-    },
-    {
-     "code": "tracker_confirms",
-     "tracker": "GTA VI PC Race",
-     "phase": 5,
-     "evidence": "https://vuyp.github.io/gta6-pc-race/"
-    }
-   ],
-   "signals_bad": [
-    {
-     "code": "crash_issues",
-     "n": 10,
-     "evidence": "https://github.com/ubiquitarianism/leonida/issues"
-    }
-   ],
-   "trackers": [
-    {
-     "tracker": "GTA VI PC Race",
-     "url": "https://vuyp.github.io/gta6-pc-race/",
-     "phase": 5
-    }
-   ],
-   "claims": [],
-   "gpu": {
-    "nvidia": {
-     "status": "ok_with_issues",
-     "models": [
-      "RTX 4060 TI"
-     ],
-     "evidence": "https://github.com/ubiquitarianism/leonida",
-     "known_issue": true,
-     "evidence_issue": "https://github.com/ProjectLeonida/mandy/issues/3103"
-    },
-    "amd": {
-     "status": "ok_with_issues",
-     "models": [
-      "RX 6800"
-     ],
-     "evidence": "https://github.com/ubiquitarianism/leonida",
-     "known_issue": true,
-     "evidence_issue": "https://github.com/ProjectLeonida/mandy/issues/3281"
-    },
-    "intel": {
-     "status": "issues",
-     "models": [],
-     "evidence": null,
-     "known_issue": true,
-     "evidence_issue": "https://github.com/ProjectLeonida/mandy/issues/3249"
-    }
-   },
-   "estimates": [
-    {
-     "to": 2,
-     "from": 1,
-     "steps": 1,
-     "min_days": 1,
-     "max_days": 7,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "2–10"
-    },
-    {
-     "to": 3,
-     "from": 1,
-     "steps": 2,
-     "min_days": 3,
-     "max_days": 17,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "3–14"
-    },
-    {
-     "to": 4,
-     "from": 1,
-     "steps": 3,
-     "min_days": 6,
-     "max_days": 31,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "3–21"
-    },
-    {
-     "to": 5,
-     "from": 1,
-     "steps": 4,
-     "min_days": 10,
-     "max_days": 52,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "7–30"
-    },
-    {
-     "to": 6,
-     "from": 1,
-     "steps": 5,
-     "min_days": 20,
-     "max_days": 94,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "14–60"
-    },
-    {
-     "to": 7,
-     "from": 1,
-     "steps": 6,
-     "min_days": 41,
-     "max_days": 220,
-     "activity": "high",
-     "factor": 0.7,
-     "per": "30–180"
-    }
-   ],
-   "dmca": null
-  },
-  {
    "slug": "xbox-emulator",
    "name": "xbox-emulator",
    "repo": "omonkeyz/xbox-emulator",
@@ -14811,7 +12049,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "omonkeyz/xbox-emulator",
-    "stars": 1840,
+    "stars": 1839,
     "forks": 119,
     "open_issues": 56,
     "language": "Rust",
@@ -14883,7 +12121,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 192,
+     "h": 194,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -14922,110 +12160,6 @@
     }
    },
    "estimates": [
-    {
-     "to": 2,
-     "stale": true
-    },
-    {
-     "to": 3,
-     "stale": true
-    },
-    {
-     "to": 4,
-     "stale": true
-    },
-    {
-     "to": 5,
-     "stale": true
-    },
-    {
-     "to": 6,
-     "stale": true
-    },
-    {
-     "to": 7,
-     "stale": true
-    }
-   ],
-   "dmca": null
-  },
-  {
-   "slug": "leonida-reforge",
-   "name": "Leonida (Reforge)",
-   "repo": "LeonidaReforge/Leonida",
-   "url": "https://github.com/LeonidaReforge/Leonida",
-   "private": false,
-   "kind": "recomp",
-   "based_on": [],
-   "priority": 8,
-   "status": "missing",
-   "available": true,
-   "gh": {
-    "slug": "leonida-reforge",
-    "repo": "LeonidaReforge/Leonida",
-    "url": "https://github.com/LeonidaReforge/Leonida",
-    "http_status": 404,
-    "exists": false
-   },
-   "auto_phase": {
-    "level": 1,
-    "partial": false
-   },
-   "phase": {
-    "level": 1,
-    "partial": true,
-    "source": "manual"
-   },
-   "score": 10.0,
-   "areas_24h": {},
-   "areas_7d": {},
-   "commits_24h": 0,
-   "commits_7d": 0,
-   "signals_good": [
-    {
-     "code": "tracker_confirms",
-     "tracker": "GTA VI PC Race",
-     "phase": 5,
-     "evidence": "https://vuyp.github.io/gta6-pc-race/"
-    }
-   ],
-   "signals_bad": [
-    {
-     "code": "missing",
-     "code_http": 404,
-     "evidence": "https://github.com/LeonidaReforge/Leonida"
-    }
-   ],
-   "trackers": [
-    {
-     "tracker": "GTA VI PC Race",
-     "url": "https://vuyp.github.io/gta6-pc-race/",
-     "phase": 5
-    }
-   ],
-   "claims": [],
-   "gpu": {
-    "nvidia": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "amd": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    },
-    "intel": {
-     "status": "untested",
-     "models": [],
-     "evidence": null
-    }
-   },
-   "estimates": [
-    {
-     "to": 1,
-     "stale": true
-    },
     {
      "to": 2,
      "stale": true
@@ -15369,8 +12503,7 @@
       "url": "https://github.com/sammwyy/xvalkyrie/commit/c341d861a6db09d158058a5af85d949c1a3a8107",
       "date": "2026-11-28T05:29:24Z",
       "areas": [
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15378,8 +12511,7 @@
       "url": "https://github.com/sammwyy/xvalkyrie/commit/15ae17596682f64d7721d66fb60ce3c947d889de",
       "date": "2026-11-28T04:35:30Z",
       "areas": [
-       "loader",
-       "docs"
+       "other"
       ]
      },
      {
@@ -15389,8 +12521,7 @@
       "areas": [
        "gpu",
        "shaders",
-       "loader",
-       "docs"
+       "loader"
       ]
      },
      {
@@ -15399,7 +12530,6 @@
       "date": "2026-11-28T03:55:02Z",
       "areas": [
        "gpu",
-       "shaders",
        "loader"
       ]
      },
@@ -15408,8 +12538,7 @@
       "url": "https://github.com/sammwyy/xvalkyrie/commit/71be8b261092676b74ed18401647fc1989f2fd45",
       "date": "2026-11-28T03:01:30Z",
       "areas": [
-       "shaders",
-       "loader"
+       "shaders"
       ]
      },
      {
@@ -15417,8 +12546,7 @@
       "url": "https://github.com/sammwyy/xvalkyrie/commit/cb152dfda2a74727c7269109b76aada6b51572f6",
       "date": "2026-11-28T02:12:21Z",
       "areas": [
-       "gpu",
-       "loader"
+       "gpu"
       ]
      },
      {
@@ -15641,30 +12769,11 @@
        "gpu",
        "loader"
       ]
-     },
-     {
-      "sha": "6682d6d9cd",
-      "url": "https://github.com/sammwyy/xvalkyrie/commit/6682d6d9cd7043ed64c4f3c35e01c87591ee9ffe",
-      "date": "2026-11-26T14:19:01Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader"
-      ]
-     },
-     {
-      "sha": "26221a450e",
-      "url": "https://github.com/sammwyy/xvalkyrie/commit/26221a450e9ee0174d6d9e559adfdde258547d07",
-      "date": "2026-11-26T14:08:03Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 61,
-    "commits_sampled": 61,
+    "commits_7d": 59,
+    "commits_sampled": 59,
     "prs_open": 4,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -15730,29 +12839,29 @@
    "score": 10.0,
    "areas_24h": {},
    "areas_7d": {
-    "loader": 48,
-    "gpu": 37,
-    "docs": 31,
-    "shaders": 19,
+    "loader": 43,
+    "gpu": 35,
+    "docs": 28,
+    "shaders": 17,
     "vendor": 5,
+    "other": 3,
     "audio": 3,
     "input": 3,
-    "other": 2,
     "perf": 2
    },
    "commits_24h": 0,
-   "commits_7d": 61,
+   "commits_7d": 59,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 10.2,
+     "avg": 9.8,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
      "code": "stale",
-     "h": 84,
+     "h": 85,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -15823,9 +12932,660 @@
     }
    ],
    "dmca": null
+  },
+  {
+   "slug": "victory",
+   "name": "VIctory",
+   "repo": "Marvisak/VIctory",
+   "url": "https://github.com/Marvisak/VIctory",
+   "private": false,
+   "kind": "layer",
+   "based_on": [],
+   "priority": 1,
+   "status": "dmca",
+   "available": true,
+   "gh": {
+    "slug": "victory",
+    "repo": "Marvisak/VIctory",
+    "url": "https://github.com/Marvisak/VIctory",
+    "http_status": 451,
+    "exists": false
+   },
+   "auto_phase": {
+    "level": 5,
+    "partial": false
+   },
+   "phase": {
+    "level": 5,
+    "partial": false,
+    "source": "manual"
+   },
+   "score": 70.0,
+   "areas_24h": {},
+   "areas_7d": {},
+   "commits_24h": 0,
+   "commits_7d": 0,
+   "signals_good": [
+    {
+     "code": "tracker_confirms",
+     "tracker": "GTA VI PC Race",
+     "phase": 7,
+     "evidence": "https://vuyp.github.io/gta6-pc-race/"
+    }
+   ],
+   "signals_bad": [
+    {
+     "code": "dmca",
+     "evidence": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md"
+    }
+   ],
+   "trackers": [
+    {
+     "tracker": "GTA VI PC Race",
+     "url": "https://vuyp.github.io/gta6-pc-race/",
+     "phase": 7
+    },
+    {
+     "tracker": "PortWatch VI",
+     "url": "https://portwatch-vi.xyz/",
+     "phase": 4
+    }
+   ],
+   "claims": [],
+   "gpu": {
+    "nvidia": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "amd": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "intel": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    }
+   },
+   "estimates": [
+    {
+     "to": 6,
+     "stale": true
+    },
+    {
+     "to": 7,
+     "stale": true
+    }
+   ],
+   "dmca": {
+    "name": "2026-12-01-take-two-6.md",
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md",
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "slug": "anyxboxx",
+   "name": "AnyXboxX",
+   "repo": "LooperSalty/AnyXboxX",
+   "url": "https://github.com/LooperSalty/AnyXboxX",
+   "private": false,
+   "kind": "emulator",
+   "based_on": [
+    "victory"
+   ],
+   "priority": 4,
+   "status": "dmca",
+   "available": true,
+   "gh": {
+    "slug": "anyxboxx",
+    "repo": "LooperSalty/AnyXboxX",
+    "url": "https://github.com/LooperSalty/AnyXboxX",
+    "http_status": 451,
+    "exists": false
+   },
+   "auto_phase": {
+    "level": 5,
+    "partial": false
+   },
+   "phase": {
+    "level": 5,
+    "partial": false,
+    "source": "manual"
+   },
+   "score": 70.0,
+   "areas_24h": {},
+   "areas_7d": {},
+   "commits_24h": 0,
+   "commits_7d": 0,
+   "signals_good": [],
+   "signals_bad": [
+    {
+     "code": "dmca",
+     "evidence": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md"
+    }
+   ],
+   "trackers": [],
+   "claims": [],
+   "gpu": {
+    "nvidia": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "amd": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "intel": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    }
+   },
+   "estimates": [
+    {
+     "to": 6,
+     "stale": true
+    },
+    {
+     "to": 7,
+     "stale": true
+    }
+   ],
+   "dmca": {
+    "name": "2026-12-01-take-two-3.md",
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md",
+    "date": "2026-12-01"
+   }
+  },
+  {
+   "slug": "palmwave",
+   "name": "Palmwave",
+   "repo": "fablinoo/palmwave",
+   "url": "https://github.com/fablinoo/palmwave",
+   "private": false,
+   "kind": "layer",
+   "based_on": [
+    "xcl"
+   ],
+   "priority": 10,
+   "status": "missing",
+   "available": true,
+   "gh": {
+    "slug": "palmwave",
+    "repo": "fablinoo/palmwave",
+    "url": "https://github.com/fablinoo/palmwave",
+    "http_status": 404,
+    "exists": false
+   },
+   "auto_phase": {
+    "level": 5,
+    "partial": false
+   },
+   "phase": {
+    "level": 5,
+    "partial": false,
+    "source": "manual"
+   },
+   "score": 70.0,
+   "areas_24h": {},
+   "areas_7d": {},
+   "commits_24h": 0,
+   "commits_7d": 0,
+   "signals_good": [],
+   "signals_bad": [
+    {
+     "code": "missing",
+     "code_http": 404,
+     "evidence": "https://github.com/fablinoo/palmwave"
+    }
+   ],
+   "trackers": [],
+   "claims": [],
+   "gpu": {
+    "nvidia": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "amd": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "intel": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    }
+   },
+   "estimates": [
+    {
+     "to": 6,
+     "stale": true
+    },
+    {
+     "to": 7,
+     "stale": true
+    }
+   ],
+   "dmca": null
+  },
+  {
+   "slug": "five-star-recomp",
+   "name": "Five Star Recomp",
+   "repo": "ThatRecompDev/five-star-recomp",
+   "url": "https://github.com/ThatRecompDev/five-star-recomp",
+   "private": false,
+   "kind": "recomp",
+   "based_on": [],
+   "priority": 3,
+   "status": "missing",
+   "available": true,
+   "gh": {
+    "slug": "five-star-recomp",
+    "repo": "ThatRecompDev/five-star-recomp",
+    "url": "https://github.com/ThatRecompDev/five-star-recomp",
+    "http_status": 404,
+    "exists": false
+   },
+   "auto_phase": {
+    "level": 4,
+    "partial": false
+   },
+   "phase": {
+    "level": 5,
+    "partial": true,
+    "source": "manual"
+   },
+   "score": 62.5,
+   "areas_24h": {},
+   "areas_7d": {},
+   "commits_24h": 0,
+   "commits_7d": 0,
+   "signals_good": [
+    {
+     "code": "tracker_confirms",
+     "tracker": "GTA VI PC Race",
+     "phase": 5,
+     "evidence": "https://vuyp.github.io/gta6-pc-race/"
+    }
+   ],
+   "signals_bad": [
+    {
+     "code": "missing",
+     "code_http": 404,
+     "evidence": "https://github.com/ThatRecompDev/five-star-recomp"
+    }
+   ],
+   "trackers": [
+    {
+     "tracker": "GTA VI PC Race",
+     "url": "https://vuyp.github.io/gta6-pc-race/",
+     "phase": 5
+    },
+    {
+     "tracker": "PortWatch VI",
+     "url": "https://portwatch-vi.xyz/",
+     "phase": 4
+    }
+   ],
+   "claims": [],
+   "gpu": {
+    "nvidia": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "amd": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "intel": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    }
+   },
+   "estimates": [
+    {
+     "to": 5,
+     "stale": true
+    },
+    {
+     "to": 6,
+     "stale": true
+    },
+    {
+     "to": 7,
+     "stale": true
+    }
+   ],
+   "dmca": null
+  },
+  {
+   "slug": "g6recomp",
+   "name": "G6Recomp",
+   "repo": "Kajcsi/G6Recomp",
+   "url": "https://github.com/Kajcsi/G6Recomp",
+   "private": false,
+   "kind": "layer",
+   "based_on": [],
+   "priority": 17,
+   "status": "missing",
+   "available": true,
+   "gh": {
+    "slug": "g6recomp",
+    "repo": "Kajcsi/G6Recomp",
+    "url": "https://github.com/Kajcsi/G6Recomp",
+    "http_status": 404,
+    "exists": false
+   },
+   "auto_phase": {
+    "level": 4,
+    "partial": true
+   },
+   "phase": {
+    "level": 2,
+    "partial": false,
+    "source": "manual"
+   },
+   "score": 25.0,
+   "areas_24h": {},
+   "areas_7d": {},
+   "commits_24h": 0,
+   "commits_7d": 0,
+   "signals_good": [],
+   "signals_bad": [
+    {
+     "code": "missing",
+     "code_http": 404,
+     "evidence": "https://github.com/Kajcsi/G6Recomp"
+    }
+   ],
+   "trackers": [],
+   "claims": [
+    {
+     "auto": {
+      "level": 4,
+      "partial": true
+     },
+     "phase": {
+      "level": 2,
+      "partial": false,
+      "source": "manual"
+     },
+     "evidence": "https://github.com/Kajcsi/G6Recomp#readme"
+    }
+   ],
+   "gpu": {
+    "nvidia": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "amd": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "intel": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    }
+   },
+   "estimates": [
+    {
+     "to": 3,
+     "stale": true
+    },
+    {
+     "to": 4,
+     "stale": true
+    },
+    {
+     "to": 5,
+     "stale": true
+    },
+    {
+     "to": 6,
+     "stale": true
+    },
+    {
+     "to": 7,
+     "stale": true
+    }
+   ],
+   "dmca": null
+  },
+  {
+   "slug": "leonida-reforge",
+   "name": "Leonida (Reforge)",
+   "repo": "LeonidaReforge/Leonida",
+   "url": "https://github.com/LeonidaReforge/Leonida",
+   "private": false,
+   "kind": "recomp",
+   "based_on": [],
+   "priority": 8,
+   "status": "missing",
+   "available": true,
+   "gh": {
+    "slug": "leonida-reforge",
+    "repo": "LeonidaReforge/Leonida",
+    "url": "https://github.com/LeonidaReforge/Leonida",
+    "http_status": 404,
+    "exists": false
+   },
+   "auto_phase": {
+    "level": 1,
+    "partial": false
+   },
+   "phase": {
+    "level": 1,
+    "partial": true,
+    "source": "manual"
+   },
+   "score": 10.0,
+   "areas_24h": {},
+   "areas_7d": {},
+   "commits_24h": 0,
+   "commits_7d": 0,
+   "signals_good": [
+    {
+     "code": "tracker_confirms",
+     "tracker": "GTA VI PC Race",
+     "phase": 5,
+     "evidence": "https://vuyp.github.io/gta6-pc-race/"
+    }
+   ],
+   "signals_bad": [
+    {
+     "code": "missing",
+     "code_http": 404,
+     "evidence": "https://github.com/LeonidaReforge/Leonida"
+    }
+   ],
+   "trackers": [
+    {
+     "tracker": "GTA VI PC Race",
+     "url": "https://vuyp.github.io/gta6-pc-race/",
+     "phase": 5
+    }
+   ],
+   "claims": [],
+   "gpu": {
+    "nvidia": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "amd": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    },
+    "intel": {
+     "status": "untested",
+     "models": [],
+     "evidence": null
+    }
+   },
+   "estimates": [
+    {
+     "to": 1,
+     "stale": true
+    },
+    {
+     "to": 2,
+     "stale": true
+    },
+    {
+     "to": 3,
+     "stale": true
+    },
+    {
+     "to": 4,
+     "stale": true
+    },
+    {
+     "to": 5,
+     "stale": true
+    },
+    {
+     "to": 6,
+     "stale": true
+    },
+    {
+     "to": 7,
+     "stale": true
+    }
+   ],
+   "dmca": null
   }
  ],
  "items": [
+  {
+   "id": "a7c5ec76eceafa9d",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@PkLavc/117723044205150600",
+   "created": "2026-12-03T15:18:19Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/723/044/130/390/524/small/12649e7327105032.jpg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "31f32685dacb29f3",
+   "source": "hn",
+   "source_label": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50746648",
+   "created": "2026-12-03T14:56:10Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 4,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "bc76fb484cf9ef94",
+   "source": "reddit",
+   "source_label": "r/GTA6",
+   "url": "https://www.reddit.com/r/GTA6/comments/1ybvt7q/",
+   "created": "2026-12-03T14:44:38Z",
+   "kind": "image",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://preview.redd.it/tqp2pfxvwc5i1.png?width=320&auto=webp&s=c97248aa4bc0e3ec73c0090a062fcb20074cb0c2",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1ybvt7q",
+   "subreddit": "GTA6",
+   "credibility": "unverified"
+  },
+  {
+   "id": "18b5e95803db8b6c",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@codorco/117722827783932382",
+   "created": "2026-12-03T14:23:16Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/722/827/732/908/115/small/747e36b830ee59a0.jpeg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "0f142102821a86cb",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1ybuv4c/",
+   "created": "2026-12-03T14:03:22Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://external-preview.redd.it/u3i7358JM7yUqwUmrDLxlo1n3RmfYgoHwOY__zZrzDw.jpeg?width=1080&auto=webp&s=ea6bc722ebd634d7f1be93656453daaaa39cee63",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1ybuv4c",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "d2d730182a4baf82",
+   "source": "reddit",
+   "source_label": "r/GTA6",
+   "url": "https://www.reddit.com/r/GTA6/comments/1ybuune/",
+   "created": "2026-12-03T14:02:47Z",
+   "kind": "image",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://preview.redd.it/czc3opa5fc5i1.png?width=140&height=78&auto=webp&s=d2aabc8dbd9260788d0605ab9969b6e30502f9f7",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1ybuune",
+   "subreddit": "GTA6",
+   "credibility": "unverified"
+  },
   {
    "id": "b9621a646730b5e6",
    "source": "mastodon",
@@ -15937,6 +13697,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "a8584582ebf6656c",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=X4THzEMNhLU",
+   "thumb": "https://i.ytimg.com/vi/X4THzEMNhLU/hqdefault.jpg",
+   "embed": "X4THzEMNhLU",
+   "source": "youtube",
+   "source_label": "YouTube · Blade YT",
+   "created": "2026-12-03T12:22:36Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "9aeba70503db7450",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -15952,23 +13723,6 @@
    "embed": null,
    "credibility": "unverified",
    "headline": "GTA 6 fan-made PC port shuts down after founder's alleged $600,000 AI exploit"
-  },
-  {
-   "id": "0699508e249b06ae",
-   "source": "news",
-   "source_label": "hobbyconsolas.com",
-   "url": "https://www.hobbyconsolas.com/videojuegos/lanzamiento-comercial-gta-6-pc-es-mencionado-por-take-two-su-lucha-contra-los-proyectos-fan_7069166_0.html",
-   "created": "2026-12-03T12:00:00Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "es",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "El \"lanzamiento comercial\" de GTA 6 en PC es mencionado por Take-Two en su lucha contra los proyectos fan"
   },
   {
    "id": "c71ef5a5089f4362",
@@ -15995,8 +13749,8 @@
    "created": "2026-12-03T11:57:02Z",
    "kind": "discussion",
    "project": null,
-   "score": 1,
-   "comments": 0,
+   "score": 1119,
+   "comments": 254,
    "lang": null,
    "by_owner": false,
    "thumb": null,
@@ -16081,7 +13835,7 @@
    "created": "2026-12-03T09:57:47Z",
    "kind": "discussion",
    "project": null,
-   "score": 10,
+   "score": 11,
    "comments": 5,
    "lang": null,
    "by_owner": false,
@@ -16273,7 +14027,7 @@
    "created": "2026-12-03T01:08:28Z",
    "kind": "discussion",
    "project": null,
-   "score": 1065,
+   "score": 1112,
    "comments": 3,
    "lang": null,
    "by_owner": false,
@@ -16289,7 +14043,7 @@
    "created": "2026-12-03T00:02:36Z",
    "kind": "discussion",
    "project": null,
-   "score": 14,
+   "score": 15,
    "comments": 0,
    "lang": null,
    "by_owner": false,
@@ -16346,22 +14100,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "9074ff1bc0cc0601",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@codorco/117718876127073678",
-   "created": "2026-12-02T21:38:19Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/718/876/038/040/779/small/1156bb8611dbf810.jpeg",
-   "embed": null,
-   "credibility": "false"
-  },
-  {
    "id": "34d77b8d470cbcc9",
    "source": "news",
    "source_label": "vidaextra.com",
@@ -16379,6 +14117,17 @@
    "headline": "No es la vida real, es GTA 6: así retrata Leonida un fotógrafo profesional gracias a exprimir el modo foto"
   },
   {
+   "id": "fd91a9c716ff1b50",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1QiiZoe-Vgo",
+   "thumb": "https://i.ytimg.com/vi/1QiiZoe-Vgo/hqdefault.jpg",
+   "embed": "1QiiZoe-Vgo",
+   "source": "youtube",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-02T19:22:30Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "2bdf90d6e1b6640d",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -16393,17 +14142,6 @@
    "thumb": null,
    "embed": null,
    "credibility": "false"
-  },
-  {
-   "id": "fd91a9c716ff1b50",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=1QiiZoe-Vgo",
-   "thumb": "https://i.ytimg.com/vi/1QiiZoe-Vgo/hqdefault.jpg",
-   "embed": "1QiiZoe-Vgo",
-   "source": "youtube",
-   "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T18:57:46Z",
-   "credibility": "unverified"
   },
   {
    "id": "acea32c2bc9fb9da",
@@ -16439,6 +14177,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "ba54353a459b6190",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xrELM1v867c",
+   "thumb": "https://i.ytimg.com/vi/xrELM1v867c/hqdefault.jpg",
+   "embed": "xrELM1v867c",
+   "source": "youtube",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-12-02T16:22:30Z",
+   "credibility": "false"
+  },
+  {
    "id": "921dd0092091499d",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -16455,15 +14204,15 @@
    "credibility": "unverified"
   },
   {
-   "id": "ba54353a459b6190",
+   "id": "1983c5020ff5e6a2",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=xrELM1v867c",
-   "thumb": "https://i.ytimg.com/vi/xrELM1v867c/hqdefault.jpg",
-   "embed": "xrELM1v867c",
+   "url": "https://www.youtube.com/watch?v=I55jWdntWpw",
+   "thumb": "https://i.ytimg.com/vi/I55jWdntWpw/hqdefault.jpg",
+   "embed": "I55jWdntWpw",
    "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-02T15:57:50Z",
-   "credibility": "false"
+   "source_label": "YouTube · Blackset Gaming",
+   "created": "2026-12-02T15:22:36Z",
+   "credibility": "unverified"
   },
   {
    "id": "e180524fa6a7e698",
@@ -16473,18 +14222,7 @@
    "embed": "XFmJHHy7rlY",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T13:57:46Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "1983c5020ff5e6a2",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=I55jWdntWpw",
-   "thumb": "https://i.ytimg.com/vi/I55jWdntWpw/hqdefault.jpg",
-   "embed": "I55jWdntWpw",
-   "source": "youtube",
-   "source_label": "YouTube · Blackset Gaming",
-   "created": "2026-12-02T13:57:44Z",
+   "created": "2026-12-02T15:22:24Z",
    "credibility": "unverified"
   },
   {
@@ -16585,29 +14323,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "e2831e54e76f269b",
-   "source": "reddit",
-   "source_label": "r/pcgaming",
-   "url": "https://www.reddit.com/r/pcgaming/comments/1yabwgk/",
-   "created": "2026-12-01T19:01:19Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "full",
-   "post_id": "1yabwgk",
-   "subreddit": "pcgaming",
-   "credibility": "unverified"
-  },
-  {
    "id": "865a25058783ae96",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -16657,17 +14372,6 @@
    "headline": "GTA 6’s \"best\" PC port hits setback, as developer shares hilarious insight"
   },
   {
-   "id": "eee0c28db76dbb8e",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
-   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
-   "embed": "7EEhrmG7HOY",
-   "source": "youtube",
-   "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T13:57:50Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "97f8f5cd52845f78",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=fEB7ND7tk4c",
@@ -16675,7 +14379,18 @@
    "embed": "fEB7ND7tk4c",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-01T13:57:46Z",
+   "created": "2026-12-01T15:22:24Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "eee0c28db76dbb8e",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
+   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
+   "embed": "7EEhrmG7HOY",
+   "source": "youtube",
+   "source_label": "YouTube · LMGClips",
+   "created": "2026-12-01T15:22:22Z",
    "credibility": "unverified"
   },
   {
@@ -16857,6 +14572,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "7db364a74439d9ea",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=aLuWP_O8LuE",
+   "thumb": "https://i.ytimg.com/vi/aLuWP_O8LuE/hqdefault.jpg",
+   "embed": "aLuWP_O8LuE",
+   "source": "youtube",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-11-30T15:22:28Z",
+   "credibility": "false"
+  },
+  {
    "id": "dcb1c4df7d7668d7",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -16903,17 +14629,6 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "7db364a74439d9ea",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=aLuWP_O8LuE",
-   "thumb": "https://i.ytimg.com/vi/aLuWP_O8LuE/hqdefault.jpg",
-   "embed": "aLuWP_O8LuE",
-   "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-11-30T13:57:50Z",
-   "credibility": "false"
   },
   {
    "id": "16863f64ccdc68d7",
@@ -17238,28 +14953,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "9175f396969254b9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XQXeT9cPU1k",
-   "thumb": "https://i.ytimg.com/vi/XQXeT9cPU1k/hqdefault.jpg",
-   "embed": "XQXeT9cPU1k",
-   "source": "youtube",
-   "source_label": "YouTube · Stack Future",
-   "created": "2026-11-28T13:57:50Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "5f86d34dbed6a1d0",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ufvKVWZ_0nw",
-   "thumb": "https://i.ytimg.com/vi/ufvKVWZ_0nw/hqdefault.jpg",
-   "embed": "ufvKVWZ_0nw",
-   "source": "youtube",
-   "source_label": "YouTube · Imack Studios",
-   "created": "2026-11-28T13:57:48Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "54063dc2b8ee28fc",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -17443,23 +15136,52 @@
    "headline": "While gamers wait for GTA 6's PC port, modders have already bypassed its 30 FPS limit on jailbroken PS5 consoles"
   },
   {
-   "id": "71d3ff607e23e01a",
-   "source": "hn",
-   "source_label": "Hacker News",
-   "url": "https://news.ycombinator.com/item?id=50655974",
-   "created": "2026-11-26T14:54:14Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 4,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
+   "id": "719b2c02021c8ad8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=NESB8sRHAWI",
+   "thumb": "https://i.ytimg.com/vi/NESB8sRHAWI/hqdefault.jpg",
+   "embed": "NESB8sRHAWI",
+   "source": "youtube",
+   "source_label": "YouTube · GitTube",
+   "created": "2026-11-26T15:22:39Z",
    "credibility": "unverified"
   }
  ],
  "events": [
+  {
+   "kind": "commits",
+   "n": 9,
+   "areas": [
+    "docs",
+    "gpu",
+    "loader"
+   ],
+   "created": "2026-12-03T15:18:22Z",
+   "url": "https://github.com/R0Y00/Xbox2Windows/commits",
+   "project": "xbox2windows",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "xbox2windows-commits-2026-12-03T15:18:22Z"
+  },
+  {
+   "kind": "phase_up",
+   "from": {
+    "level": 5,
+    "partial": true,
+    "source": "manual"
+   },
+   "to": {
+    "level": 6,
+    "partial": true,
+    "source": "manual"
+   },
+   "created": "2026-12-03T15:18:13Z",
+   "url": "https://github.com/xcl-dev/xcl",
+   "project": "xcl",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "xcl-phase_up-2026-12-03T15:18:13Z"
+  },
   {
    "kind": "readme",
    "created": "2026-12-03T13:53:29Z",
@@ -20485,36 +18207,34 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "openscarlett-commits-2026-11-26T16:17:33Z"
-  },
-  {
-   "kind": "commits",
-   "n": 5,
-   "areas": [
-    "gpu",
-    "shaders",
-    "docs"
-   ],
-   "created": "2026-11-26T15:02:04Z",
-   "url": "https://github.com/ivall/xcl/commits",
-   "project": "xcl",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "xcl-commits-2026-11-26T15:02:04Z"
   }
  ],
  "weekly": [
   "b8e21fdd27ef55a2"
  ],
  "media": [
+  "a8584582ebf6656c",
   "fd91a9c716ff1b50",
-  "e180524fa6a7e698",
   "1983c5020ff5e6a2",
-  "eee0c28db76dbb8e",
+  "e180524fa6a7e698",
   "97f8f5cd52845f78",
-  "9175f396969254b9",
-  "5f86d34dbed6a1d0"
+  "eee0c28db76dbb8e",
+  "719b2c02021c8ad8"
  ],
  "media_items": [
+  {
+   "id": "a8584582ebf6656c",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=X4THzEMNhLU",
+   "thumb": "https://i.ytimg.com/vi/X4THzEMNhLU/hqdefault.jpg",
+   "embed": "X4THzEMNhLU",
+   "source": "youtube",
+   "source_label": "YouTube · Blade YT",
+   "created": "2026-12-03T12:22:36Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
   {
    "id": "fd91a9c716ff1b50",
    "kind": "video",
@@ -20523,20 +18243,7 @@
    "embed": "1QiiZoe-Vgo",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T18:57:46Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "e180524fa6a7e698",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
-   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
-   "embed": "XFmJHHy7rlY",
-   "source": "youtube",
-   "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-02T13:57:46Z",
+   "created": "2026-12-02T19:22:30Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -20549,20 +18256,20 @@
    "embed": "I55jWdntWpw",
    "source": "youtube",
    "source_label": "YouTube · Blackset Gaming",
-   "created": "2026-12-02T13:57:44Z",
+   "created": "2026-12-02T15:22:36Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "eee0c28db76dbb8e",
+   "id": "e180524fa6a7e698",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
-   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
-   "embed": "7EEhrmG7HOY",
+   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
+   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
+   "embed": "XFmJHHy7rlY",
    "source": "youtube",
-   "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T13:57:50Z",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-02T15:22:24Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -20575,33 +18282,33 @@
    "embed": "fEB7ND7tk4c",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-01T13:57:46Z",
+   "created": "2026-12-01T15:22:24Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "9175f396969254b9",
+   "id": "eee0c28db76dbb8e",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XQXeT9cPU1k",
-   "thumb": "https://i.ytimg.com/vi/XQXeT9cPU1k/hqdefault.jpg",
-   "embed": "XQXeT9cPU1k",
+   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
+   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
+   "embed": "7EEhrmG7HOY",
    "source": "youtube",
-   "source_label": "YouTube · Stack Future",
-   "created": "2026-11-28T13:57:50Z",
+   "source_label": "YouTube · LMGClips",
+   "created": "2026-12-01T15:22:22Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "5f86d34dbed6a1d0",
+   "id": "719b2c02021c8ad8",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ufvKVWZ_0nw",
-   "thumb": "https://i.ytimg.com/vi/ufvKVWZ_0nw/hqdefault.jpg",
-   "embed": "ufvKVWZ_0nw",
+   "url": "https://www.youtube.com/watch?v=NESB8sRHAWI",
+   "thumb": "https://i.ytimg.com/vi/NESB8sRHAWI/hqdefault.jpg",
+   "embed": "NESB8sRHAWI",
    "source": "youtube",
-   "source_label": "YouTube · Imack Studios",
-   "created": "2026-11-28T13:57:48Z",
+   "source_label": "YouTube · GitTube",
+   "created": "2026-11-26T15:22:39Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -20609,7 +18316,6 @@
  ],
  "press": [
   "9aeba70503db7450",
-  "0699508e249b06ae",
   "c71ef5a5089f4362",
   "b787a145542a8369",
   "1b375850e95c2df3",
@@ -21004,15 +18710,6 @@
    "slug": "holy-interoperability"
   },
   {
-   "name": "Leonida Continued",
-   "repo": "ubiquitarianism/leonida",
-   "stages": {
-    "GTA VI PC Race": 5
-   },
-   "watch": false,
-   "slug": "leonida-continued"
-  },
-  {
    "name": "OpenScarlett",
    "repo": "californiaAlmonds/OpenScarlett",
    "stages": {
@@ -21031,16 +18728,6 @@
    },
    "watch": false,
    "slug": "openscarlett-ce"
-  },
-  {
-   "name": "PercyScarlett",
-   "repo": "rpatty-dev/PercyScarlett",
-   "stages": {
-    "GTA VI PC Race": 5,
-    "PortWatch VI": 1
-   },
-   "watch": false,
-   "slug": "percyscarlett"
   },
   {
    "name": "TuxBox",
@@ -21080,6 +18767,25 @@
     "GTA VI PC Race": 5
    },
    "watch": true,
+   "slug": null
+  },
+  {
+   "name": "Leonida Continued",
+   "repo": "ubiquitarianism/leonida",
+   "stages": {
+    "GTA VI PC Race": 5
+   },
+   "watch": false,
+   "slug": null
+  },
+  {
+   "name": "PercyScarlett",
+   "repo": "rpatty-dev/PercyScarlett",
+   "stages": {
+    "GTA VI PC Race": 5,
+    "PortWatch VI": 1
+   },
+   "watch": false,
    "slug": null
   },
   {
@@ -21551,7 +19257,7 @@
  ],
  "scam": {
   "networks": 7,
-  "copies": 243
+  "copies": 245
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -21560,6 +19266,26 @@
   "exe_leak_source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
  },
  "alerts": [
+  {
+   "code": "binaries",
+   "project": "gta6-boottest",
+   "name": "GTA6-BootTest"
+  },
+  {
+   "code": "binaries",
+   "project": "xbox2windows",
+   "name": "Xbox2Windows"
+  },
+  {
+   "code": "binaries",
+   "project": "openscarlett",
+   "name": "OpenScarlett"
+  },
+  {
+   "code": "binaries",
+   "project": "xvalkyrie",
+   "name": "XValkyrie"
+  },
   {
    "code": "dmca",
    "project": "victory",
@@ -21585,26 +19311,6 @@
    "http": 404
   },
   {
-   "code": "binaries",
-   "project": "percyscarlett",
-   "name": "PercyScarlett"
-  },
-  {
-   "code": "binaries",
-   "project": "gta6-boottest",
-   "name": "GTA6-BootTest"
-  },
-  {
-   "code": "binaries",
-   "project": "xbox2windows",
-   "name": "Xbox2Windows"
-  },
-  {
-   "code": "binaries",
-   "project": "openscarlett",
-   "name": "OpenScarlett"
-  },
-  {
    "code": "missing",
    "project": "g6recomp",
    "name": "G6Recomp",
@@ -21615,22 +19321,6 @@
    "project": "leonida-reforge",
    "name": "Leonida (Reforge)",
    "http": 404
-  },
-  {
-   "code": "binaries",
-   "project": "xvalkyrie",
-   "name": "XValkyrie"
-  },
-  {
-   "code": "clone",
-   "repo": "xcl-dev/xcl",
-   "reasons": [
-    {
-     "code": "similar",
-     "pct": 100,
-     "repo": "ivall/xcl"
-    }
-   ]
   },
   {
    "code": "clone",
@@ -21694,6 +19384,15 @@
   },
   {
    "code": "clone",
+   "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+   "reasons": [
+    {
+     "code": "blocklist"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "ToLIManl/VIctory-Hydra",
    "reasons": [
     {
@@ -21742,25 +19441,10 @@
   },
   {
    "code": "clone",
-   "repo": "WolfyOnClouds/leonida",
+   "repo": "devadobe11-pixel/victory-series-s-profile",
    "reasons": [
     {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "PSNBenchmark/mandy-rtx3050",
-   "reasons": [
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
+     "code": "binaries"
     }
    ]
   },
@@ -21822,10 +19506,6 @@
   },
   {
    "code": "hoax",
-   "item": "9074ff1bc0cc0601"
-  },
-  {
-   "code": "hoax",
    "item": "2bdf90d6e1b6640d"
   },
   {
@@ -21843,6 +19523,10 @@
   {
    "code": "hoax",
    "item": "98b9062e3df612b6"
+  },
+  {
+   "code": "hoax",
+   "item": "8c9c53744e68edfd"
   },
   {
    "code": "gta_notice",
@@ -21871,7 +19555,7 @@
   },
   {
    "code": "dropped",
-   "n": 54
+   "n": 55
   }
  ],
  "trackers": [
@@ -21886,11 +19570,9 @@
     "five-star-recomp": 5,
     "gta6-boottest": 5,
     "xbox2windows": 5,
-    "leonida-continued": 5,
     "leonida-reforge": 5,
     "palmetto": 4,
     "openscarlett-ce": 5,
-    "percyscarlett": 5,
     "openscarlett": 5,
     "tuxbox": 5,
     "holy-interoperability": 5,
@@ -21902,12 +19584,12 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-03T11:34:47.067Z",
+   "updated": "2026-12-03T14:30:43.907Z",
    "phases": {
     "victory": 4,
+    "xcl": 4,
     "tuxbox": 2,
     "xbox2windows": 4,
-    "percyscarlett": 1,
     "five-star-recomp": 4,
     "gta6-boottest": 1,
     "palmetto": 1
@@ -21938,9 +19620,9 @@
  },
  "max_reached": 5,
  "stats": {
-  "dropped_legal": 54,
-  "dropped_spoiler": 13,
-  "http_calls": 498
+  "dropped_legal": 55,
+  "dropped_spoiler": 12,
+  "http_calls": 447
  },
  "phase_changes": [
   {
@@ -22146,10 +19828,22 @@
     "level": 1,
     "partial": true
    }
+  },
+  {
+   "t": "2026-12-03T15:18:13Z",
+   "project": "xcl",
+   "from": {
+    "level": 5,
+    "partial": true
+   },
+   "to": {
+    "level": 6,
+    "partial": true
+   }
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-03T13:16:36Z",
+  "newest": "2026-12-03T14:44:38Z",
   "lag_h": 0.6,
   "stale": false
  }
