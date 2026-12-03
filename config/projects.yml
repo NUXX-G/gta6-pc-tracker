@@ -576,3 +576,290 @@ projects:
       - {es: "Juegos de Xbox One ya jugables.", en: "Xbox One games already playable.", evidence: "https://github.com/sammwyy/xvalkyrie#compatibility"}
     weaknesses:
       - {es: "Sin trabajo publicado sobre GTA VI.", en: "No published GTA VI work.", evidence: "https://vuyp.github.io/gta6-pc-race/"}
+
+  - name: "El1xr"
+    slug: el1xr
+    repo: kylepelham/El1xr
+    language: Python
+    priority: 20
+    phase: {level: 7, partial: true,
+            note_es: "Jugable en mundo abierto: unos 24 fps a 1440p en una sesión de 30 minutos sin cierres ni reinicios del driver (RTX 5090). Un colaborador avanzó en la partida durante 45 minutos.",
+            note_en: "Playable in the open world: about 24 fps at 1440p over a 30-minute session with no crashes or driver resets (RTX 5090). A contributor kept playing for 45 minutes."}
+    goal_es: "Fork de VIctory afinado para rendimiento y estabilidad en sesiones largas de mundo abierto."
+    goal_en: "VIctory fork tuned for speed and stability over long open-world sessions."
+    approach_es: "Parte del código de VIctory y lo afina para rendimiento y estabilidad: más trabajo en hilos propios, más lecturas de disco en paralelo y menos trabajo de CPU por frame."
+    approach_en: "Starts from VIctory's code and tunes it for speed and stability: more work on its own threads, more disk reads in flight and less CPU work per frame."
+    technical_es: "Envía las listas de comandos desde un hilo aparte (de 1,56 a 0,11 ms por frame en el hilo principal), reutiliza bloques de memoria de GPU (2,9 GB de búferes a los 180 s, antes 4,5 GB), comprueba los draws indirectos antes de ejecutarlos y traduce los shaders de volumétricos que antes se rechazaban: 0 pipelines rechazadas. Del lanzamiento al mundo, unos 24,6 s."
+    technical_en: "Submits command lists from a separate thread (1.56 to 0.11 ms per frame on the main thread), reuses GPU memory blocks (2.9 GB of buffers after 180 s, down from 4.5 GB), checks indirect draws before running them and translates the volumetrics shaders that used to be refused: 0 refused pipelines. Launch to world in about 24.6 s."
+    requirements_es: "Windows x64 y GPU Direct3D 12 moderna. Las mejores cifras son de una RTX 5090 con un Ryzen 9 9950X3D."
+    requirements_en: "Windows x64 and a modern Direct3D 12 GPU. The best figures come from an RTX 5090 with a Ryzen 9 9950X3D."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "La medición pública más sólida: 30 minutos de mundo abierto a ~24 fps sin un solo cierre.", en: "The strongest public measurement: 30 minutes of open world at ~24 fps without a single crash.", evidence: "https://github.com/kylepelham/El1xr"}
+      - {es: "Cero pipelines de GPU rechazadas y la iluminación interior sin parpadeos.", en: "Zero refused GPU pipelines and indoor lighting without flicker.", evidence: "https://github.com/kylepelham/El1xr"}
+    weaknesses:
+      - {es: "Las cifras altas son de hardware tope de gama; en una RTX 4070 SUPER la partida iba a ~2 fps.", en: "The high figures come from top-end hardware; on an RTX 4070 SUPER play ran at ~2 fps.", evidence: "https://github.com/kylepelham/El1xr"}
+      - {es: "Aún no llega a 30 fps (~42 ms por frame frente a 33,3).", en: "Not at 30 fps yet (~42 ms per frame against 33.3).", evidence: "https://github.com/kylepelham/El1xr"}
+
+  - name: "Copperframe"
+    slug: copperframe
+    repo: XaviFortes/Copperframe
+    language: Rust
+    priority: 21
+    phase: {level: 7, partial: true,
+            note_es: "28–36 fps de mediana a 1440p en Linux con una Radeon RX 7900 XT, 2,6 veces más que su motor normal bajo Wine en el mismo PC.",
+            note_en: "28–36 fps median at 1440p on Linux with a Radeon RX 7900 XT, 2.6× its regular engine under Wine on the same PC."}
+    goal_es: "Fork de VIctory para GPU AMD RDNA3, con un motor rápido en Linux."
+    goal_en: "VIctory fork for AMD RDNA3 GPUs, with a fast engine on Linux."
+    approach_es: "Fork de VIctory pensado para AMD RDNA3. Su motor más rápido corre en Linux: un driver Vulkan de AMD modificado mapea la memoria gráfica del juego directamente en la GPU, así que no hay que copiarla en cada frame."
+    approach_en: "A VIctory fork aimed at AMD RDNA3. Its fastest engine runs on Linux: a modified AMD Vulkan driver maps the game's graphics memory straight into the GPU, so nothing has to be copied every frame."
+    technical_es: "Dos motores: el de Windows (Direct3D 12) y el de Linux sobre la memoria unificada del driver modificado. Incluye un lanzador que enseña cada paso de carga y un script que lo deja instalado como aplicación. Con perfil Series X a 4K informa de 23,1 fps de mediana y picos de 30,8."
+    technical_en: "Two engines: the Windows one (Direct3D 12) and the Linux one on top of the modified driver's unified memory. It ships a launcher that shows each loading step and a script that installs it as an app. With the Series X profile at 4K it reports 23.1 fps median and 30.8 peak."
+    requirements_es: "Para el motor rápido, Linux con GPU AMD RDNA3 y el driver modificado; en Windows funciona el motor normal, más lento."
+    requirements_en: "For the fast engine, Linux with an AMD RDNA3 GPU and the modified driver; on Windows the regular, slower engine runs."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "La mayor tasa de frames publicada de todos los forks.", en: "The highest frame rate published by any fork.", evidence: "https://github.com/XaviFortes/Copperframe"}
+      - {es: "Ataca el cuello de botella real: las copias de memoria entre CPU y GPU en cada frame.", en: "Goes after the real bottleneck: CPU-GPU memory copies every frame.", evidence: "https://github.com/XaviFortes/Copperframe"}
+    weaknesses:
+      - {es: "Exige instalar Linux y un driver modificado para lograr esas cifras.", en: "Needs a Linux install and a modified driver to reach those figures.", evidence: "https://github.com/XaviFortes/Copperframe"}
+      - {es: "Medido sobre todo en una sola tarjeta (RX 7900 XT).", en: "Measured mostly on a single card (RX 7900 XT).", evidence: "https://github.com/XaviFortes/Copperframe"}
+
+  - name: "foxhound"
+    slug: foxhound
+    repo: readmet3xt-lab/foxhound
+    language: Rust
+    priority: 22
+    phase: {level: 7, partial: true,
+            note_es: "Unos 20 fps de mediana a 1440p con perfil Series X en tarjetas de 12 GB; por debajo de 30 en tarjetas de 6–8 GB.",
+            note_en: "About 20 fps median at 1440p with the Series X profile on 12 GB cards; under 30 on 6–8 GB cards."}
+    goal_es: "Fork de VIctory con lanzador propio y perfiles según la VRAM y la RAM del equipo."
+    goal_en: "VIctory fork with its own launcher and profiles by the machine's VRAM and RAM."
+    approach_es: "Fork de VIctory con lanzador propio, perfiles según la VRAM y la RAM del equipo, y escalado DLSS o FSR con generación de frames opcional."
+    approach_en: "A VIctory fork with its own launcher, profiles by the machine's VRAM and RAM, and DLSS or FSR upscaling with optional frame generation."
+    technical_es: "Tabla de configuraciones recomendadas por tarjeta: perfil Series S (clase 1080p) en tarjetas de 6–8 GB y Series X a 1440p desde 12 GB. Limita a 30 fps, el ritmo propio del juego, y desactiva la generación de frames si no se mantienen 30 fps reales."
+    technical_en: "A table of recommended settings per card: Series S profile (1080p class) on 6–8 GB cards and Series X at 1440p from 12 GB. It caps at 30 fps, the game's own pace, and turns frame generation off unless 30 real fps are held."
+    requirements_es: "Windows x64, driver actual; 12 GB de VRAM y 32 GB de RAM para el perfil Series X. Desarrollado primero en NVIDIA RTX."
+    requirements_en: "Windows x64, a current driver; 12 GB of VRAM and 32 GB of RAM for the Series X profile. Developed on NVIDIA RTX first."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "Uno de los forks más seguidos, con miles de estrellas.", en: "One of the most followed forks, with thousands of stars.", evidence: "https://github.com/readmet3xt-lab/foxhound"}
+      - {es: "Expectativas claras por tipo de tarjeta, sin vender humo.", en: "Clear expectations per type of card, no overselling.", evidence: "https://github.com/readmet3xt-lab/foxhound"}
+    weaknesses:
+      - {es: "No mantiene 30 fps en exteriores con mucha carga.", en: "Does not hold 30 fps in busy outdoor scenes.", evidence: "https://github.com/readmet3xt-lab/foxhound"}
+      - {es: "En portátiles con 8 GB se queda por debajo de 30 fps en cualquier modo.", en: "On 8 GB laptops it stays under 30 fps in every mode.", evidence: "https://github.com/readmet3xt-lab/foxhound"}
+
+  - name: "VIctory-Hydra"
+    slug: victory-hydra
+    repo: ToLIManl/VIctory-Hydra
+    language: Rust
+    priority: 23
+    phase: {level: 7, partial: true,
+            note_es: "Mundo 3D con control del personaje: 15,8–22,2 fps con sus optimizaciones (13,6 de base) y 32–44 mostrados con FSR 3 y generación de frames 2×.",
+            note_en: "3D world with character control: 15.8–22.2 fps with its optimisations (13.6 baseline) and 32–44 shown with FSR 3 and 2× frame generation."}
+    goal_es: "Une en un solo runtime los parches de varios forks de VIctory, con ajuste automático según el equipo."
+    goal_en: "Merges patches from several VIctory forks into one runtime, with automatic tuning for the machine."
+    approach_es: "Reúne en un solo runtime D3D12 parches de varios forks de VIctory y añade un ajuste automático según la GPU, la VRAM, la CPU, la RAM y el tipo de disco."
+    approach_en: "Gathers patches from several VIctory forks into one D3D12 runtime and adds automatic tuning by GPU, VRAM, CPU, RAM and drive type."
+    technical_es: "Caché de flujos descomprimidos de hasta 20 GB en SSD, varios hilos de descompresión, reparto de memoria entre VRAM y RAM con reciclado de ventanas inactivas y devolución a Windows de páginas duplicadas de texturas. Entra al mundo en ~30 s en caliente y en menos de un minuto en frío, incluso con el juego en un disco duro mecánico."
+    technical_en: "A cache of up to 20 GB of decompressed streams on SSD, several decode threads, memory split between VRAM and RAM with idle-window recycling, and duplicated texture pages handed back to Windows. Reaches the world in ~30 s warm and under a minute cold, even with the game on a mechanical hard drive."
+    requirements_es: "Windows x64 y GPU Direct3D 12; el ajuste automático elige la configuración según el equipo."
+    requirements_en: "Windows x64 and a Direct3D 12 GPU; the auto-tune picks settings for the machine."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "Arranque al mundo muy rápido, también desde disco duro.", en: "Very fast boot into the world, from a hard drive too.", evidence: "https://github.com/ToLIManl/VIctory-Hydra"}
+      - {es: "Configuración automática para no tener que tocar decenas de opciones.", en: "Automatic configuration, so nobody has to touch dozens of switches.", evidence: "https://github.com/ToLIManl/VIctory-Hydra"}
+    weaknesses:
+      - {es: "Las cifras más altas incluyen frames generados.", en: "The highest figures include generated frames.", evidence: "https://github.com/ToLIManl/VIctory-Hydra"}
+      - {es: "Mezcla parches de muchos forks: cuesta saber qué aporta cada uno.", en: "Mixes patches from many forks: hard to tell what each one brings.", evidence: "https://github.com/ToLIManl/VIctory-Hydra"}
+
+  - name: "Leonida Continued"
+    slug: leonida-continued
+    repo: ProjectLeonida/mandy
+    language: Python
+    priority: 24
+    phase: {level: 7, partial: true,
+            note_es: "Jugable en mundo abierto con el juego completo: andar, conducir, el móvil, el HUD, el mapa y el menú de pausa. 14–16 fps andando por el centro con una RX 6800; en NVIDIA, más o menos la mitad del frame rate de la consola.",
+            note_en: "Playable in the open world with the full game: walking, driving, the phone, the HUD, the map and the pause menu. 14–16 fps walking downtown on an RX 6800; on NVIDIA, about half the console's frame rate."}
+    goal_es: "Continuación de Leonida para jugar en Windows con tu propia copia, sobre un runtime D3D12 crecido de VIctory."
+    goal_en: "Continuation of Leonida to play on Windows from your own copy, on a D3D12 runtime grown from VIctory."
+    approach_es: "Continuación de un proyecto de recompilación retirado (Leonida). El runtime Direct3D 12 con el que se juega creció a partir de VIctory y sus forks; se compila en tu PC la primera vez."
+    approach_en: "Continues a taken-down recompilation project (Leonida). The Direct3D 12 runtime it plays on grew out of VIctory and its forks; it builds on your PC the first time."
+    technical_es: "Carga partidas guardadas, sonido, mandos de Xbox y PlayStation y teclado y ratón con perfiles de botones propios. Mantiene indexados los rangos de búferes del heap de descriptores para abaratar cada frame. Medido en una RTX 4060 Ti 16 GB y en una RX 6800."
+    technical_en: "Loads saves, has sound, Xbox and PlayStation pads and keyboard and mouse, each with its own button profile. Keeps the descriptor heap's buffer spans indexed to make each frame cheaper. Measured on an RTX 4060 Ti 16 GB and on an RX 6800."
+    requirements_es: "Windows 11 x64, GPU Direct3D 12 y las Build Tools de Visual Studio para compilar el runtime en tu PC."
+    requirements_en: "Windows 11 x64, a Direct3D 12 GPU and the Visual Studio Build Tools to build the runtime on your PC."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "La lista de cosas que funcionan más completa: conducir, móvil, mapa, rueda de armas y mandos.", en: "The most complete list of working features: driving, phone, map, weapon wheel and pads.", evidence: "https://github.com/ProjectLeonida/mandy"}
+      - {es: "Medido tanto en NVIDIA como en AMD.", en: "Measured on both NVIDIA and AMD.", evidence: "https://github.com/ProjectLeonida/mandy"}
+    weaknesses:
+      - {es: "Va a la mitad del frame rate de la consola, más o menos.", en: "Runs at about half the console's frame rate.", evidence: "https://github.com/ProjectLeonida/mandy"}
+
+  - name: "NVIctory"
+    slug: nvictory
+    repo: n-romanovich/NVIctory
+    language: Rust
+    priority: 25
+    phase: {level: 7, partial: true,
+            note_es: "Jugable en el prólogo con control completo: 12,3 fps a 4K nativo en una RTX 5060 Ti (32 mostrados con generación de frames) y sin cuelgues del driver.",
+            note_en: "Playable in the prologue with full control: 12.3 fps at native 4K on an RTX 5060 Ti (32 shown with frame generation) and no driver hangs."}
+    goal_es: "Fork de VIctory hecho para NVIDIA RTX, con todos los pases de iluminación a 4K."
+    goal_en: "VIctory fork built for NVIDIA RTX, with every lighting pass at 4K."
+    approach_es: "Fork de VIctory hecho para NVIDIA RTX: la GPU de la consola trabaja en grupos de 64 hilos y las de NVIDIA en grupos de 32, así que adapta los shaders a ese reparto sin perder pasos de iluminación."
+    approach_en: "A VIctory fork built for NVIDIA RTX: the console GPU works in groups of 64 threads and NVIDIA's in groups of 32, so it adapts the shaders to that split without dropping lighting passes."
+    technical_es: "Ejecuta todos los pases de iluminación global, sombras, piel y posprocesado a la resolución 4K de Series X. Corrige las barras negras de sombras propias de NVIDIA y los parpadeos de caras al cambiar de nivel de detalle; 0 pipelines de cómputo rechazadas."
+    technical_en: "Runs every global-illumination, shadow, skin and post-processing pass at the Series X 4K resolution. Fixes the black shadow bars specific to NVIDIA and face flicker on level-of-detail changes; 0 refused compute pipelines."
+    requirements_es: "Windows x64 y NVIDIA GeForce RTX (de Turing a Blackwell)."
+    requirements_en: "Windows x64 and NVIDIA GeForce RTX (Turing to Blackwell)."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "Imagen completa a 4K, con todos los pases de iluminación activos.", en: "A full picture at 4K, with every lighting pass on.", evidence: "https://github.com/n-romanovich/NVIctory"}
+      - {es: "Sesiones estables sin reinicios del driver.", en: "Stable sessions with no driver resets.", evidence: "https://github.com/n-romanovich/NVIctory"}
+    weaknesses:
+      - {es: "Solo NVIDIA RTX, y probado sobre todo en el prólogo.", en: "NVIDIA RTX only, and tested mostly in the prologue.", evidence: "https://github.com/n-romanovich/NVIctory"}
+      - {es: "12 fps reales a 4K: la cifra de 32 incluye frames generados.", en: "12 real fps at 4K: the 32 figure includes generated frames.", evidence: "https://github.com/n-romanovich/NVIctory"}
+
+  - name: "LucVIa"
+    slug: lucvia
+    repo: Lkxex/LucVIa
+    language: Rust
+    priority: 26
+    phase: {level: 7, partial: true,
+            note_es: "10–15 fps en partes del prólogo con una RX 6600 (25–30 mostrados con FSR 3.1 y generación de frames 2×). Datos del propio proyecto, sin verificar.",
+            note_en: "10–15 fps in parts of the prologue on an RX 6600 (25–30 shown with FSR 3.1 and 2× frame generation). The project's own figures, not verified."}
+    goal_es: "Fork de VIctory para AMD RDNA2 de gama media (RX 6600) y equipos de 16 GB de RAM."
+    goal_en: "VIctory fork for mid-range AMD RDNA2 (RX 6600) and 16 GB RAM machines."
+    approach_es: "Fork de VIctory ajustado a AMD RDNA2 de gama media (RX 6600, 8 GB) y equipos de 16 GB de RAM, sobre una versión reescrita del núcleo de VIctory."
+    approach_en: "A VIctory fork tuned for mid-range AMD RDNA2 (RX 6600, 8 GB) and 16 GB RAM machines, on a rewritten version of VIctory's core."
+    technical_es: "Evita copias de vuelta innecesarias de memoria de escritura combinada, mueve páginas físicas a archivos temporales dispersos para no agotar la memoria comprometida de Windows, reparte la actualización de texturas en 4 frames y usa bloques de 16 MiB en tarjetas de hasta 12 GB para no fragmentar la VRAM."
+    technical_en: "Skips needless copy-backs of write-combined memory, moves physical pages into sparse temp files so Windows commit is not exhausted, spreads texture refresh over 4 frames and uses 16 MiB blocks on cards up to 12 GB to avoid VRAM fragmentation."
+    requirements_es: "Windows 11, GPU AMD RDNA2 (probado en RX 6600 8 GB), Ryzen 5 5600 y 16 GB de RAM."
+    requirements_en: "Windows 11, AMD RDNA2 GPU (tested on an RX 6600 8 GB), Ryzen 5 5600 and 16 GB of RAM."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "Uno de los pocos centrados en equipos modestos de AMD.", en: "One of the few focused on modest AMD machines.", evidence: "https://github.com/Lkxex/LucVIa"}
+    weaknesses:
+      - {es: "Tirones en los cambios de escena y texturas que tardan en cargar.", en: "Stalls on scene transitions and textures that load late.", evidence: "https://github.com/Lkxex/LucVIa"}
+      - {es: "Rendimiento sostenido en todo el prólogo sin verificar.", en: "Sustained performance across the whole prologue not verified.", evidence: "https://github.com/Lkxex/LucVIa"}
+
+  - name: "victory-low-end"
+    slug: victory-low-end
+    repo: caiocpl/victory-low-end
+    language: Rust
+    priority: 27
+    phase: {level: 7, partial: true,
+            note_es: "Mundo abierto a 720p en un i7-4790 de 2014 con una RX 7600 de 8 GB: 'jugable a duras penas, no fluido', según el propio proyecto.",
+            note_en: "Open world at 720p on a 2014 i7-4790 with an 8 GB RX 7600: 'playable-ish, not smooth', in the project's own words."}
+    goal_es: "Fork de VIctory pensado para PC viejos: CPU de 4 núcleos, tarjeta de 8 GB y Windows 10."
+    goal_en: "VIctory fork aimed at old PCs: 4-core CPU, 8 GB card and Windows 10."
+    approach_es: "Fork pensado para PC viejos (CPU de 4 núcleos, tarjeta de 8 GB, Windows 10), construido sobre otro fork de VIctory que también fue retirado."
+    approach_en: "A fork for old PCs (4-core CPU, 8 GB card, Windows 10), built on another VIctory fork that was also taken down."
+    technical_es: "Reutiliza y recorta las copias de memoria hacia la tarjeta para no pasarse del presupuesto de VRAM tras unos minutos, ajusta la prioridad de los hilos del juego para que no se coman la CPU y añade un contador de fps que distingue los frames generados."
+    technical_en: "Reuses and trims memory copies to the card so it stays within the VRAM budget after a few minutes, adjusts the game threads' priority so they do not starve the CPU, and adds an fps counter that tells generated frames apart."
+    requirements_es: "Windows 10/11 x64, CPU de 4 núcleos/8 hilos, GPU de 8 GB y 32 GB de RAM."
+    requirements_en: "Windows 10/11 x64, 4-core/8-thread CPU, 8 GB GPU and 32 GB of RAM."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "Demuestra que se mueve en un equipo de hace más de diez años.", en: "Shows it can run on a machine more than ten years old.", evidence: "https://github.com/caiocpl/victory-low-end"}
+    weaknesses:
+      - {es: "El driver se reinició dos veces en unas dos horas de juego.", en: "The driver reset twice in about two hours of play.", evidence: "https://github.com/caiocpl/victory-low-end"}
+
+  - name: "ArcLab"
+    slug: arclab
+    repo: TeoAra/ArcLab
+    language: Rust
+    priority: 28
+    phase: {level: 7, partial: true,
+            note_es: "Llega a la partida en una Intel Arc B580: 8,2 fps en exteriores y 15,2 en una escena ligera, con caídas a 3,5 en zonas densas.",
+            note_en: "Reaches gameplay on an Intel Arc B580: 8.2 fps outdoors and 15.2 in a lighter scene, dipping to 3.5 in dense areas."}
+    goal_es: "Lanzador del backend Vulkan de VIctory hecho en una Intel Arc, más un runtime propio en Rust."
+    goal_en: "Launcher for VIctory's Vulkan backend built on an Intel Arc, plus its own Rust runtime."
+    approach_es: "Lanzador para el backend Vulkan de VIctory, desarrollado en una Intel Arc, más un runtime propio en Rust, independiente, que aún está empezando."
+    approach_en: "A launcher for VIctory's Vulkan backend, developed on an Intel Arc, plus an independent Rust runtime of its own that is still early."
+    technical_es: "Precompila las pipelines que el juego pidió en partidas anteriores (el historial pasó de 41 a 1.640 configuraciones) y guarda registros de traducción de shaders, pipelines y lecturas de DirectStorage."
+    technical_en: "Precompiles the pipelines the game requested in earlier sessions (the history grew from 41 to 1,640 configurations) and keeps logs of shader translation, pipelines and DirectStorage reads."
+    requirements_es: "Windows 11; probado en una Intel Arc B580 de 12 GB con 32 GB de RAM."
+    requirements_en: "Windows 11; tested on a 12 GB Intel Arc B580 with 32 GB of RAM."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "El único con datos en una GPU Intel Arc.", en: "The only one with data on an Intel Arc GPU.", evidence: "https://github.com/TeoAra/ArcLab"}
+    weaknesses:
+      - {es: "Faltan superficies, hay artefactos triangulares y la carga de texturas va lenta.", en: "Missing surfaces, triangle artifacts and slow texture streaming.", evidence: "https://github.com/TeoAra/ArcLab"}
+
+  - name: "PercyScarlett"
+    slug: percyscarlett
+    repo: rpatty-dev/PercyScarlett
+    language: Rust
+    priority: 29
+    phase: {level: 6, partial: false,
+            note_es: "Llega a la escena inicial de la prisión, iluminada y con texturas, con perfil Series S en una tarjeta de 8 GB (2–3 fps en una RTX 2060 SUPER).",
+            note_en: "Reaches the opening prison scene, lit and textured, with the Series S profile on an 8 GB card (2–3 fps on an RTX 2060 SUPER)."}
+    goal_es: "Runtime basado en VIctory y otros forks, centrado en tarjetas de 8 GB."
+    goal_en: "Runtime based on VIctory and other forks, focused on 8 GB cards."
+    approach_es: "Runtime basado en VIctory y en otros dos forks retirados, con el foco en tarjetas de 8 GB."
+    approach_en: "A runtime based on VIctory and two other taken-down forks, focused on 8 GB cards."
+    technical_es: "Runtime de Xbox Series, traductor de shaders RDNA2 y capa D3D12 heredados de esas bases, con ajustes para el perfil Series S."
+    technical_en: "Xbox Series runtime, RDNA2 shader translator and D3D12 layer inherited from those bases, with tweaks for the Series S profile."
+    requirements_es: "Windows x64 y GPU Direct3D 12 de 8 GB."
+    requirements_en: "Windows x64 and an 8 GB Direct3D 12 GPU."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "Imagen iluminada y con texturas en una tarjeta de gama media antigua.", en: "A lit, textured picture on an older mid-range card.", evidence: "https://github.com/rpatty-dev/PercyScarlett"}
+    weaknesses:
+      - {es: "2–3 fps: lejos de ser jugable.", en: "2–3 fps: far from playable.", evidence: "https://github.com/rpatty-dev/PercyScarlett"}
+
+  - name: "sixseven"
+    slug: sixseven
+    repo: fabionfsc/sixseven
+    language: Rust
+    priority: 30
+    phase: {level: 5, partial: true,
+            note_es: "No publica mediciones propias. Se centra en la memoria y la estabilidad sobre la base de VIctory, con versiones publicadas y diagnóstico de tiempos de frame y memoria.",
+            note_en: "Publishes no measurements of its own. Focuses on memory and stability on top of VIctory, with published releases and frame-time and memory diagnostics."}
+    goal_es: "Fork de VIctory centrado en el consumo de memoria y la estabilidad."
+    goal_en: "VIctory fork focused on memory use and stability."
+    approach_es: "Fork de VIctory centrado en arreglar el consumo de RAM y VRAM y en la estabilidad."
+    approach_en: "A VIctory fork focused on fixing RAM and VRAM use and on stability."
+    technical_es: "Lanzador con perfiles por clase de resolución y un informe de rendimiento con media de fps y mínimos del 1 % y del 0,1 %, que también lee los registros de memoria."
+    technical_en: "A launcher with profiles by resolution class and a performance report with average fps and 1% and 0.1% lows, which also reads the memory logs."
+    requirements_es: "Windows 11 x64, GPU Direct3D 12 con shader model 6.6, CPU x86-64-v3, SSD y archivo de paginación activado."
+    requirements_en: "Windows 11 x64, Direct3D 12 GPU with shader model 6.6, x86-64-v3 CPU, an SSD and the page file enabled."
+    kind: layer
+    based_on: [victory]
+    strengths:
+      - {es: "Buenas herramientas para medir tirones y presión de memoria.", en: "Good tools to measure stutter and memory pressure.", evidence: "https://github.com/fabionfsc/sixseven"}
+    weaknesses:
+      - {es: "Sin cifras públicas de hasta dónde llega: la fase es una estimación nuestra a partir de su base.", en: "No public figures on how far it gets: the phase is our estimate from its base.", evidence: "https://github.com/fabionfsc/sixseven"}
+
+  - name: "leonida-ce"
+    slug: leonida-ce
+    repo: IAmNotSiob/leonida-ce
+    language: Python
+    priority: 31
+    phase: {level: 4, partial: false,
+            note_es: "Muestra la interfaz del juego, pasa la configuración del primer arranque y acepta los términos legales; todavía no es jugable.",
+            note_en: "Shows the game's own UI, gets through first-boot setup and accepts the legal terms; not playable yet."}
+    goal_es: "Continuación del Leonida original por recompilación estática para PC con Vulkan."
+    goal_en: "Continuation of the original Leonida through static recompilation for PC with Vulkan."
+    approach_es: "Recompilación estática: el código x86-64 del juego se recompila para PC y los programas de GPU se traducen a SPIR-V para Vulkan. Continúa el Leonida original, que pasó a privado y después fue retirado."
+    approach_en: "Static recompilation: the game's x86-64 code is recompiled for PC and its GPU programs are translated to SPIR-V for Vulkan. Continues the original Leonida, which went private and was later taken down."
+    technical_es: "Pasa las pantallas de primer arranque (navegación, tamaño de texto, subtítulos, brillo, avisos legales) con un mando simulado por script; el trabajo más nuevo está en una rama aparte."
+    technical_en: "Gets through the first-boot screens (navigation, text size, subtitles, brightness, legal notices) with a scripted virtual pad; the newest work lives on a separate branch."
+    requirements_es: "Windows x64 con GPU Vulkan; se compila en tu PC."
+    requirements_en: "Windows x64 with a Vulkan GPU; builds on your PC."
+    kind: recomp
+    strengths:
+      - {es: "Uno de los pocos que siguen la vía de la recompilación estática en vez de una capa de compatibilidad.", en: "One of the few following static recompilation rather than a compatibility layer.", evidence: "https://github.com/IAmNotSiob/leonida-ce"}
+    weaknesses:
+      - {es: "Muy por detrás de los forks de VIctory: aún no entra en la partida.", en: "Well behind the VIctory forks: it does not get into the game yet.", evidence: "https://github.com/IAmNotSiob/leonida-ce"}

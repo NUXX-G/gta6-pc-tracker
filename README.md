@@ -19,7 +19,7 @@ Una web estática que responde, cada hora, a: *¿Se puede jugar GTA 6 en PC? ¿Q
 - Actualización **cada hora**, 100 % gratuita: solo GitHub Actions + GitHub Pages. Sin servidores, sin claves, sin IA en ejecución.
 - Ficha profunda por proyecto con lo que pinta bien y lo que pinta mal, **cada punto con su evidencia enlazada**.
 - Credibilidad por fuente, detección de clones y malware, compatibilidad de GPU y **cero spoilers**.
-- **Proyectos** seguidos con código público, más forks que se muestran en el ranking como proyectos anónimos (`config/forks.yml`). Los repos que dejan de estar disponibles pasan a una lista aparte, **Retirados**, con su último estado conocido.
+- **Proyectos** seguidos con código público. Los repos que dejan de estar disponibles pasan a una lista aparte, **Retirados**, con su último estado conocido.
 - Las builds privadas que nadie puede reproducir no entran. Los proyectos se descubren también a partir de otros trackers (GTA VI PC Race y PortWatch VI), y cada uno tiene su artículo, su enlace al repo y la etapa que le da cada tracker.
 - **Galería de progreso**: solo capturas y vídeos de GTA VI funcionando en PC (arranque, menús, partida). Fuentes: capturas que los desarrolladores adjuntan en sus PRs/issues, READMEs, trackers, YouTube, Mastodon, Lemmy y Reddit, etiquetadas por origen y credibilidad. El filtro es estricto (`config/settings.yml → media`): el propio título o pie debe nombrar GTA VI, hablar de PC/ports y describir el juego en marcha; se descartan otros juegos (Minecraft, demos…), opinión/noticias/especulación, música, guías, informes de errores y cualquier cosa que no pase el filtro legal. Nada externo se carga hasta que el visitante pulsa.
 - **Prensa**: titulares de medios en ES/EN, **marcados como de terceros**: cada uno lleva el nombre del medio, la etiqueta "De terceros", la nota "Titular original de …, tal como lo publicó. No es nuestro ni lo hemos verificado" y el aviso de spoilers. Pasan los filtros legal, de spoilers y de exclusión. Más una selección propia con títulos neutros.
@@ -92,7 +92,7 @@ Truly bilingual ES/EN, hourly updates, a deep sheet and article per project (19 
 ### How it works
 See the Spanish section above for the pipeline: collect → legal & spoiler filters → credibility & clone detection → analysis → template-based ES/EN texts → static build. Offline mode: `python scripts/run_all.py --offline`.
 
-The workflow has four schedule slots per hour (minutes `7`, `22`, `37` and `52`). GitHub's scheduler drops many runs, so the extra slots are backups: a *Freshness guard* step skips any slot when the data is under 40 minutes old. Repos that are no longer available move to a separate **Taken down** list with their last known state; anonymous forks from `config/forks.yml` are ranked like any other project.
+The workflow has four schedule slots per hour (minutes `7`, `22`, `37` and `52`). GitHub's scheduler drops many runs, so the extra slots are backups: a *Freshness guard* step skips any slot when the data is under 40 minutes old. Repos that are no longer available move to a separate **Taken down** list with their last known state.
 
 ### Credibility and scoring
 - 🟢 Confirmed: the project's own README/commit/release, its developer, or a tracker reproduction.

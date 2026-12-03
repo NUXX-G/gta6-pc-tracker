@@ -422,10 +422,12 @@ def test_flagged_clone_is_never_linked(site):
     assert "github.com/shady/GTA6-PC-Port" not in text
 
 
-def test_hoax_is_struck_and_never_linked(site):
+def test_no_hoax_once_a_tracked_project_is_near_playable(site):
+    # Tracked projects are at phase 7 (partial), so false_if_max_phase_below (6) turns the impossible-claim rules off:
+    # the "fully playable at 60 fps" post is a normal thread, not a struck hoax.
     text = (site / "en" / "index.html").read_text(encoding="utf-8")
-    assert 'class="strike"' in text
-    assert "comments/a5" not in text
+    assert 'class="strike"' not in text
+    assert "comments/a5" in text
 
 
 def test_third_party_titles_are_not_shown(site):
