@@ -20826,5 +20826,216 @@
  ],
  "1e712d4559002a6b2735044c8eb75687676a1c69": [
   "other"
+ ],
+ "ca028920ec163b0a175635f2a9277ccb67e32197": [
+  "gpu",
+  "shaders",
+  "loader",
+  "perf"
+ ],
+ "870b5b58a107152c480ce93ec9ae82a9192386b4": [
+  "gpu",
+  "loader"
+ ],
+ "b4a2c15e31719d093c4764f4911a36b2d762b587": [
+  "gpu",
+  "loader",
+  "perf"
+ ],
+ "66bcdb19f57f738e84ce466f9e82c850c9805ce4": [
+  "shaders"
+ ],
+ "8efccca2f331ef887c3b7f16dcbf20f7444395bf": [
+  "loader"
+ ],
+ "752ba0d32df1c3c8300791365ccbcfc1aa8369f6": [
+  "perf",
+  "docs"
+ ],
+ "e011e58e7b7437257d262ab9843ab370e6f8f87d": [
+  "gpu",
+  "perf"
+ ],
+ "0f8beb7d665d0e975a2e3298b8c2eacc36c53c27": [
+  "gpu",
+  "shaders",
+  "perf"
+ ],
+ "38f9ad951ddb864ad5ea2c845e546f861d6f97cb": [
+  "gpu",
+  "perf"
+ ],
+ "05dc153701bbdee91b7d1fb54615b514ca5e99ad": [
+  "gpu",
+  "perf"
+ ],
+ "e685282aae2b772bcd50a9842b570b094681d801": [
+  "other"
+ ],
+ "21dad143e80bbb163ae01b3374f0d0cc4950812a": [
+  "gpu",
+  "perf"
+ ],
+ "2f1321b268cc2f6aac724d8c4d89d4370c0a0a69": [
+  "gpu",
+  "perf"
+ ],
+ "6e8c78351832a429cb4fa46b53d052615d72f639": [
+  "other"
+ ],
+ "49e469910dd2ad323e26b1c70f963a825b60bba8": [
+  "perf"
+ ],
+ "0878917851957e49bf8087ff3b25f5b2b2b87a45": [
+  "gpu",
+  "vendor",
+  "docs"
+ ],
+ "c89881b5fd0c2e0aed02898cae83e09584576c59": [
+  "audio"
+ ],
+ "458d322ec526673ef578219bdf09d8b3887ee051": [
+  "gpu"
+ ],
+ "2fea229ed4a6d698c2130999d38d13da4c923456": [
+  "gpu"
+ ],
+ "946f923c0715011e46cb491ff5e172786acfc88b": [
+  "gpu",
+  "vendor"
+ ],
+ "fbb9f6763f56a154f91fb909b8fe6c610b5b2112": [
+  "other"
+ ],
+ "f31d6cbd8fc6498da8d483c84aa5186c6223cdc5": [
+  "gpu",
+  "perf"
+ ],
+ "1c8789e239fdaadb0f149b71b19b033979deeb28": [
+  "gpu",
+  "shaders",
+  "vendor"
+ ],
+ "8d14e8a3d501fbb82b7b73f2d56038f6149abdd6": [
+  "gpu",
+  "shaders",
+  "loader",
+  "perf",
+  "vendor"
+ ],
+ "8db5cd152abb3e155cd904eda48405cfce9231a4": [
+  "docs"
+ ],
+ "4d2427d487e01eec6ccfd7834bd8c67a0b5ee4b0": [
+  "gpu"
+ ],
+ "9f1a90bd0f62e9fffacc7efa8b51eb3f25c8fdf1": [
+  "gpu"
+ ],
+ "1997c24b3223e77f0b64c664d7e295ea3044df31": [
+  "gpu",
+  "loader"
+ ],
+ "13e6cdcbcab5c48e79688a6e65f3b40164d63d09": [
+  "gpu",
+  "perf"
+ ],
+ "dd2189da144e119bf6a72dc7278bf1eeff121024": [
+  "gpu",
+  "loader",
+  "perf",
+  "docs"
+ ],
+ "a0ea5e7e8659f79adec556711e49ef865dee5722": [
+  "docs"
+ ],
+ "cebb737089ca433f364bd5a15959a3caef7b199a": [
+  "docs"
+ ],
+ "7ed4f1d4d08b9e865864e524d4868ae10ce99685": [
+  "gpu"
+ ],
+ "6a2a05b96f50c61f963ff308231b365b31b6eff0": [
+  "gpu"
+ ],
+ "8bc853a5ad90b469fd59fd390d702aadf1a001a3": [
+  "gpu",
+  "loader"
+ ],
+ "b7c281bd267ecb438e7321f7b834ad590b21a38b": [
+  "gpu"
+ ],
+ "91c1c503efe43033d7d678c7bffe2609b18cb92b": [
+  "gpu"
+ ],
+ "7e6bcb9a571924accef2608413f9301cf619b21f": [
+  "gpu"
+ ],
+ "dd9fbc5850f5a1881d60bb907bede639200f06ed": [
+  "docs"
+ ],
+ "eec5464026a42b4beb828a25dbe49c09c6d08111": [
+  "docs"
+ ],
+ "57e85c1e1115dc3c213099f4cce9095e41d22a5f": [
+  "gpu"
+ ],
+ "fe3dca403c10717d10c39a08f5ab3bc3d4e4c0f1": [
+  "gpu"
+ ],
+ "f536fb988745016464ea0b111016c84bc1ae53a5": [
+  "gpu"
+ ],
+ "efe9da1a5bdb2aabb097d4d40704bf5aeaf8d301": [
+  "gpu"
+ ],
+ "2ce1e068f09d8d61ab872ba37fc53d599ab96a6e": [
+  "docs"
+ ],
+ "761ace69b0d48a787354be34949b512d993b288d": [
+  "docs"
+ ],
+ "d6be73d6ac49faf3e35a8bafe4788647bf9fbb13": [
+  "gpu"
+ ],
+ "1f9187be0bf62f30667c268cf017e120730b3764": [
+  "gpu",
+  "perf"
+ ],
+ "cf15052a2d298d89d22475099b0137031042c732": [
+  "gpu"
+ ],
+ "8a73f1a932b43e0166187201f01fa591523bb436": [
+  "perf"
+ ],
+ "abf8313207efe60c33f8e13bc6563a3eca788a3f": [
+  "other"
+ ],
+ "cedc26d6d69301e52f280200d9b2b5e6b73ab6db": [
+  "other"
+ ],
+ "515f82c7ef90251ddba1e9bc884bd41dee822b05": [
+  "other"
+ ],
+ "c53a9ac4bc979886a8852b2b386b9f497f284535": [
+  "other"
+ ],
+ "7aad4183b04ae50bf1c2a0acaa688f5bc005dabf": [
+  "other"
+ ],
+ "fcbbf43318d7bc9180f9be9d3323358d3e0bc26c": [
+  "gpu",
+  "loader",
+  "perf"
+ ],
+ "8b89117743868cdc4a9a2141b41193a67d8665d6": [
+  "gpu"
+ ],
+ "1397c6a28f72c6219ba1c946da969631a9a97d68": [
+  "gpu",
+  "perf"
+ ],
+ "8dbb6370debb4cc034596851804fe2e604cea8ee": [
+  "loader"
  ]
 }
