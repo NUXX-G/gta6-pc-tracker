@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:44:46Z",
+ "generated": "2026-12-04T08:49:34Z",
  "offline": false,
  "projects": [
   {
@@ -1681,7 +1681,7 @@
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 1842,
+    "commits_7d": 1841,
     "commits_sampled": 200,
     "prs_open": 70,
     "prs_merged_24h": 0,
@@ -1784,13 +1784,13 @@
     "vendor": 4
    },
    "commits_24h": 0,
-   "commits_7d": 1842,
+   "commits_7d": 1841,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 307.0,
+     "avg": 306.8,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -1857,7 +1857,7 @@
     "full_name": "readmet3xt-lab/foxhound",
     "stars": 3433,
     "forks": 521,
-    "open_issues": 381,
+    "open_issues": 386,
     "language": "Rust",
     "license": "GPL-3.0",
     "pushed_at": "2026-12-03T14:23:00Z",
@@ -3773,7 +3773,7 @@
     "commits_24h": 8,
     "commits_7d": 595,
     "commits_sampled": 200,
-    "prs_open": 62,
+    "prs_open": 66,
     "prs_merged_24h": 1,
     "problem_issues": [
      {
@@ -10114,7 +10114,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 203,
+     "h": 204,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -12061,7 +12061,7 @@
     },
     {
      "code": "stale",
-     "h": 143,
+     "h": 144,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -13366,7 +13366,7 @@
     },
     {
      "code": "stale",
-     "h": 134,
+     "h": 135,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -15549,7 +15549,7 @@
    "embed": "ev13Yydd18Q",
    "source": "youtube",
    "source_label": "YouTube · Blade YT",
-   "created": "2026-12-04T06:48:45Z",
+   "created": "2026-12-04T06:53:17Z",
    "credibility": "unverified"
   },
   {
@@ -15777,17 +15777,6 @@
    "completeness": "partial",
    "post_id": "1ycbtqr",
    "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "366896ef46a5331a",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=vtL7E8TFR-A",
-   "thumb": "https://i.ytimg.com/vi/vtL7E8TFR-A/hqdefault.jpg",
-   "embed": "vtL7E8TFR-A",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-04T01:48:45Z",
    "credibility": "unverified"
   },
   {
@@ -16038,7 +16027,7 @@
    "created": "2026-12-03T21:59:27Z",
    "kind": "discussion",
    "project": null,
-   "score": 887,
+   "score": 889,
    "comments": 1,
    "lang": null,
    "by_owner": false,
@@ -16063,6 +16052,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "407184490a0167d4",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JDRBi6Aa9T0",
+   "thumb": "https://i.ytimg.com/vi/JDRBi6Aa9T0/hqdefault.jpg",
+   "embed": "JDRBi6Aa9T0",
+   "source": "youtube",
+   "source_label": "YouTube · KyoKat",
+   "created": "2026-12-03T20:53:17Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "1586201eca56e365",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -16076,17 +16076,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "407184490a0167d4",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=JDRBi6Aa9T0",
-   "thumb": "https://i.ytimg.com/vi/JDRBi6Aa9T0/hqdefault.jpg",
-   "embed": "JDRBi6Aa9T0",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-03T20:48:45Z",
    "credibility": "unverified"
   },
   {
@@ -16135,6 +16124,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "9d113f70fcd2d970",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xEeB8Uc8_VQ",
+   "thumb": "https://i.ytimg.com/vi/xEeB8Uc8_VQ/hqdefault.jpg",
+   "embed": "xEeB8Uc8_VQ",
+   "source": "youtube",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-03T17:53:19Z",
    "credibility": "unverified"
   },
   {
@@ -16374,14 +16374,25 @@
    "headline": "Take-Two ha declarado la guerra a las versiones no oficiales de GTA 6: hasta 11 avisos de eliminación antes de su llegada a PC"
   },
   {
-   "id": "846f109e00292fdb",
+   "id": "ba54353a459b6190",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
-   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
-   "embed": "gjcfbzc7_ak",
+   "url": "https://www.youtube.com/watch?v=xrELM1v867c",
+   "thumb": "https://i.ytimg.com/vi/xrELM1v867c/hqdefault.jpg",
+   "embed": "xrELM1v867c",
    "source": "youtube",
-   "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-03T08:48:47Z",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-12-03T08:53:23Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "e180524fa6a7e698",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
+   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
+   "embed": "XFmJHHy7rlY",
+   "source": "youtube",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-03T08:53:19Z",
    "credibility": "unverified"
   },
   {
@@ -16392,18 +16403,7 @@
    "embed": "1QiiZoe-Vgo",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-03T08:48:38Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "ba54353a459b6190",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=xrELM1v867c",
-   "thumb": "https://i.ytimg.com/vi/xrELM1v867c/hqdefault.jpg",
-   "embed": "xrELM1v867c",
-   "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-03T08:48:37Z",
+   "created": "2026-12-03T08:53:19Z",
    "credibility": "unverified"
   },
   {
@@ -16836,7 +16836,7 @@
    "embed": "7EEhrmG7HOY",
    "source": "youtube",
    "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T08:48:49Z",
+   "created": "2026-12-01T08:53:23Z",
    "credibility": "unverified"
   },
   {
@@ -16955,17 +16955,6 @@
    "headline": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever"
   },
   {
-   "id": "d4823019868b2427",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3MS0hqvAlgI",
-   "thumb": "https://i.ytimg.com/vi/3MS0hqvAlgI/hqdefault.jpg",
-   "embed": "3MS0hqvAlgI",
-   "source": "youtube",
-   "source_label": "YouTube · Cutter Gamer",
-   "created": "2026-11-30T08:48:45Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "7db364a74439d9ea",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=aLuWP_O8LuE",
@@ -16973,18 +16962,7 @@
    "embed": "aLuWP_O8LuE",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-11-30T08:48:37Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "7571125d5b61a678",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=WERhn0Szm9o",
-   "thumb": "https://i.ytimg.com/vi/WERhn0Szm9o/hqdefault.jpg",
-   "embed": "WERhn0Szm9o",
-   "source": "youtube",
-   "source_label": "YouTube · ANGEL4EVA",
-   "created": "2026-11-30T08:48:31Z",
+   "created": "2026-11-30T08:53:23Z",
    "credibility": "unverified"
   },
   {
@@ -17034,28 +17012,6 @@
    "by_owner": false,
    "thumb": "https://lemmy.world/pictrs/image/2f00d051-0569-4a42-b914-e03016639a3e.jpeg",
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "548608f764774339",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=VLhnTv59Xhk",
-   "thumb": "https://i.ytimg.com/vi/VLhnTv59Xhk/hqdefault.jpg",
-   "embed": "VLhnTv59Xhk",
-   "source": "youtube",
-   "source_label": "YouTube · Jokamutta",
-   "created": "2026-11-29T08:48:47Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "124de4078f393862",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=L_4BJfus8WY",
-   "thumb": "https://i.ytimg.com/vi/L_4BJfus8WY/hqdefault.jpg",
-   "embed": "L_4BJfus8WY",
-   "source": "youtube",
-   "source_label": "YouTube · Cutter Gamer",
-   "created": "2026-11-28T08:48:45Z",
    "credibility": "unverified"
   },
   {
@@ -17178,135 +17134,135 @@
  "events": [
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/Lkxex/LucVIa#readme",
    "project": "lucvia",
    "source": "github",
    "credibility": "confirmed",
-   "id": "lucvia-readme-2026-12-04T08:44:46Z"
+   "id": "lucvia-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/fabionfsc/sixseven#readme",
    "project": "sixseven",
    "source": "github",
    "credibility": "confirmed",
-   "id": "sixseven-readme-2026-12-04T08:44:46Z"
+   "id": "sixseven-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/XaviFortes/Copperframe#readme",
    "project": "copperframe",
    "source": "github",
    "credibility": "confirmed",
-   "id": "copperframe-readme-2026-12-04T08:44:46Z"
+   "id": "copperframe-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "status_change",
    "status": "dmca",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/XaviFortes/Copperframe",
    "project": "copperframe",
    "source": "github",
    "credibility": "confirmed",
-   "id": "copperframe-status_change-2026-12-04T08:44:46Z"
+   "id": "copperframe-status_change-2026-12-04T08:49:34Z"
   },
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/ProjectLeonida/mandy#readme",
    "project": "leonida-continued",
    "source": "github",
    "credibility": "confirmed",
-   "id": "leonida-continued-readme-2026-12-04T08:44:46Z"
+   "id": "leonida-continued-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "status_change",
    "status": "dmca",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/ProjectLeonida/mandy",
    "project": "leonida-continued",
    "source": "github",
    "credibility": "confirmed",
-   "id": "leonida-continued-status_change-2026-12-04T08:44:46Z"
+   "id": "leonida-continued-status_change-2026-12-04T08:49:34Z"
   },
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/xcl-dev/xcl#readme",
    "project": "xcl",
    "source": "github",
    "credibility": "confirmed",
-   "id": "xcl-readme-2026-12-04T08:44:46Z"
+   "id": "xcl-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "status_change",
    "status": "dmca",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/xcl-dev/xcl",
    "project": "xcl",
    "source": "github",
    "credibility": "confirmed",
-   "id": "xcl-status_change-2026-12-04T08:44:46Z"
+   "id": "xcl-status_change-2026-12-04T08:49:34Z"
   },
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/R0Y00/Xbox2Windows#readme",
    "project": "xbox2windows",
    "source": "github",
    "credibility": "confirmed",
-   "id": "xbox2windows-readme-2026-12-04T08:44:46Z"
+   "id": "xbox2windows-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "status_change",
    "status": "dmca",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/R0Y00/Xbox2Windows",
    "project": "xbox2windows",
    "source": "github",
    "credibility": "confirmed",
-   "id": "xbox2windows-status_change-2026-12-04T08:44:46Z"
+   "id": "xbox2windows-status_change-2026-12-04T08:49:34Z"
   },
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/californiaAlmonds/OpenScarlett#readme",
    "project": "openscarlett",
    "source": "github",
    "credibility": "confirmed",
-   "id": "openscarlett-readme-2026-12-04T08:44:46Z"
+   "id": "openscarlett-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "status_change",
    "status": "dmca",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/californiaAlmonds/OpenScarlett",
    "project": "openscarlett",
    "source": "github",
    "credibility": "confirmed",
-   "id": "openscarlett-status_change-2026-12-04T08:44:46Z"
+   "id": "openscarlett-status_change-2026-12-04T08:49:34Z"
   },
   {
    "kind": "readme",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/brcly/TuxBox#readme",
    "project": "tuxbox",
    "source": "github",
    "credibility": "confirmed",
-   "id": "tuxbox-readme-2026-12-04T08:44:46Z"
+   "id": "tuxbox-readme-2026-12-04T08:49:34Z"
   },
   {
    "kind": "status_change",
    "status": "dmca",
-   "created": "2026-12-04T08:44:46Z",
+   "created": "2026-12-04T08:49:34Z",
    "url": "https://github.com/brcly/TuxBox",
    "project": "tuxbox",
    "source": "github",
    "credibility": "confirmed",
-   "id": "tuxbox-status_change-2026-12-04T08:44:46Z"
+   "id": "tuxbox-status_change-2026-12-04T08:49:34Z"
   },
   {
    "kind": "commits",
@@ -20189,18 +20145,13 @@
  ],
  "media": [
   "373513487128d6b1",
-  "366896ef46a5331a",
   "407184490a0167d4",
-  "846f109e00292fdb",
-  "fd91a9c716ff1b50",
+  "9d113f70fcd2d970",
   "ba54353a459b6190",
-  "1983c5020ff5e6a2",
+  "e180524fa6a7e698",
+  "fd91a9c716ff1b50",
   "eee0c28db76dbb8e",
-  "d4823019868b2427",
-  "7db364a74439d9ea",
-  "7571125d5b61a678",
-  "548608f764774339",
-  "124de4078f393862"
+  "7db364a74439d9ea"
  ],
  "media_items": [
   {
@@ -20211,20 +20162,7 @@
    "embed": "ev13Yydd18Q",
    "source": "youtube",
    "source_label": "YouTube · Blade YT",
-   "created": "2026-12-04T06:48:45Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "366896ef46a5331a",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=vtL7E8TFR-A",
-   "thumb": "https://i.ytimg.com/vi/vtL7E8TFR-A/hqdefault.jpg",
-   "embed": "vtL7E8TFR-A",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-04T01:48:45Z",
+   "created": "2026-12-04T06:53:17Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -20237,33 +20175,20 @@
    "embed": "JDRBi6Aa9T0",
    "source": "youtube",
    "source_label": "YouTube · KyoKat",
-   "created": "2026-12-03T20:48:45Z",
+   "created": "2026-12-03T20:53:17Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "846f109e00292fdb",
+   "id": "9d113f70fcd2d970",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
-   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
-   "embed": "gjcfbzc7_ak",
-   "source": "youtube",
-   "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-03T08:48:47Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "fd91a9c716ff1b50",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=1QiiZoe-Vgo",
-   "thumb": "https://i.ytimg.com/vi/1QiiZoe-Vgo/hqdefault.jpg",
-   "embed": "1QiiZoe-Vgo",
+   "url": "https://www.youtube.com/watch?v=xEeB8Uc8_VQ",
+   "thumb": "https://i.ytimg.com/vi/xEeB8Uc8_VQ/hqdefault.jpg",
+   "embed": "xEeB8Uc8_VQ",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-03T08:48:38Z",
+   "created": "2026-12-03T17:53:19Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -20276,20 +20201,33 @@
    "embed": "xrELM1v867c",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-03T08:48:37Z",
+   "created": "2026-12-03T08:53:23Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "1983c5020ff5e6a2",
+   "id": "e180524fa6a7e698",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=I55jWdntWpw",
-   "thumb": "https://i.ytimg.com/vi/I55jWdntWpw/hqdefault.jpg",
-   "embed": "I55jWdntWpw",
+   "url": "https://www.youtube.com/watch?v=XFmJHHy7rlY",
+   "thumb": "https://i.ytimg.com/vi/XFmJHHy7rlY/hqdefault.jpg",
+   "embed": "XFmJHHy7rlY",
    "source": "youtube",
-   "source_label": "YouTube · Blackset Gaming",
-   "created": "2026-12-02T08:48:31Z",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-03T08:53:19Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "fd91a9c716ff1b50",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1QiiZoe-Vgo",
+   "thumb": "https://i.ytimg.com/vi/1QiiZoe-Vgo/hqdefault.jpg",
+   "embed": "1QiiZoe-Vgo",
+   "source": "youtube",
+   "source_label": "YouTube · John GodGames Emus",
+   "created": "2026-12-03T08:53:19Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -20302,20 +20240,7 @@
    "embed": "7EEhrmG7HOY",
    "source": "youtube",
    "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T08:48:49Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "d4823019868b2427",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3MS0hqvAlgI",
-   "thumb": "https://i.ytimg.com/vi/3MS0hqvAlgI/hqdefault.jpg",
-   "embed": "3MS0hqvAlgI",
-   "source": "youtube",
-   "source_label": "YouTube · Cutter Gamer",
-   "created": "2026-11-30T08:48:45Z",
+   "created": "2026-12-01T08:53:23Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -20328,46 +20253,7 @@
    "embed": "aLuWP_O8LuE",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-11-30T08:48:37Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "7571125d5b61a678",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=WERhn0Szm9o",
-   "thumb": "https://i.ytimg.com/vi/WERhn0Szm9o/hqdefault.jpg",
-   "embed": "WERhn0Szm9o",
-   "source": "youtube",
-   "source_label": "YouTube · ANGEL4EVA",
-   "created": "2026-11-30T08:48:31Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "548608f764774339",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=VLhnTv59Xhk",
-   "thumb": "https://i.ytimg.com/vi/VLhnTv59Xhk/hqdefault.jpg",
-   "embed": "VLhnTv59Xhk",
-   "source": "youtube",
-   "source_label": "YouTube · Jokamutta",
-   "created": "2026-11-29T08:48:47Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "124de4078f393862",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=L_4BJfus8WY",
-   "thumb": "https://i.ytimg.com/vi/L_4BJfus8WY/hqdefault.jpg",
-   "embed": "L_4BJfus8WY",
-   "source": "youtube",
-   "source_label": "YouTube · Cutter Gamer",
-   "created": "2026-11-28T08:48:45Z",
+   "created": "2026-11-30T08:53:23Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -21720,7 +21606,7 @@
   },
   {
    "code": "dropped",
-   "n": 56
+   "n": 55
   }
  ],
  "trackers": [
@@ -21818,9 +21704,9 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 56,
+  "dropped_legal": 55,
   "dropped_spoiler": 11,
-  "http_calls": 524
+  "http_calls": 523
  },
  "phase_changes": [
   {
@@ -22156,7 +22042,7 @@
  ],
  "reddit_freshness": {
   "newest": "2026-12-04T08:37:22Z",
-  "lag_h": 0.1,
+  "lag_h": 0.2,
   "stale": false
  }
 }
