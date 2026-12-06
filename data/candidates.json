@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-05T23:29:43Z",
+ "generated": "2026-12-06T00:10:28Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
    "stars": 8555,
    "created_at": "2026-11-21T23:16:41Z",
-   "pushed_at": "2026-12-05T23:08:01Z",
+   "pushed_at": "2026-12-06T00:02:32Z",
    "age_days": 14,
    "language": "JavaScript",
-   "size_kb": 7937,
+   "size_kb": 7953,
    "has_code": true,
-   "commits": 534,
+   "commits": 535,
    "first_seen": "2026-11-24T13:01:19Z",
    "flagged": false,
    "inspected": true,
@@ -21,14 +21,14 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 1976,
+   "stars": 1978,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-05T23:27:42Z",
+   "pushed_at": "2026-12-06T00:04:20Z",
    "age_days": 10,
    "language": "C#",
-   "size_kb": 33326,
+   "size_kb": 32514,
    "has_code": true,
-   "commits": 345,
+   "commits": 347,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -42,14 +42,14 @@
   {
    "full_name": "tyr0nsur/Darner",
    "url": "https://github.com/tyr0nsur/Darner",
-   "stars": 1754,
+   "stars": 1770,
    "created_at": "2026-11-25T00:06:55Z",
-   "pushed_at": "2026-12-05T22:50:14Z",
-   "age_days": 10,
-   "language": "Rust",
-   "size_kb": 8328,
+   "pushed_at": "2026-12-05T23:31:15Z",
+   "age_days": 11,
+   "language": "HLSL",
+   "size_kb": 16622,
    "has_code": true,
-   "commits": 40,
+   "commits": 41,
    "first_seen": "2026-12-02T11:24:32Z",
    "flagged": true,
    "inspected": true,
@@ -63,14 +63,14 @@
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1644,
+   "stars": 1645,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-05T23:28:25Z",
+   "pushed_at": "2026-12-06T00:08:31Z",
    "age_days": 12,
    "language": "Rust",
-   "size_kb": 39729,
+   "size_kb": 40136,
    "has_code": true,
-   "commits": 3767,
+   "commits": 3771,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -106,7 +106,7 @@
    "pushed_at": "2026-12-05T22:50:46Z",
    "age_days": 39,
    "language": "C++",
-   "size_kb": 18597,
+   "size_kb": 18963,
    "has_code": true,
    "commits": 1511,
    "first_seen": "2026-11-24T13:01:19Z",
@@ -128,7 +128,7 @@
   {
    "full_name": "0xjohnnydev/macbox-gdk",
    "url": "https://github.com/0xjohnnydev/macbox-gdk",
-   "stars": 246,
+   "stars": 247,
    "created_at": "2026-12-01T21:10:33Z",
    "pushed_at": "2026-12-05T06:52:46Z",
    "age_days": 4,
@@ -221,12 +221,12 @@
   {
    "full_name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-   "stars": 166,
+   "stars": 167,
    "created_at": "2026-11-26T23:25:19Z",
    "pushed_at": "2026-12-05T22:58:46Z",
    "age_days": 9,
    "language": "HTML",
-   "size_kb": 798,
+   "size_kb": 800,
    "has_code": true,
    "commits": 32,
    "first_seen": "2026-11-28T03:01:04Z",
@@ -408,9 +408,51 @@
    "similarity": 0.073
   },
   {
+   "full_name": "ArcherEsteem/GTA6-Vice-City-PC-Port",
+   "url": "https://github.com/ArcherEsteem/GTA6-Vice-City-PC-Port",
+   "stars": 110,
+   "created_at": "2026-12-02T07:39:30Z",
+   "pushed_at": "2026-12-05T22:22:03Z",
+   "age_days": 3,
+   "language": null,
+   "size_kb": 5,
+   "has_code": false,
+   "commits": 3,
+   "first_seen": "2026-12-05T23:31:03Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.072
+  },
+  {
+   "full_name": "RoninJournal/GTA6",
+   "url": "https://github.com/RoninJournal/GTA6",
+   "stars": 108,
+   "created_at": "2026-12-02T13:42:00Z",
+   "pushed_at": "2026-12-05T22:23:24Z",
+   "age_days": 3,
+   "language": null,
+   "size_kb": 5,
+   "has_code": false,
+   "commits": 3,
+   "first_seen": "2026-12-05T23:31:03Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.075
+  },
+  {
    "full_name": "ColorsGateThrive/GTA6-Vice-City-Windows-Project",
    "url": "https://github.com/ColorsGateThrive/GTA6-Vice-City-Windows-Project",
-   "stars": 105,
+   "stars": 108,
    "created_at": "2026-12-02T07:39:30Z",
    "pushed_at": "2026-12-05T22:22:18Z",
    "age_days": 3,
@@ -431,7 +473,7 @@
   {
    "full_name": "Spiritplucherish/GTA-6",
    "url": "https://github.com/Spiritplucherish/GTA-6",
-   "stars": 104,
+   "stars": 108,
    "created_at": "2026-12-02T13:42:00Z",
    "pushed_at": "2026-12-05T22:23:24Z",
    "age_days": 3,
@@ -450,67 +492,25 @@
    "similarity": 0.076
   },
   {
-   "full_name": "ArcherEsteem/GTA6-Vice-City-PC-Port",
-   "url": "https://github.com/ArcherEsteem/GTA6-Vice-City-PC-Port",
-   "stars": 103,
-   "created_at": "2026-12-02T07:39:30Z",
-   "pushed_at": "2026-12-05T22:22:03Z",
-   "age_days": 3,
-   "language": null,
-   "size_kb": 5,
-   "has_code": false,
-   "commits": 3,
-   "first_seen": "2026-12-05T23:31:03Z",
+   "full_name": "Guernica4u/GTA6-PC-Port-Archive",
+   "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
+   "stars": 94,
+   "created_at": "2026-11-24T01:15:37Z",
+   "pushed_at": "2026-12-06T00:10:52Z",
+   "age_days": 11,
+   "language": "Rust",
+   "size_kb": 9739802,
+   "has_code": true,
+   "commits": 261,
+   "first_seen": "2026-12-06T00:11:36Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
     {
-     "code": "password"
+     "code": "binaries"
     }
    ],
-   "similarity": 0.072
-  },
-  {
-   "full_name": "Centiwithincrucible/GTA6-PC-Port-Research",
-   "url": "https://github.com/Centiwithincrucible/GTA6-PC-Port-Research",
-   "stars": 103,
-   "created_at": "2026-12-02T07:39:31Z",
-   "pushed_at": "2026-12-05T22:22:01Z",
-   "age_days": 3,
-   "language": null,
-   "size_kb": 5,
-   "has_code": false,
-   "commits": 3,
-   "first_seen": "2026-12-05T23:31:03Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.073
-  },
-  {
-   "full_name": "RoninJournal/GTA6",
-   "url": "https://github.com/RoninJournal/GTA6",
-   "stars": 102,
-   "created_at": "2026-12-02T13:42:00Z",
-   "pushed_at": "2026-12-05T22:23:24Z",
-   "age_days": 3,
-   "language": null,
-   "size_kb": 5,
-   "has_code": false,
-   "commits": 3,
-   "first_seen": "2026-12-05T23:31:03Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.075
+   "similarity": 0.033
   }
  ],
  "forks_flagged": [
