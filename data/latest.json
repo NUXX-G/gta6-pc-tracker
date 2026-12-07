@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:27:55Z",
+ "generated": "2026-12-07T21:43:42Z",
  "offline": false,
  "projects": [
   {
@@ -136,989 +136,11 @@
        "perf",
        "docs"
       ]
-     },
-     {
-      "sha": "e416321e7c",
-      "url": "https://github.com/bonemeld/El1xr/commit/e416321e7c2f4bdae4fbf52a3e46f0d7c802dee1",
-      "date": "2026-11-30T21:37:09Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "b1fbdb26f8",
-      "url": "https://github.com/bonemeld/El1xr/commit/b1fbdb26f8f8295526964fe02579e1903d1c41ab",
-      "date": "2026-11-30T21:29:10Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "f9e4bf8cde",
-      "url": "https://github.com/bonemeld/El1xr/commit/f9e4bf8cde36ef199dfaa525a50d95be8ff28dc2",
-      "date": "2026-11-30T21:19:41Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "a58be3fa22",
-      "url": "https://github.com/bonemeld/El1xr/commit/a58be3fa22e897bcbc8589a48e9f43f53977f9a2",
-      "date": "2026-11-30T21:18:05Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "5c0a739c72",
-      "url": "https://github.com/bonemeld/El1xr/commit/5c0a739c725415b298edacf11683a235214fe308",
-      "date": "2026-11-30T21:17:22Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "766945e47a",
-      "url": "https://github.com/bonemeld/El1xr/commit/766945e47a46978b0da84520d316303be68dfcd6",
-      "date": "2026-11-30T21:17:15Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "49e55f1d53",
-      "url": "https://github.com/bonemeld/El1xr/commit/49e55f1d5399b5b179e0d818fe43dd805c6e3ac4",
-      "date": "2026-11-30T21:14:30Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "fc4831b4b5",
-      "url": "https://github.com/bonemeld/El1xr/commit/fc4831b4b56bccfe0d1ea427c676ad183c9d3d7b",
-      "date": "2026-11-30T21:12:06Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "c6c9af5d33",
-      "url": "https://github.com/bonemeld/El1xr/commit/c6c9af5d33e842e05bcc8c6d3eb123152d190a95",
-      "date": "2026-11-30T21:11:32Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "e8e9809d5e",
-      "url": "https://github.com/bonemeld/El1xr/commit/e8e9809d5e1d99f9145e0afe25e750c8ed3fc404",
-      "date": "2026-11-30T21:11:20Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "9098ea4e9b",
-      "url": "https://github.com/bonemeld/El1xr/commit/9098ea4e9b786e4ba98f1bc8d50298d269997096",
-      "date": "2026-11-30T21:10:53Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "5d3fc8670a",
-      "url": "https://github.com/bonemeld/El1xr/commit/5d3fc8670a417bd74a318189f2b1669b4131087e",
-      "date": "2026-11-30T21:10:36Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "19d6d7dcda",
-      "url": "https://github.com/bonemeld/El1xr/commit/19d6d7dcda0734e013c8d04fb2b4050c10f12d4a",
-      "date": "2026-11-30T21:10:33Z",
-      "areas": [
-       "perf"
-      ]
-     },
-     {
-      "sha": "1db9b1c558",
-      "url": "https://github.com/bonemeld/El1xr/commit/1db9b1c5583a72fb4fc56326b1d201618e774f71",
-      "date": "2026-11-30T21:10:24Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "6a5140e1d5",
-      "url": "https://github.com/bonemeld/El1xr/commit/6a5140e1d541a95a1026818cd0df70d3eb44a4af",
-      "date": "2026-11-30T21:10:13Z",
-      "areas": [
-       "gpu",
-       "vendor",
-       "docs"
-      ]
-     },
-     {
-      "sha": "e65db0779d",
-      "url": "https://github.com/bonemeld/El1xr/commit/e65db0779dea6f3b36115695582386f646cdbe0e",
-      "date": "2026-11-30T21:10:09Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "2c452ea034",
-      "url": "https://github.com/bonemeld/El1xr/commit/2c452ea034c38645bb46172f2f7b3596f0736605",
-      "date": "2026-11-30T21:09:59Z",
-      "areas": [
-       "gpu",
-       "shaders"
-      ]
-     },
-     {
-      "sha": "0c62a9b45b",
-      "url": "https://github.com/bonemeld/El1xr/commit/0c62a9b45b5957058748ae8cec0085608f59abf4",
-      "date": "2026-11-30T21:08:54Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "6cf376de99",
-      "url": "https://github.com/bonemeld/El1xr/commit/6cf376de9926282667db53bf626216e7b8d6bf41",
-      "date": "2026-11-30T21:04:14Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "dc70a583c5",
-      "url": "https://github.com/bonemeld/El1xr/commit/dc70a583c593f2c5a4cfe88209dd97aa7a6f2344",
-      "date": "2026-11-30T21:03:24Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "794225c99b",
-      "url": "https://github.com/bonemeld/El1xr/commit/794225c99bacd96bf50c67dba0c77544e90e12a9",
-      "date": "2026-11-30T20:59:35Z",
-      "areas": [
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "4fbe1b00c3",
-      "url": "https://github.com/bonemeld/El1xr/commit/4fbe1b00c32314c0d9f048891caa52ccd86f1e11",
-      "date": "2026-11-30T20:48:44Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "84244c32c3",
-      "url": "https://github.com/bonemeld/El1xr/commit/84244c32c3779cae7965467f4f6dac1d722e301c",
-      "date": "2026-11-30T20:46:44Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "34968657cf",
-      "url": "https://github.com/bonemeld/El1xr/commit/34968657cf4f8cf5c3a5a7e8775352549d1e86b8",
-      "date": "2026-11-30T20:41:49Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "cbb56a588b",
-      "url": "https://github.com/bonemeld/El1xr/commit/cbb56a588b4e705c3cee7fc8024f37da3fba5d06",
-      "date": "2026-11-30T20:37:03Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "5fa62d76ff",
-      "url": "https://github.com/bonemeld/El1xr/commit/5fa62d76fffdd65ca2372e63ec321a3442709267",
-      "date": "2026-11-30T20:37:03Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "012682f0eb",
-      "url": "https://github.com/bonemeld/El1xr/commit/012682f0eb23cc80c67cabb7b0aa6eb6635f8b56",
-      "date": "2026-11-30T20:34:56Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "638945ce3f",
-      "url": "https://github.com/bonemeld/El1xr/commit/638945ce3f19a90cf78f525c0a2024f42a214315",
-      "date": "2026-11-30T20:30:39Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "bbc1ca4f25",
-      "url": "https://github.com/bonemeld/El1xr/commit/bbc1ca4f253f32aff794453f2fa18f9bb6af39bb",
-      "date": "2026-11-30T19:58:50Z",
-      "areas": [
-       "perf"
-      ]
-     },
-     {
-      "sha": "8ddfdbd44a",
-      "url": "https://github.com/bonemeld/El1xr/commit/8ddfdbd44a21474af60ac280d49cbad5a7030105",
-      "date": "2026-11-30T19:57:47Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "5874219974",
-      "url": "https://github.com/bonemeld/El1xr/commit/5874219974b508928636c8815932c12901083a8d",
-      "date": "2026-11-30T19:57:40Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "329197430b",
-      "url": "https://github.com/bonemeld/El1xr/commit/329197430b96903878902e7f47de4391c6460be8",
-      "date": "2026-11-30T19:52:10Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c0bf62c9d8",
-      "url": "https://github.com/bonemeld/El1xr/commit/c0bf62c9d80b3696600d7d06d137de174fa5469d",
-      "date": "2026-11-30T19:48:51Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "688327db8e",
-      "url": "https://github.com/bonemeld/El1xr/commit/688327db8e6f9952127f216c5a73dab418d36076",
-      "date": "2026-11-30T19:34:43Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "0e2eb6890d",
-      "url": "https://github.com/bonemeld/El1xr/commit/0e2eb6890db0d4845323b2b63ffb40a424257997",
-      "date": "2026-11-30T19:26:03Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "61b4c12863",
-      "url": "https://github.com/bonemeld/El1xr/commit/61b4c128639838f7849da71787b4545fc530371e",
-      "date": "2026-11-30T19:11:39Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "b08c3ff3ee",
-      "url": "https://github.com/bonemeld/El1xr/commit/b08c3ff3eef57bb9458ddec33c77125af1e9b7ff",
-      "date": "2026-11-30T19:05:35Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "a9f1cf10a0",
-      "url": "https://github.com/bonemeld/El1xr/commit/a9f1cf10a09c38531ff8b47ed4803ab1c4d60437",
-      "date": "2026-11-30T19:05:32Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "eec1ca9690",
-      "url": "https://github.com/bonemeld/El1xr/commit/eec1ca9690b2555f4c65e6ff73b5bb1b196a33f3",
-      "date": "2026-11-30T19:04:51Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "87e28ca75c",
-      "url": "https://github.com/bonemeld/El1xr/commit/87e28ca75ce3b893a096d06b62d395e9e71b5832",
-      "date": "2026-11-30T19:01:44Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "8347204ecc",
-      "url": "https://github.com/bonemeld/El1xr/commit/8347204eccfc81640352c90517df61609c55856b",
-      "date": "2026-11-30T18:54:49Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "6f2212fc81",
-      "url": "https://github.com/bonemeld/El1xr/commit/6f2212fc81ec92d16d6f959fa597cffc47d64753",
-      "date": "2026-11-30T18:48:28Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "5acb1a9f62",
-      "url": "https://github.com/bonemeld/El1xr/commit/5acb1a9f623c8e2edf571b9278fd6f45a662b7fa",
-      "date": "2026-11-30T18:47:54Z",
-      "areas": [
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "e8808a0caf",
-      "url": "https://github.com/bonemeld/El1xr/commit/e8808a0cafac3638dc3ad1af244c4bf7a80f5a39",
-      "date": "2026-11-30T18:46:46Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "db201e3783",
-      "url": "https://github.com/bonemeld/El1xr/commit/db201e378330945f32752702c97b4fc71599e910",
-      "date": "2026-11-30T18:27:47Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "d71be7856b",
-      "url": "https://github.com/bonemeld/El1xr/commit/d71be7856b3e32728171c986cf77bb57523c3acd",
-      "date": "2026-11-30T18:27:46Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "7ab78e0f7b",
-      "url": "https://github.com/bonemeld/El1xr/commit/7ab78e0f7b0e34100e99bd418e509ea201f6213b",
-      "date": "2026-11-30T18:26:54Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "e83601a744",
-      "url": "https://github.com/bonemeld/El1xr/commit/e83601a7442a7f354e47eab74a699223470b6c32",
-      "date": "2026-11-30T18:26:24Z",
-      "areas": [
-       "input"
-      ]
-     },
-     {
-      "sha": "9ec40a3156",
-      "url": "https://github.com/bonemeld/El1xr/commit/9ec40a31566ecb22aa7d20b9bc02bd3674a5bb2a",
-      "date": "2026-11-30T18:25:11Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "f34f7be3cf",
-      "url": "https://github.com/bonemeld/El1xr/commit/f34f7be3cf29749c1f719c8f527e24117ad18e1c",
-      "date": "2026-11-30T18:24:16Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "a52c8df3d2",
-      "url": "https://github.com/bonemeld/El1xr/commit/a52c8df3d27c675dbb06739385fae9b8b7268aae",
-      "date": "2026-11-30T18:23:50Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "25b5e73659",
-      "url": "https://github.com/bonemeld/El1xr/commit/25b5e73659344262a1c0a4f0ea288bcbe23c0385",
-      "date": "2026-11-30T18:21:26Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "ae28090413",
-      "url": "https://github.com/bonemeld/El1xr/commit/ae28090413f124425da92a07b0057b6775755e7f",
-      "date": "2026-11-30T18:21:25Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c0b7e726ab",
-      "url": "https://github.com/bonemeld/El1xr/commit/c0b7e726ab2f9de0e10e0bd72f115278de06ee96",
-      "date": "2026-11-30T18:19:49Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "7380500bc0",
-      "url": "https://github.com/bonemeld/El1xr/commit/7380500bc044760760ea3bc6f019d936b55ea585",
-      "date": "2026-11-30T18:16:26Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "f03c9f71e0",
-      "url": "https://github.com/bonemeld/El1xr/commit/f03c9f71e0a3fce733490f12cb70c3b471cd989c",
-      "date": "2026-11-30T18:15:54Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "2bd25ac16a",
-      "url": "https://github.com/bonemeld/El1xr/commit/2bd25ac16aafcc140f63186a957d720c85d3e92f",
-      "date": "2026-11-30T17:58:45Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "10084ebd8c",
-      "url": "https://github.com/bonemeld/El1xr/commit/10084ebd8c74cace86189471b926a22239a708c7",
-      "date": "2026-11-30T17:55:44Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "edc13d13e3",
-      "url": "https://github.com/bonemeld/El1xr/commit/edc13d13e3edab8309cf9dcbf47f2724505c6671",
-      "date": "2026-11-30T17:55:43Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "04f072fd92",
-      "url": "https://github.com/bonemeld/El1xr/commit/04f072fd921702d1cc4c8d4e94ef3a57ecef67ed",
-      "date": "2026-11-30T17:51:20Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "3a1a03027a",
-      "url": "https://github.com/bonemeld/El1xr/commit/3a1a03027a4786516d227acc15f385dfecede0b3",
-      "date": "2026-11-30T17:49:27Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "5320ce668d",
-      "url": "https://github.com/bonemeld/El1xr/commit/5320ce668d4872afe740cc993cb39c96e0e54a59",
-      "date": "2026-11-30T17:49:16Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "e1696060b4",
-      "url": "https://github.com/bonemeld/El1xr/commit/e1696060b414df0d5a9e757cc2388f48eb5134a7",
-      "date": "2026-11-30T17:48:37Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "d7813c233a",
-      "url": "https://github.com/bonemeld/El1xr/commit/d7813c233afa99172fae220e565c97feeac0ef71",
-      "date": "2026-11-30T17:48:08Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "69e729d92e",
-      "url": "https://github.com/bonemeld/El1xr/commit/69e729d92e85a3f5ebd6428cba7ab2b4dc18ff74",
-      "date": "2026-11-30T17:48:00Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "37c2b9663f",
-      "url": "https://github.com/bonemeld/El1xr/commit/37c2b9663f87de27144bed9b2e9dd474bb394add",
-      "date": "2026-11-30T17:46:32Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "bb6b7fdb7a",
-      "url": "https://github.com/bonemeld/El1xr/commit/bb6b7fdb7a880d6efbf00f8db07a623fe3b54298",
-      "date": "2026-11-30T17:45:26Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "959649d9e9",
-      "url": "https://github.com/bonemeld/El1xr/commit/959649d9e9795eb7a3473fd7fb052ef4e886676b",
-      "date": "2026-11-30T17:43:08Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "341af892b1",
-      "url": "https://github.com/bonemeld/El1xr/commit/341af892b1d3414e084b18ba85199968073cd36e",
-      "date": "2026-11-30T17:42:58Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "115291f0d9",
-      "url": "https://github.com/bonemeld/El1xr/commit/115291f0d916be70b6469419455a6e12111d35dc",
-      "date": "2026-11-30T17:42:58Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "9aa78aeb5b",
-      "url": "https://github.com/bonemeld/El1xr/commit/9aa78aeb5ba42b8a07c95d874ee5185180c25313",
-      "date": "2026-11-30T17:42:58Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "0cf8e33b39",
-      "url": "https://github.com/bonemeld/El1xr/commit/0cf8e33b397220546d86a7725837f46cc0a47809",
-      "date": "2026-11-30T17:42:57Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "c4602a54ab",
-      "url": "https://github.com/bonemeld/El1xr/commit/c4602a54ab3ddecf6358822bfc8dc723061cb278",
-      "date": "2026-11-30T17:42:57Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "90a5e6463d",
-      "url": "https://github.com/bonemeld/El1xr/commit/90a5e6463d67b2ae998dd4aca0a10e2b50c65bff",
-      "date": "2026-11-30T17:42:48Z",
-      "areas": [
-       "gpu",
-       "shaders"
-      ]
-     },
-     {
-      "sha": "c0c1553dfd",
-      "url": "https://github.com/bonemeld/El1xr/commit/c0c1553dfde2f10aa01330bbc506ae20966b125e",
-      "date": "2026-11-30T17:42:48Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1f70c163ae",
-      "url": "https://github.com/bonemeld/El1xr/commit/1f70c163ae384db96512f07b7a5bda33e50926bc",
-      "date": "2026-11-30T17:42:48Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "24cfe0b8c1",
-      "url": "https://github.com/bonemeld/El1xr/commit/24cfe0b8c16c9f7f9b82441f29e08c10061e278b",
-      "date": "2026-11-30T17:41:47Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "4069d9e5c4",
-      "url": "https://github.com/bonemeld/El1xr/commit/4069d9e5c4667a1434d51632e91299cc6e24a406",
-      "date": "2026-11-30T17:41:30Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "72de0727fc",
-      "url": "https://github.com/bonemeld/El1xr/commit/72de0727fce0e4bf72d44ee61d9476f45343af01",
-      "date": "2026-11-30T17:40:33Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "907eecd6f2",
-      "url": "https://github.com/bonemeld/El1xr/commit/907eecd6f23face6d6c8e1227714b66f31187443",
-      "date": "2026-11-30T17:40:30Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "4b7baafe12",
-      "url": "https://github.com/bonemeld/El1xr/commit/4b7baafe12042871502b1b8be06e952e1afbb119",
-      "date": "2026-11-30T17:40:30Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "99b099888e",
-      "url": "https://github.com/bonemeld/El1xr/commit/99b099888e828c5cf099135cbcfcc1e1d5307d2f",
-      "date": "2026-11-30T17:22:37Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "15b584d990",
-      "url": "https://github.com/bonemeld/El1xr/commit/15b584d990b5a8b4ffb43572ee4c5604f78e39d9",
-      "date": "2026-11-30T17:08:41Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "3eff58de58",
-      "url": "https://github.com/bonemeld/El1xr/commit/3eff58de587dafa73eeef437d88ec82bd92ead17",
-      "date": "2026-11-30T17:05:15Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "01b16c8969",
-      "url": "https://github.com/bonemeld/El1xr/commit/01b16c8969489eb17ea841a638d211ebefd618c7",
-      "date": "2026-11-30T16:42:19Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "d61a23d3ce",
-      "url": "https://github.com/bonemeld/El1xr/commit/d61a23d3ceb0bd65405d2a5600265652ae64b450",
-      "date": "2026-11-30T16:19:46Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c0713fcb88",
-      "url": "https://github.com/bonemeld/El1xr/commit/c0713fcb88987eecf91ce327a2ac957402027937",
-      "date": "2026-11-30T16:16:27Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1f4563ff4e",
-      "url": "https://github.com/bonemeld/El1xr/commit/1f4563ff4e5c4caf8d10c65393b320c797c1d868",
-      "date": "2026-11-30T16:14:50Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "4248631d25",
-      "url": "https://github.com/bonemeld/El1xr/commit/4248631d25c3c9bd92ba427bcc2c48859fe2598a",
-      "date": "2026-11-30T16:14:10Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "d35a781ed5",
-      "url": "https://github.com/bonemeld/El1xr/commit/d35a781ed593d0eec5019589593d2278e76104ae",
-      "date": "2026-11-30T16:02:51Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "520c9fc75e",
-      "url": "https://github.com/bonemeld/El1xr/commit/520c9fc75e071273e3605adab579b7373ad0551c",
-      "date": "2026-11-30T16:00:28Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "0d6bff55a1",
-      "url": "https://github.com/bonemeld/El1xr/commit/0d6bff55a15a541c8a28d6db6aff60a651b2469d",
-      "date": "2026-11-30T16:00:23Z",
-      "areas": [
-       "perf"
-      ]
-     },
-     {
-      "sha": "6b37129343",
-      "url": "https://github.com/bonemeld/El1xr/commit/6b371293433b6d0cf53314e1305324d7b4d9d659",
-      "date": "2026-11-30T15:54:50Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "7af607fb88",
-      "url": "https://github.com/bonemeld/El1xr/commit/7af607fb88369c00f82dc2418e87148d1ad444c6",
-      "date": "2026-11-30T15:52:56Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "3c4a91a5a8",
-      "url": "https://github.com/bonemeld/El1xr/commit/3c4a91a5a81393309b7754ae9b7f6f8b8c39b0a0",
-      "date": "2026-11-30T15:52:10Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1941911b9d",
-      "url": "https://github.com/bonemeld/El1xr/commit/1941911b9d31e0e44038a4940154df4d305ad191",
-      "date": "2026-11-30T15:50:44Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "5753ab8f31",
-      "url": "https://github.com/bonemeld/El1xr/commit/5753ab8f31d8855e7b9402b4b569effb62545627",
-      "date": "2026-11-30T15:50:21Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c315860b71",
-      "url": "https://github.com/bonemeld/El1xr/commit/c315860b7120f177e63b1ad85861157afd68e2dd",
-      "date": "2026-11-30T15:43:44Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c0b6a07c10",
-      "url": "https://github.com/bonemeld/El1xr/commit/c0b6a07c10e89356b7b4c36dc3d8d725c7974baf",
-      "date": "2026-11-30T15:41:25Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c22fa1ef43",
-      "url": "https://github.com/bonemeld/El1xr/commit/c22fa1ef436bb10c6b13fa03d326a0a767204a1e",
-      "date": "2026-11-30T15:41:23Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "93a392121d",
-      "url": "https://github.com/bonemeld/El1xr/commit/93a392121d5c1467113878c14c364a8d3d8e16dc",
-      "date": "2026-11-30T15:36:42Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "362e51ebe5",
-      "url": "https://github.com/bonemeld/El1xr/commit/362e51ebe5c159b97f1cd62e43f29ca84ede46aa",
-      "date": "2026-11-30T15:25:30Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "a5d09632e5",
-      "url": "https://github.com/bonemeld/El1xr/commit/a5d09632e5b7a5be8acb51a70246b1043b9016cd",
-      "date": "2026-11-30T15:18:24Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "1b3bb3d93d",
-      "url": "https://github.com/bonemeld/El1xr/commit/1b3bb3d93daee62bbd2436f86bfdfec669b8ee82",
-      "date": "2026-11-30T15:16:25Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "91109acd02",
-      "url": "https://github.com/bonemeld/El1xr/commit/91109acd02bc928690038d229ba16be1c94962f4",
-      "date": "2026-11-30T15:14:33Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "8f4ba5c558",
-      "url": "https://github.com/bonemeld/El1xr/commit/8f4ba5c558fa3b7bf458079ee03554aba870c885",
-      "date": "2026-11-30T15:14:07Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c39b329484",
-      "url": "https://github.com/bonemeld/El1xr/commit/c39b32948431fae601eb9a6dea16e7f41c6be028",
-      "date": "2026-11-30T15:13:31Z",
-      "areas": [
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "083131625a",
-      "url": "https://github.com/bonemeld/El1xr/commit/083131625a87b959fd0c1249921b91c7921b89a5",
-      "date": "2026-11-30T15:10:25Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "342be64304",
-      "url": "https://github.com/bonemeld/El1xr/commit/342be643040fcfb01abb068d45de446054e37ccf",
-      "date": "2026-11-30T15:08:17Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "6c05753da8",
-      "url": "https://github.com/bonemeld/El1xr/commit/6c05753da8b5c0b7bf4fdf0c1a6261c3040205ad",
-      "date": "2026-11-30T15:04:08Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "43fe97e397",
-      "url": "https://github.com/bonemeld/El1xr/commit/43fe97e3977b2b533244a7ce41a2636361f701d0",
-      "date": "2026-11-30T15:04:04Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "e76fa87e18",
-      "url": "https://github.com/bonemeld/El1xr/commit/e76fa87e18aaebef8013155c8608511aa66a61be",
-      "date": "2026-11-30T15:02:53Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "42484ec535",
-      "url": "https://github.com/bonemeld/El1xr/commit/42484ec5350156933f81db3e2299164093667684",
-      "date": "2026-11-30T14:58:22Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "51a63e5c46",
-      "url": "https://github.com/bonemeld/El1xr/commit/51a63e5c4633ebc9b2aa58e1728b40661a79543b",
-      "date": "2026-11-30T14:51:46Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "14ccfd3db8",
-      "url": "https://github.com/bonemeld/El1xr/commit/14ccfd3db8f28f7d60a42c569ebbbc92bbe8d684",
-      "date": "2026-11-30T14:48:49Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "6aa853d748",
-      "url": "https://github.com/bonemeld/El1xr/commit/6aa853d7482dff5108ee33dd625566bb22b2f81f",
-      "date": "2026-11-30T14:47:35Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "321124e360",
-      "url": "https://github.com/bonemeld/El1xr/commit/321124e3600acdd3eb4e2ff1c93fb451735ae7e9",
-      "date": "2026-11-30T14:46:32Z",
-      "areas": [
-       "perf"
-      ]
-     },
-     {
-      "sha": "63e395cca7",
-      "url": "https://github.com/bonemeld/El1xr/commit/63e395cca7887ab5ba6973f93951f5121a368c53",
-      "date": "2026-11-30T14:44:07Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "99b651e5f6",
-      "url": "https://github.com/bonemeld/El1xr/commit/99b651e5f6ed0dd4be0e8be6816b0df55f1f1cd1",
-      "date": "2026-11-30T14:42:31Z",
-      "areas": [
-       "perf",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 130,
-    "commits_sampled": 130,
+    "commits_7d": 11,
+    "commits_sampled": 11,
     "prs_open": 70,
     "prs_merged_24h": 0,
     "problem_issues": [
@@ -1210,28 +232,21 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "other": 65,
-    "gpu": 40,
-    "loader": 22,
-    "docs": 19,
-    "perf": 14,
-    "shaders": 6,
-    "input": 3,
-    "vendor": 1
+    "gpu": 8,
+    "loader": 4,
+    "perf": 4,
+    "shaders": 3,
+    "docs": 3,
+    "input": 2,
+    "other": 1
    },
    "commits_24h": 0,
-   "commits_7d": 130,
+   "commits_7d": 11,
    "signals_good": [],
    "signals_bad": [
     {
-     "code": "activity_down",
-     "n24": 0,
-     "avg": 21.7,
-     "evidence": "https://github.com/kylepelham/El1xr/commits"
-    },
-    {
      "code": "stale",
-     "h": 158,
+     "h": 165,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -1291,8 +306,8 @@
     "exists": true,
     "http_status": 200,
     "full_name": "readmet3xt-lab/foxhound",
-    "stars": 3451,
-    "forks": 0,
+    "stars": 3442,
+    "forks": 1,
     "open_issues": 401,
     "language": "Rust",
     "license": "GPL-3.0",
@@ -3207,7 +2222,7 @@
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 547,
+    "commits_7d": 544,
     "commits_sampled": 200,
     "prs_open": 71,
     "prs_merged_24h": 0,
@@ -3354,18 +2369,18 @@
     "other": 2
    },
    "commits_24h": 0,
-   "commits_7d": 547,
+   "commits_7d": 544,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 91.2,
+     "avg": 90.7,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
      "code": "stale",
-     "h": 96,
+     "h": 103,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
@@ -3416,7 +2431,7 @@
     "victory"
    ],
    "priority": 23,
-   "status": "stale",
+   "status": "active",
    "available": true,
    "gh": {
     "slug": "victory-hydra",
@@ -3425,19 +2440,80 @@
     "exists": true,
     "http_status": 200,
     "full_name": "ToLIManl/VIctory-Hydra",
-    "stars": 187,
+    "stars": 189,
     "forks": 30,
-    "open_issues": 17,
+    "open_issues": 16,
     "language": "Rust",
     "license": "GPL-3.0",
-    "pushed_at": "2026-12-03T01:49:20Z",
+    "pushed_at": "2026-12-07T20:50:11Z",
     "created_at": "2026-11-27T12:19:26Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 1,
-    "last_commit": "2026-12-03T01:47:49Z",
+    "last_commit": "2026-12-07T20:48:37Z",
     "commits": [
+     {
+      "sha": "ef9b6d6f96",
+      "url": "https://github.com/ToLIManl/VIctory-Hydra/commit/ef9b6d6f964f74135bd57ec1141bca366893454e",
+      "date": "2026-12-07T20:48:37Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "438fbc5b86",
+      "url": "https://github.com/ToLIManl/VIctory-Hydra/commit/438fbc5b867178dd07fe6fbb89915c79e272dfd2",
+      "date": "2026-12-07T20:39:52Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "3890d0702a",
+      "url": "https://github.com/ToLIManl/VIctory-Hydra/commit/3890d0702a969fe90ac0f25f925d15b724738e82",
+      "date": "2026-12-07T20:37:14Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "274c7f52c3",
+      "url": "https://github.com/ToLIManl/VIctory-Hydra/commit/274c7f52c39dfaa0374eb2977423d33c7e3fca6d",
+      "date": "2026-12-07T20:24:36Z",
+      "areas": [
+       "gpu",
+       "loader",
+       "perf",
+       "vendor",
+       "docs"
+      ]
+     },
+     {
+      "sha": "ab293c975a",
+      "url": "https://github.com/ToLIManl/VIctory-Hydra/commit/ab293c975ad1ec97414615fe1cbdc8b89fe530cb",
+      "date": "2026-12-07T20:24:35Z",
+      "areas": [
+       "shaders",
+       "perf",
+       "docs"
+      ]
+     },
+     {
+      "sha": "ff8bfdd35c",
+      "url": "https://github.com/ToLIManl/VIctory-Hydra/commit/ff8bfdd35c71b577bd93851f24146500777eac03",
+      "date": "2026-12-07T20:24:34Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "audio",
+       "input",
+       "loader",
+       "perf",
+       "vendor",
+       "docs"
+      ]
+     },
      {
       "sha": "60d36c7279",
       "url": "https://github.com/ToLIManl/VIctory-Hydra/commit/60d36c72792e60643b6905947444af4ea98c0c58",
@@ -3618,20 +2694,12 @@
       ]
      }
     ],
-    "commits_24h": 0,
-    "commits_7d": 18,
-    "commits_sampled": 18,
-    "prs_open": 5,
+    "commits_24h": 6,
+    "commits_7d": 24,
+    "commits_sampled": 24,
+    "prs_open": 10,
     "prs_merged_24h": 0,
     "problem_issues": [
-     {
-      "number": 44,
-      "url": "https://github.com/ToLIManl/VIctory-Hydra/issues/44",
-      "keywords": [
-       "crash",
-       "nvidia"
-      ]
-     },
      {
       "number": 45,
       "url": "https://github.com/ToLIManl/VIctory-Hydra/issues/45",
@@ -3644,21 +2712,6 @@
       "url": "https://github.com/ToLIManl/VIctory-Hydra/issues/36",
       "keywords": [
        "device removed"
-      ]
-     },
-     {
-      "number": 34,
-      "url": "https://github.com/ToLIManl/VIctory-Hydra/issues/34",
-      "keywords": [
-       "crash"
-      ]
-     },
-     {
-      "number": 39,
-      "url": "https://github.com/ToLIManl/VIctory-Hydra/issues/39",
-      "keywords": [
-       "crash",
-       "black screen"
       ]
      },
      {
@@ -3677,6 +2730,11 @@
      }
     ],
     "releases": [
+     {
+      "url": "https://github.com/ToLIManl/VIctory-Hydra/releases/tag/stage21",
+      "date": "2026-12-07T20:27:59Z",
+      "has_binaries": true
+     },
      {
       "url": "https://github.com/ToLIManl/VIctory-Hydra/releases/tag/stage18",
       "date": "2026-12-03T01:49:20Z",
@@ -3713,11 +2771,11 @@
       "has_binaries": true
      }
     ],
-    "readme_hash": "56b77e7392583429",
+    "readme_hash": "442e8e82861a2904",
     "status_rows": []
    },
    "auto_phase": {
-    "level": 3,
+    "level": 2,
     "partial": false
    },
    "phase": {
@@ -3726,30 +2784,41 @@
     "source": "manual"
    },
    "score": 85.0,
-   "areas_24h": {},
-   "areas_7d": {
-    "gpu": 12,
-    "shaders": 8,
-    "docs": 8,
-    "loader": 7,
-    "perf": 6,
-    "vendor": 5,
-    "input": 3,
-    "other": 2,
-    "audio": 2
+   "areas_24h": {
+    "docs": 6,
+    "perf": 3,
+    "gpu": 2,
+    "loader": 2,
+    "vendor": 2,
+    "shaders": 2,
+    "audio": 1,
+    "input": 1
    },
-   "commits_24h": 0,
-   "commits_7d": 18,
-   "signals_good": [],
+   "areas_7d": {
+    "docs": 14,
+    "gpu": 14,
+    "shaders": 10,
+    "loader": 9,
+    "perf": 9,
+    "vendor": 7,
+    "input": 4,
+    "audio": 3,
+    "other": 2
+   },
+   "commits_24h": 6,
+   "commits_7d": 24,
+   "signals_good": [
+    {
+     "code": "activity_up",
+     "n24": 6,
+     "avg": 3.0,
+     "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
+    }
+   ],
    "signals_bad": [
     {
-     "code": "stale",
-     "h": 108,
-     "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
-    },
-    {
      "code": "crash_issues",
-     "n": 7,
+     "n": 4,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/issues"
     },
     {
@@ -3763,18 +2832,16 @@
     "nvidia": {
      "status": "ok_with_issues",
      "models": [
-      "RTX 2080",
-      "RTX 4070 SUPER",
-      "RTX 5070"
+      "RTX 3060"
      ],
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra",
      "known_issue": true,
      "evidence_issue": "https://github.com/ToLIManl/VIctory-Hydra/issues/35"
     },
     "amd": {
-     "status": "issues",
+     "status": "ok_with_issues",
      "models": [],
-     "evidence": null,
+     "evidence": "https://github.com/ToLIManl/VIctory-Hydra",
      "known_issue": true,
      "evidence_issue": "https://github.com/ToLIManl/VIctory-Hydra/issues/45"
     },
@@ -3787,7 +2854,13 @@
    "estimates": [
     {
      "to": 7,
-     "stale": true
+     "from": 6,
+     "steps": 1,
+     "min_days": 15,
+     "max_days": 90,
+     "activity": "normal",
+     "factor": 1.0,
+     "per": "30–180"
     }
    ],
    "dmca": null
@@ -4121,7 +3194,7 @@
     },
     {
      "code": "stale",
-     "h": 111,
+     "h": 118,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -4542,7 +3615,7 @@
     },
     {
      "code": "stale",
-     "h": 89,
+     "h": 96,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -4726,23 +3799,11 @@
        "vendor",
        "docs"
       ]
-     },
-     {
-      "sha": "6511316772",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/65113167728b88799049518221ec1b561672dc28",
-      "date": "2026-11-30T19:30:51Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 12,
-    "commits_sampled": 12,
+    "commits_7d": 11,
+    "commits_sampled": 11,
     "prs_open": 1,
     "prs_merged_24h": 0,
     "problem_issues": [
@@ -4777,22 +3838,22 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 10,
-    "loader": 9,
-    "audio": 8,
-    "vendor": 7,
+    "gpu": 9,
+    "loader": 8,
+    "audio": 7,
     "perf": 6,
-    "docs": 5,
+    "vendor": 6,
+    "docs": 4,
     "input": 1,
     "shaders": 1
    },
    "commits_24h": 0,
-   "commits_7d": 12,
+   "commits_7d": 11,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "stale",
-     "h": 95,
+     "h": 102,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -5148,33 +4209,11 @@
        "audio",
        "loader"
       ]
-     },
-     {
-      "sha": "f8bad98c54",
-      "url": "https://github.com/TeoAra/ArcLab/commit/f8bad98c5433885f3f8b3e89c5b267484d928b6c",
-      "date": "2026-11-30T15:54:31Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "21d49f8a33",
-      "url": "https://github.com/TeoAra/ArcLab/commit/21d49f8a33e4d51e2ebd2e9a079f0e32ae8e6af9",
-      "date": "2026-11-30T15:40:31Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "vendor",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 31,
-    "commits_sampled": 31,
+    "commits_7d": 29,
+    "commits_sampled": 29,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -5205,27 +4244,27 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 27,
-    "docs": 24,
-    "loader": 13,
-    "audio": 13,
-    "shaders": 6,
-    "vendor": 5,
-    "perf": 4
+    "gpu": 26,
+    "docs": 22,
+    "loader": 12,
+    "audio": 11,
+    "shaders": 5,
+    "perf": 4,
+    "vendor": 4
    },
    "commits_24h": 0,
-   "commits_7d": 31,
+   "commits_7d": 29,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 5.2,
+     "avg": 4.8,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     },
     {
      "code": "stale",
-     "h": 48,
+     "h": 55,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -5418,7 +4457,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 191,
+     "h": 198,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -5500,14 +4539,41 @@
     "open_issues": 0,
     "language": "Rust",
     "license": "GPL-3.0",
-    "pushed_at": "2026-12-06T03:34:32Z",
+    "pushed_at": "2026-12-07T20:05:06Z",
     "created_at": "2026-12-01T02:02:03Z",
     "is_fork": false,
     "default_branch": "main",
     "archived": false,
     "contributors": 1,
-    "last_commit": "2026-12-06T03:29:09Z",
+    "last_commit": "2026-12-07T19:59:18Z",
     "commits": [
+     {
+      "sha": "832e248f45",
+      "url": "https://github.com/fabionfsc/sixseven/commit/832e248f45d9c9a8f9adebe503cbe3552b16d4ec",
+      "date": "2026-12-07T19:59:18Z",
+      "areas": [
+       "docs"
+      ]
+     },
+     {
+      "sha": "dd66475171",
+      "url": "https://github.com/fabionfsc/sixseven/commit/dd6647517106b3b6366d17707cedc7e2f38495ad",
+      "date": "2026-12-07T19:58:59Z",
+      "areas": [
+       "gpu",
+       "shaders",
+       "perf"
+      ]
+     },
+     {
+      "sha": "2a3840cac7",
+      "url": "https://github.com/fabionfsc/sixseven/commit/2a3840cac7ca4d4f50746e2e7158ed9539b51ca7",
+      "date": "2026-12-07T19:58:59Z",
+      "areas": [
+       "gpu",
+       "perf"
+      ]
+     },
      {
       "sha": "75722a95a6",
       "url": "https://github.com/fabionfsc/sixseven/commit/75722a95a6ecaf60bb3c6fed139d4987a69fa883",
@@ -7138,39 +6204,20 @@
        "gpu",
        "shaders"
       ]
-     },
-     {
-      "sha": "f6df2fe79f",
-      "url": "https://github.com/fabionfsc/sixseven/commit/f6df2fe79f4786c136633b2122210d2486310249",
-      "date": "2026-12-01T19:38:02Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "630494f8aa",
-      "url": "https://github.com/fabionfsc/sixseven/commit/630494f8aa328affecc0ed1fc3fb30b564a4960a",
-      "date": "2026-12-01T19:36:52Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "fb8a13e591",
-      "url": "https://github.com/fabionfsc/sixseven/commit/fb8a13e5916d5b03095c020106ca084dd9357923",
-      "date": "2026-12-01T19:31:51Z",
-      "areas": [
-       "other"
-      ]
      }
     ],
-    "commits_24h": 0,
-    "commits_7d": 259,
+    "commits_24h": 3,
+    "commits_7d": 262,
     "commits_sampled": 200,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
     "releases": [
+     {
+      "url": "https://github.com/fabionfsc/sixseven/releases/tag/v0.1.0-preview.30",
+      "date": "2026-12-07T20:05:07Z",
+      "has_binaries": true
+     },
      {
       "url": "https://github.com/fabionfsc/sixseven/releases/tag/v0.1.0-preview.29",
       "date": "2026-12-06T03:34:32Z",
@@ -7215,14 +6262,9 @@
       "url": "https://github.com/fabionfsc/sixseven/releases/tag/v0.1.0-preview.21",
       "date": "2026-12-04T13:45:20Z",
       "has_binaries": true
-     },
-     {
-      "url": "https://github.com/fabionfsc/sixseven/releases/tag/v0.1.0-preview.20",
-      "date": "2026-12-04T12:11:50Z",
-      "has_binaries": true
      }
     ],
-    "readme_hash": "1b64f45e20c33bf1",
+    "readme_hash": "c3d0bf3c37c8858c",
     "status_rows": []
    },
    "auto_phase": {
@@ -7235,25 +6277,30 @@
     "source": "manual"
    },
    "score": 62.5,
-   "areas_24h": {},
+   "areas_24h": {
+    "gpu": 2,
+    "perf": 2,
+    "docs": 1,
+    "shaders": 1
+   },
    "areas_7d": {
-    "gpu": 75,
-    "other": 60,
-    "docs": 47,
-    "loader": 39,
-    "perf": 27,
-    "shaders": 4,
+    "gpu": 77,
+    "other": 58,
+    "docs": 48,
+    "loader": 38,
+    "perf": 29,
+    "shaders": 5,
     "audio": 1,
     "input": 1,
     "vendor": 1
    },
-   "commits_24h": 0,
-   "commits_7d": 259,
+   "commits_24h": 3,
+   "commits_7d": 262,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
-     "n24": 0,
+     "n24": 3,
      "avg": 43.2,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
@@ -7429,7 +6476,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 281,
+     "h": 288,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -7557,7 +6604,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 325,
+     "h": 332,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -7737,7 +6784,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 292,
+     "h": 300,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -7917,7 +6964,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 221,
+     "h": 228,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -8093,7 +7140,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 212,
+     "h": 219,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -8219,7 +7266,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 278,
+     "h": 285,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -8290,7 +7337,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "omonkeyz/xbox-emulator",
-    "stars": 1832,
+    "stars": 1831,
     "forks": 115,
     "open_issues": 58,
     "language": "Rust",
@@ -8376,7 +7423,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 289,
+     "h": 296,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -8599,7 +7646,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 77,
+     "h": 85,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -9745,6 +8792,201 @@
  ],
  "items": [
   {
+   "id": "6eba9215106a25a5",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yfeihd/",
+   "created": "2026-12-07T21:01:01Z",
+   "kind": "video",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://external-preview.redd.it/ZRGNvV-RMaUr-HrcD8J7OUn5RhwvUHBsBnmf8MgkNqQ.jpeg?width=320&format=pjpg&auto=webp&s=9360daa61d7a8079812160247f57bcee9d574b9e",
+   "embed": "DV3VfMDTlyk",
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yfeihd",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "d2e5be9e8cf0a05d",
+   "source": "reddit",
+   "source_label": "r/GTA6",
+   "url": "https://www.reddit.com/r/GTA6/comments/1yfe5yf/",
+   "created": "2026-12-07T20:46:24Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yfe5yf",
+   "subreddit": "GTA6",
+   "credibility": "unverified"
+  },
+  {
+   "id": "a919d17d6caa3014",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yfdb3k/",
+   "created": "2026-12-07T20:10:58Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yfdb3k",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "fe64cb686925747d",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yfb4y0/",
+   "created": "2026-12-07T18:47:18Z",
+   "kind": "video",
+   "project": null,
+   "score": 6,
+   "comments": 4,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://external-preview.redd.it/eWg0bzlhcTJvNjZpMSFWkj6XPv4CAOz8JvR26DcNW4qFei6e7gFuYoGTRJvg.png?width=1080&format=pjpg&auto=webp&s=876a21a20ffbac32f3ce245774953a740f29e1e5",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yfb4y0",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "4eea8bc26fa3be5b",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@kr1s000@mastodon.online/117746340630835917",
+   "created": "2026-12-07T18:02:53Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "e604380d9f84ba90",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yf9y73/",
+   "created": "2026-12-07T18:02:03Z",
+   "kind": "image",
+   "project": null,
+   "score": 3,
+   "comments": 2,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://preview.redd.it/dfq6k9a0g66i1.jpeg?width=1080&auto=webp&s=8cd48a9e0d5172b75ededa7192abc021911986df",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yf9y73",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "48f8a0a9b80572b7",
+   "source": "lemmy",
+   "source_label": "Lemmy",
+   "url": "https://lemmy.world/post/55327108",
+   "created": "2026-12-07T15:20:40Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 110,
+   "comments": 17,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "2caf9f25e5e5c9f5",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@absolutegamer/117745684408286699",
+   "created": "2026-12-07T15:16:01Z",
+   "kind": "image",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/745/684/356/109/245/small/17c57651aa6a38dd.jpg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "854104d1d1233da9",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/notarealowl.hoot.gay/post/3n43ml7w3422y",
+   "created": "2026-12-07T15:11:03Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 3,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "bd0affa329e9928a",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/ancate.bsky.social/post/3n43me25vl22v",
+   "created": "2026-12-07T15:07:02Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 2,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
    "id": "8108cd65f51220b2",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -9752,7 +8994,7 @@
    "created": "2026-12-07T12:52:51Z",
    "kind": "discussion",
    "project": null,
-   "score": 6,
+   "score": 7,
    "comments": 1,
    "lang": null,
    "by_owner": false,
@@ -9791,7 +9033,7 @@
    "created": "2026-12-07T11:42:26Z",
    "kind": "discussion",
    "project": null,
-   "score": 2,
+   "score": 3,
    "comments": 0,
    "lang": null,
    "by_owner": false,
@@ -9807,7 +9049,7 @@
    "created": "2026-12-07T11:40:20Z",
    "kind": "image",
    "project": null,
-   "score": 0,
+   "score": 1,
    "comments": 0,
    "lang": null,
    "by_owner": false,
@@ -9830,12 +9072,23 @@
    "created": "2026-12-07T10:50:03Z",
    "kind": "discussion",
    "project": null,
-   "score": 1,
+   "score": 2,
    "comments": 1,
    "lang": null,
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "cfca310a5f1187ba",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
+   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
+   "embed": "3u3Cv_coscI",
+   "source": "youtube",
+   "source_label": "YouTube · Wolf from East",
+   "created": "2026-12-07T10:48:01Z",
    "credibility": "unverified"
   },
   {
@@ -9921,22 +9174,6 @@
    "headline": "GTA 6 provoca una caída histórica de los ingresos de Steam pese a no haberse lanzado todavía en PC"
   },
   {
-   "id": "376e4df68f0b01f6",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@nemo@manganiello.tech/117743717854893004",
-   "created": "2026-12-07T06:55:53Z",
-   "kind": "video",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://i.ytimg.com/vi/q6b9BFXGv1Q/hqdefault.jpg",
-   "embed": "q6b9BFXGv1Q",
-   "credibility": "unverified"
-  },
-  {
    "id": "ceb13ecb5a3c61f2",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -9952,22 +9189,6 @@
    "embed": null,
    "credibility": "community",
    "headline": "Unofficial GTA 6 PC port runs on Lenovo’s Legion Go S handheld"
-  },
-  {
-   "id": "0073f50ace1910be",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@techkrams/117743344481268101",
-   "created": "2026-12-07T05:20:56Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/743/344/449/451/240/small/c00aefc6bb59947d.png",
-   "embed": null,
-   "credibility": "unverified"
   },
   {
    "id": "8845358f42fe29b7",
@@ -9986,25 +9207,14 @@
    "credibility": "unverified"
   },
   {
-   "id": "17816edc736449be",
+   "id": "b07c68501d0e7709",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=mvvjxA1f_yM",
-   "thumb": "https://i.ytimg.com/vi/mvvjxA1f_yM/hqdefault.jpg",
-   "embed": "mvvjxA1f_yM",
+   "url": "https://www.youtube.com/watch?v=h300-r0czsc",
+   "thumb": "https://i.ytimg.com/vi/h300-r0czsc/hqdefault.jpg",
+   "embed": "h300-r0czsc",
    "source": "youtube",
-   "source_label": "YouTube · Unreal Fusion",
-   "created": "2026-12-06T14:32:25Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "07ac85ec38262d1d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=DouSZCq_oQs",
-   "thumb": "https://i.ytimg.com/vi/DouSZCq_oQs/hqdefault.jpg",
-   "embed": "DouSZCq_oQs",
-   "source": "youtube",
-   "source_label": "YouTube · SilentOP",
-   "created": "2026-12-06T14:32:23Z",
+   "source_label": "YouTube · D JOE",
+   "created": "2026-12-06T21:48:06Z",
    "credibility": "unverified"
   },
   {
@@ -10053,6 +9263,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "ac185d0aceb9fd54",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uetsGKEYPq0",
+   "thumb": "https://i.ytimg.com/vi/uetsGKEYPq0/hqdefault.jpg",
+   "embed": "uetsGKEYPq0",
+   "source": "youtube",
+   "source_label": "YouTube · Undocumented Behavior",
+   "created": "2026-12-05T21:48:12Z",
    "credibility": "unverified"
   },
   {
@@ -10433,7 +9654,7 @@
    "created": "2026-12-04T14:17:19Z",
    "kind": "discussion",
    "project": null,
-   "score": 72,
+   "score": 71,
    "comments": 2,
    "lang": null,
    "by_owner": false,
@@ -10763,23 +9984,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "bddad1727fa26cb9",
-   "source": "news",
-   "source_label": "pcgamer.com",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-   "created": "2026-12-03T23:18:34Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC"
-  },
-  {
    "id": "629a236e9c3061b6",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -10828,22 +10032,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "0e00638c3d49c75b",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/borgdad.bsky.social/post/3n3sczdr7zk2c",
-   "created": "2026-12-03T22:26:02Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
    "id": "213b3d7c5e5ace10",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -10860,67 +10048,14 @@
    "credibility": "unverified"
   },
   {
-   "id": "620ff27c89ecc3df",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/kzxcellent.live/post/3n3sbjsp3r22c",
-   "created": "2026-12-03T21:59:27Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1112,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "0b1ace2b8d73827a",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/masonicon.bsky.social/post/3n3s7qlbqo22i",
-   "created": "2026-12-03T21:27:26Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "1586201eca56e365",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/katielikescake.bsky.social/post/3n3s5nl75m22m",
-   "created": "2026-12-03T20:49:58Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 4,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "eefeb17e1b14f4be",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/walkingsex.bsky.social/post/3n3rya2ukos2l",
-   "created": "2026-12-03T19:12:56Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 3,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
+   "id": "846f109e00292fdb",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
+   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
+   "embed": "gjcfbzc7_ak",
+   "source": "youtube",
+   "source_label": "YouTube · Ozarcz",
+   "created": "2026-12-03T21:48:10Z",
    "credibility": "unverified"
   },
   {
@@ -11056,41 +10191,86 @@
    "headline": "GTA 6’s \"best\" PC port hits setback, as developer shares hilarious insight"
   },
   {
-   "id": "0fbbda7a587599d0",
-   "source": "news",
-   "source_label": "notebookcheck.net",
-   "url": "https://www.notebookcheck.net/Turtle-Beach-GTA-6-map-contest-awards-25-000-for-spotting-a-Leonida-palm-tree.1463483.0.html",
-   "created": "2026-12-01T08:00:00Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "Turtle Beach GTA 6 map contest awards $25,000 for spotting a Leonida palm tree"
-  },
-  {
-   "id": "6f55600062c8303b",
-   "source": "news",
-   "source_label": "pcgamesn.com",
-   "url": "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc",
-   "created": "2026-11-30T16:05:14Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "GTA 6's PC absence sends Red Dead Redemption 2 Steam numbers soaring"
+   "id": "eee0c28db76dbb8e",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
+   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
+   "embed": "7EEhrmG7HOY",
+   "source": "youtube",
+   "source_label": "YouTube · LMGClips",
+   "created": "2026-11-30T21:48:12Z",
+   "credibility": "unverified"
   }
  ],
  "events": [
+  {
+   "kind": "readme",
+   "created": "2026-12-07T21:43:42Z",
+   "url": "https://github.com/ToLIManl/VIctory-Hydra#readme",
+   "project": "victory-hydra",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "victory-hydra-readme-2026-12-07T21:43:42Z"
+  },
+  {
+   "kind": "readme",
+   "created": "2026-12-07T21:43:42Z",
+   "url": "https://github.com/fabionfsc/sixseven#readme",
+   "project": "sixseven",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "sixseven-readme-2026-12-07T21:43:42Z"
+  },
+  {
+   "kind": "commits",
+   "n": 6,
+   "areas": [
+    "docs",
+    "perf",
+    "gpu"
+   ],
+   "created": "2026-12-07T20:48:37Z",
+   "url": "https://github.com/ToLIManl/VIctory-Hydra/commits",
+   "project": "victory-hydra",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "victory-hydra-commits-2026-12-07T20:48:37Z"
+  },
+  {
+   "kind": "release",
+   "created": "2026-12-07T20:27:59Z",
+   "url": "https://github.com/ToLIManl/VIctory-Hydra/releases/tag/stage21",
+   "binaries": true,
+   "project": "victory-hydra",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "victory-hydra-release-2026-12-07T20:27:59Z"
+  },
+  {
+   "kind": "release",
+   "created": "2026-12-07T20:05:07Z",
+   "url": "https://github.com/fabionfsc/sixseven/releases/tag/v0.1.0-preview.30",
+   "binaries": true,
+   "project": "sixseven",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "sixseven-release-2026-12-07T20:05:07Z"
+  },
+  {
+   "kind": "commits",
+   "n": 3,
+   "areas": [
+    "gpu",
+    "perf",
+    "docs"
+   ],
+   "created": "2026-12-07T19:59:18Z",
+   "url": "https://github.com/fabionfsc/sixseven/commits",
+   "project": "sixseven",
+   "source": "github",
+   "credibility": "confirmed",
+   "id": "sixseven-commits-2026-12-07T19:59:18Z"
+  },
   {
    "kind": "readme",
    "created": "2026-12-06T04:20:31Z",
@@ -12434,30 +11614,49 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "five-star-recomp-commits-2026-11-30T22:42:11Z"
-  },
-  {
-   "kind": "commits",
-   "n": 48,
-   "areas": [
-    "loader",
-    "gpu",
-    "shaders"
-   ],
-   "created": "2026-11-30T20:03:39Z",
-   "url": "https://github.com/R0Y00/Xbox2Windows/commits",
-   "project": "xbox2windows",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "xbox2windows-commits-2026-11-30T20:03:39Z"
   }
  ],
  "weekly": [],
  "media": [
+  "2caf9f25e5e5c9f5",
+  "cfca310a5f1187ba",
   "2546ff51364753bd",
-  "17816edc736449be",
-  "07ac85ec38262d1d"
+  "b07c68501d0e7709",
+  "ac185d0aceb9fd54",
+  "846f109e00292fdb",
+  "eee0c28db76dbb8e"
  ],
  "media_items": [
+  {
+   "id": "2caf9f25e5e5c9f5",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@absolutegamer/117745684408286699",
+   "created": "2026-12-07T15:16:01Z",
+   "kind": "image",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/745/684/356/109/245/small/17c57651aa6a38dd.jpg",
+   "embed": null,
+   "credibility": "unverified",
+   "origin": "community"
+  },
+  {
+   "id": "cfca310a5f1187ba",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
+   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
+   "embed": "3u3Cv_coscI",
+   "source": "youtube",
+   "source_label": "YouTube · Wolf from East",
+   "created": "2026-12-07T10:48:01Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
   {
    "id": "2546ff51364753bd",
    "source": "mastodon",
@@ -12476,27 +11675,53 @@
    "origin": "community"
   },
   {
-   "id": "17816edc736449be",
+   "id": "b07c68501d0e7709",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=mvvjxA1f_yM",
-   "thumb": "https://i.ytimg.com/vi/mvvjxA1f_yM/hqdefault.jpg",
-   "embed": "mvvjxA1f_yM",
+   "url": "https://www.youtube.com/watch?v=h300-r0czsc",
+   "thumb": "https://i.ytimg.com/vi/h300-r0czsc/hqdefault.jpg",
+   "embed": "h300-r0czsc",
    "source": "youtube",
-   "source_label": "YouTube · Unreal Fusion",
-   "created": "2026-12-06T14:32:25Z",
+   "source_label": "YouTube · D JOE",
+   "created": "2026-12-06T21:48:06Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "07ac85ec38262d1d",
+   "id": "ac185d0aceb9fd54",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=DouSZCq_oQs",
-   "thumb": "https://i.ytimg.com/vi/DouSZCq_oQs/hqdefault.jpg",
-   "embed": "DouSZCq_oQs",
+   "url": "https://www.youtube.com/watch?v=uetsGKEYPq0",
+   "thumb": "https://i.ytimg.com/vi/uetsGKEYPq0/hqdefault.jpg",
+   "embed": "uetsGKEYPq0",
    "source": "youtube",
-   "source_label": "YouTube · SilentOP",
-   "created": "2026-12-06T14:32:23Z",
+   "source_label": "YouTube · Undocumented Behavior",
+   "created": "2026-12-05T21:48:12Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "846f109e00292fdb",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
+   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
+   "embed": "gjcfbzc7_ak",
+   "source": "youtube",
+   "source_label": "YouTube · Ozarcz",
+   "created": "2026-12-03T21:48:10Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "eee0c28db76dbb8e",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
+   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
+   "embed": "7EEhrmG7HOY",
+   "source": "youtube",
+   "source_label": "YouTube · LMGClips",
+   "created": "2026-11-30T21:48:12Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -12509,13 +11734,10 @@
   "cc068cad6f9ad718",
   "e6cbb71f2a04b992",
   "e6150df7da5ce4f0",
-  "bddad1727fa26cb9",
   "9aeba70503db7450",
   "cd86c6e7a241fa13",
   "3aa1cf7b1f42bc87",
-  "a84b43bb906b4336",
-  "0fbbda7a587599d0",
-  "6f55600062c8303b"
+  "a84b43bb906b4336"
  ],
  "external": [
   {
@@ -13439,7 +12661,7 @@
  ],
  "scam": {
   "networks": 7,
-  "copies": 266
+  "copies": 268
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -13621,10 +12843,49 @@
   },
   {
    "code": "clone",
+   "repo": "TellerStrait/GTA-6-KytyPS5-GTA6-GTAVI",
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "Guernica4u/GTA6-PC-Port-Archive",
    "reasons": [
     {
      "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "Tailmacboard/gta-6-pc-portable",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "PlaneShieldRivet/gta-6-pc-port",
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
     }
    ]
   },
@@ -13662,7 +12923,7 @@
   },
   {
    "code": "clone",
-   "repo": "luannzin/port-gellhorn",
+   "repo": "dexifried/cnf-launcher",
    "reasons": [
     {
      "code": "binaries"
@@ -13671,10 +12932,10 @@
   },
   {
    "code": "clone",
-   "repo": "CODE-THEJ/game-scarlett-master",
+   "repo": "luannzin/port-gellhorn",
    "reasons": [
     {
-     "code": "hosting"
+     "code": "binaries"
     }
    ]
   },
@@ -13801,7 +13062,7 @@
   },
   {
    "code": "dropped",
-   "n": 57
+   "n": 62
   }
  ],
  "trackers": [
@@ -13832,7 +13093,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-07T13:37:34.702Z",
+   "updated": "2026-12-07T19:38:56.878Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -13895,13 +13156,13 @@
     "date": "2026-12-01"
    }
   },
-  "scanned": 245
+  "scanned": 254
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 57,
-  "dropped_spoiler": 8,
-  "http_calls": 470
+  "dropped_legal": 62,
+  "dropped_spoiler": 9,
+  "http_calls": 479
  },
  "phase_changes": [
   {
@@ -14236,8 +13497,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-07T12:43:50Z",
-  "lag_h": 1.7,
+  "newest": "2026-12-07T21:01:01Z",
+  "lag_h": 0.7,
   "stale": false
  }
 }
