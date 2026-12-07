@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T07:49:14Z",
+ "generated": "2026-12-07T08:57:15Z",
  "offline": false,
  "projects": [
   {
@@ -1681,7 +1681,7 @@
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 207,
+    "commits_7d": 205,
     "commits_sampled": 200,
     "prs_open": 70,
     "prs_merged_24h": 0,
@@ -1784,18 +1784,18 @@
     "vendor": 4
    },
    "commits_24h": 0,
-   "commits_7d": 207,
+   "commits_7d": 205,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 34.5,
+     "avg": 34.2,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
      "code": "stale",
-     "h": 151,
+     "h": 152,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -1855,7 +1855,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "readmet3xt-lab/foxhound",
-    "stars": 3465,
+    "stars": 3464,
     "forks": 0,
     "open_issues": 401,
     "language": "Rust",
@@ -3771,7 +3771,7 @@
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 552,
+    "commits_7d": 549,
     "commits_sampled": 200,
     "prs_open": 71,
     "prs_merged_24h": 0,
@@ -3918,18 +3918,18 @@
     "other": 2
    },
    "commits_24h": 0,
-   "commits_7d": 552,
+   "commits_7d": 549,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 92.0,
+     "avg": 91.5,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
      "code": "stale",
-     "h": 89,
+     "h": 90,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
@@ -4538,7 +4538,7 @@
     },
     {
      "code": "stale",
-     "h": 102,
+     "h": 103,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -4915,7 +4915,7 @@
     },
     {
      "code": "stale",
-     "h": 104,
+     "h": 105,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -5336,7 +5336,7 @@
     },
     {
      "code": "stale",
-     "h": 82,
+     "h": 83,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -5586,7 +5586,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 88,
+     "h": 89,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -6225,7 +6225,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 184,
+     "h": 185,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -8236,7 +8236,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 275,
+     "h": 276,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -8364,7 +8364,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 318,
+     "h": 319,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -8544,7 +8544,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 286,
+     "h": 287,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -8724,7 +8724,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 215,
+     "h": 216,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -8900,7 +8900,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 206,
+     "h": 207,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -9026,7 +9026,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 271,
+     "h": 272,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -9098,7 +9098,7 @@
     "http_status": 200,
     "full_name": "omonkeyz/xbox-emulator",
     "stars": 1832,
-    "forks": 117,
+    "forks": 116,
     "open_issues": 58,
     "language": "Rust",
     "license": "GPL-3.0",
@@ -9183,7 +9183,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 282,
+     "h": 283,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -9406,7 +9406,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 71,
+     "h": 72,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -10552,6 +10552,62 @@
  ],
  "items": [
   {
+   "id": "4ce258fcc8415f8b",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yeyfpx/",
+   "created": "2026-12-07T08:53:26Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yeyfpx",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "72831e8c8b2881af",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@earningOnlineTech/117744080820962753",
+   "created": "2026-12-07T08:28:12Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/744/080/592/138/817/small/77e00b2592d5e3f0.jpg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "50121887771c2b62",
+   "source": "news",
+   "source_label": "vandal.elespanol.com",
+   "url": "https://vandal.elespanol.com/noticia/2026341003/gta-6-provoca-una-caida-historica-de-los-ingresos-de-steam-pese-a-no-haberse-lanzado-todavia-en-pc/",
+   "created": "2026-12-07T08:00:00Z",
+   "kind": "news",
+   "project": null,
+   "score": null,
+   "comments": null,
+   "lang": "es",
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "community",
+   "headline": "GTA 6 provoca una caída histórica de los ingresos de Steam pese a no haberse lanzado todavía en PC"
+  },
+  {
    "id": "376e4df68f0b01f6",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -10615,7 +10671,7 @@
    "created": "2026-12-07T05:23:37Z",
    "kind": "image",
    "project": null,
-   "score": 1,
+   "score": 2,
    "comments": 0,
    "lang": null,
    "by_owner": false,
@@ -10670,29 +10726,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "f12cdf6c00d66cae",
-   "source": "reddit",
-   "source_label": "r/GTA6",
-   "url": "https://www.reddit.com/r/GTA6/comments/1yerwyr/",
-   "created": "2026-12-07T02:42:34Z",
-   "kind": "image",
-   "project": null,
-   "score": 1,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yerwyr",
-   "subreddit": "GTA6",
-   "credibility": "unverified"
-  },
-  {
    "id": "8845358f42fe29b7",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -10709,49 +10742,14 @@
    "credibility": "unverified"
   },
   {
-   "id": "2f4990fcf2549c78",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yenfur/",
-   "created": "2026-12-06T23:06:24Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yenfur",
-   "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "4b224ca615fbf602",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yemspa/",
-   "created": "2026-12-06T22:36:58Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 0,
-   "comments": 6,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yemspa",
-   "subreddit": "GTA",
+   "id": "9cd300694234168a",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=E7wZt41JEoo",
+   "thumb": "https://i.ytimg.com/vi/E7wZt41JEoo/hqdefault.jpg",
+   "embed": "E7wZt41JEoo",
+   "source": "youtube",
+   "source_label": "YouTube · PC Benchmarks & Gaming",
+   "created": "2026-12-07T00:01:01Z",
    "credibility": "unverified"
   },
   {
@@ -10819,17 +10817,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "07ac85ec38262d1d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=DouSZCq_oQs",
-   "thumb": "https://i.ytimg.com/vi/DouSZCq_oQs/hqdefault.jpg",
-   "embed": "DouSZCq_oQs",
-   "source": "youtube",
-   "source_label": "YouTube · SilentOP",
-   "created": "2026-12-06T12:52:43Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "843be28c14a0a942",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -10869,7 +10856,7 @@
    "embed": "uetsGKEYPq0",
    "source": "youtube",
    "source_label": "YouTube · Undocumented Behavior",
-   "created": "2026-12-06T07:52:45Z",
+   "created": "2026-12-06T09:01:03Z",
    "credibility": "unverified"
   },
   {
@@ -10880,29 +10867,7 @@
    "embed": "H4z2tTe7M5s",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-06T07:52:43Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "d238f2ff9c8ebd61",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=JNY_Abi2dRo",
-   "thumb": "https://i.ytimg.com/vi/JNY_Abi2dRo/hqdefault.jpg",
-   "embed": "JNY_Abi2dRo",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-06T07:52:43Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "baffea769fa5fda6",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=tNhjhWSivCA",
-   "thumb": "https://i.ytimg.com/vi/tNhjhWSivCA/hqdefault.jpg",
-   "embed": "tNhjhWSivCA",
-   "source": "youtube",
-   "source_label": "YouTube · Tonk PC",
-   "created": "2026-12-06T07:52:39Z",
+   "created": "2026-12-06T09:01:01Z",
    "credibility": "unverified"
   },
   {
@@ -11887,17 +11852,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "846f109e00292fdb",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
-   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
-   "embed": "gjcfbzc7_ak",
-   "source": "youtube",
-   "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-03T07:52:45Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "cd86c6e7a241fa13",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -11980,17 +11934,6 @@
    "embed": null,
    "credibility": "community",
    "headline": "Turtle Beach GTA 6 map contest awards $25,000 for spotting a Leonida palm tree"
-  },
-  {
-   "id": "eee0c28db76dbb8e",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
-   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
-   "embed": "7EEhrmG7HOY",
-   "source": "youtube",
-   "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T07:52:47Z",
-   "credibility": "unverified"
   },
   {
    "id": "6f55600062c8303b",
@@ -13522,24 +13465,20 @@
  ],
  "weekly": [],
  "media": [
-  "07ac85ec38262d1d",
+  "9cd300694234168a",
   "ac185d0aceb9fd54",
-  "db7562ebd41978c8",
-  "d238f2ff9c8ebd61",
-  "baffea769fa5fda6",
-  "846f109e00292fdb",
-  "eee0c28db76dbb8e"
+  "db7562ebd41978c8"
  ],
  "media_items": [
   {
-   "id": "07ac85ec38262d1d",
+   "id": "9cd300694234168a",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=DouSZCq_oQs",
-   "thumb": "https://i.ytimg.com/vi/DouSZCq_oQs/hqdefault.jpg",
-   "embed": "DouSZCq_oQs",
+   "url": "https://www.youtube.com/watch?v=E7wZt41JEoo",
+   "thumb": "https://i.ytimg.com/vi/E7wZt41JEoo/hqdefault.jpg",
+   "embed": "E7wZt41JEoo",
    "source": "youtube",
-   "source_label": "YouTube · SilentOP",
-   "created": "2026-12-06T12:52:43Z",
+   "source_label": "YouTube · PC Benchmarks & Gaming",
+   "created": "2026-12-07T00:01:01Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -13552,7 +13491,7 @@
    "embed": "uetsGKEYPq0",
    "source": "youtube",
    "source_label": "YouTube · Undocumented Behavior",
-   "created": "2026-12-06T07:52:45Z",
+   "created": "2026-12-06T09:01:03Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -13565,65 +13504,14 @@
    "embed": "H4z2tTe7M5s",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-06T07:52:43Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "d238f2ff9c8ebd61",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=JNY_Abi2dRo",
-   "thumb": "https://i.ytimg.com/vi/JNY_Abi2dRo/hqdefault.jpg",
-   "embed": "JNY_Abi2dRo",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-06T07:52:43Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "baffea769fa5fda6",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=tNhjhWSivCA",
-   "thumb": "https://i.ytimg.com/vi/tNhjhWSivCA/hqdefault.jpg",
-   "embed": "tNhjhWSivCA",
-   "source": "youtube",
-   "source_label": "YouTube · Tonk PC",
-   "created": "2026-12-06T07:52:39Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "846f109e00292fdb",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
-   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
-   "embed": "gjcfbzc7_ak",
-   "source": "youtube",
-   "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-03T07:52:45Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "eee0c28db76dbb8e",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=7EEhrmG7HOY",
-   "thumb": "https://i.ytimg.com/vi/7EEhrmG7HOY/hqdefault.jpg",
-   "embed": "7EEhrmG7HOY",
-   "source": "youtube",
-   "source_label": "YouTube · LMGClips",
-   "created": "2026-12-01T07:52:47Z",
+   "created": "2026-12-06T09:01:01Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   }
  ],
  "press": [
+  "50121887771c2b62",
   "ceb13ecb5a3c61f2",
   "cc068cad6f9ad718",
   "e6cbb71f2a04b992",
@@ -14559,7 +14447,7 @@
  ],
  "scam": {
   "networks": 7,
-  "copies": 263
+  "copies": 264
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -14919,7 +14807,7 @@
   },
   {
    "code": "dropped",
-   "n": 60
+   "n": 59
   }
  ],
  "trackers": [
@@ -14950,7 +14838,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-07T04:31:43.726Z",
+   "updated": "2026-12-07T07:52:03.642Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -15017,9 +14905,9 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 60,
-  "dropped_spoiler": 20,
-  "http_calls": 467
+  "dropped_legal": 59,
+  "dropped_spoiler": 15,
+  "http_calls": 469
  },
  "phase_changes": [
   {
@@ -15354,8 +15242,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-07T06:36:04Z",
-  "lag_h": 1.2,
+  "newest": "2026-12-07T08:53:26Z",
+  "lag_h": 0.1,
   "stale": false
  }
 }
