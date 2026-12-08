@@ -1170,14 +1170,14 @@
   }
  },
  {
-  "t": "2026-11-30T11:46:18Z",
+  "t": "2026-11-30T23:44:50Z",
   "p": {
    "victory": {
     "phase": 5,
     "partial": false,
     "score": 70.0,
-    "stars": 14512,
-    "forks": 2664,
+    "stars": 14600,
+    "forks": 2693,
     "contributors": 137,
     "commits_24h": 0,
     "status": "stale"
@@ -1186,8 +1186,8 @@
     "phase": 5,
     "partial": false,
     "score": 70.0,
-    "stars": 586,
-    "forks": 109,
+    "stars": 595,
+    "forks": 111,
     "contributors": 28,
     "commits_24h": 0,
     "status": "stale"
@@ -1206,10 +1206,10 @@
     "phase": 5,
     "partial": true,
     "score": 62.5,
-    "stars": 8901,
-    "forks": 1247,
-    "contributors": 187,
-    "commits_24h": 189,
+    "stars": 8927,
+    "forks": 1249,
+    "contributors": 189,
+    "commits_24h": 88,
     "status": "active"
    },
    "five-star-recomp": {
@@ -1219,7 +1219,7 @@
     "stars": 233,
     "forks": 18,
     "contributors": 9,
-    "commits_24h": 181,
+    "commits_24h": 143,
     "status": "active"
    },
    "percyscarlett": {
@@ -1229,7 +1229,7 @@
     "stars": 51,
     "forks": 5,
     "contributors": 2,
-    "commits_24h": 4,
+    "commits_24h": 0,
     "status": "active"
    },
    "gta6-boottest": {
@@ -1246,10 +1246,10 @@
     "phase": 4,
     "partial": true,
     "score": 47.5,
-    "stars": 2078,
-    "forks": 248,
-    "contributors": 123,
-    "commits_24h": 221,
+    "stars": 2080,
+    "forks": 249,
+    "contributors": 126,
+    "commits_24h": 116,
     "status": "active"
    },
    "openscarlett-ce": {
@@ -1267,7 +1267,7 @@
     "partial": true,
     "score": 47.5,
     "stars": 106,
-    "forks": 16,
+    "forks": 17,
     "contributors": 6,
     "commits_24h": 0,
     "status": "stale"
@@ -1276,10 +1276,10 @@
     "phase": 4,
     "partial": true,
     "score": 47.5,
-    "stars": 409,
+    "stars": 416,
     "forks": 60,
-    "contributors": 39,
-    "commits_24h": 231,
+    "contributors": 40,
+    "commits_24h": 80,
     "status": "active"
    },
    "holy-interoperability": {
@@ -1300,13 +1300,13 @@
     "forks": 3,
     "contributors": 2,
     "commits_24h": 0,
-    "status": "active"
+    "status": "stale"
    },
    "g6recomp": {
     "phase": 2,
     "partial": false,
     "score": 25.0,
-    "stars": 16,
+    "stars": 17,
     "forks": 2,
     "contributors": 1,
     "commits_24h": 0,
@@ -1326,17 +1326,212 @@
     "phase": 1,
     "partial": false,
     "score": 20.0,
-    "stars": 3642,
-    "forks": 763,
-    "contributors": 1003,
-    "commits_24h": 271,
+    "stars": 3805,
+    "forks": 804,
+    "contributors": 1011,
+    "commits_24h": 284,
     "status": "active"
    },
    "xbox-emulator": {
     "phase": 1,
     "partial": false,
     "score": 20.0,
-    "stars": 1848,
+    "stars": 1841,
+    "forks": 120,
+    "contributors": 31,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "leonida-reforge": {
+    "phase": 1,
+    "partial": true,
+    "score": 10.0,
+    "stars": null,
+    "forks": null,
+    "contributors": null,
+    "commits_24h": 0,
+    "status": "missing"
+   },
+   "xvalkyrie": {
+    "phase": 1,
+    "partial": true,
+    "score": 10.0,
+    "stars": 247,
+    "forks": 15,
+    "contributors": 4,
+    "commits_24h": 5,
+    "status": "active"
+   }
+  }
+ },
+ {
+  "t": "2026-12-01T02:26:04Z",
+  "p": {
+   "victory": {
+    "phase": 5,
+    "partial": false,
+    "score": 70.0,
+    "stars": 14619,
+    "forks": 2694,
+    "contributors": 137,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "anyxboxx": {
+    "phase": 5,
+    "partial": false,
+    "score": 70.0,
+    "stars": 597,
+    "forks": 111,
+    "contributors": 28,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "palmwave": {
+    "phase": 5,
+    "partial": false,
+    "score": 70.0,
+    "stars": null,
+    "forks": null,
+    "contributors": null,
+    "commits_24h": 0,
+    "status": "missing"
+   },
+   "xcl": {
+    "phase": 5,
+    "partial": true,
+    "score": 62.5,
+    "stars": 8933,
+    "forks": 1250,
+    "contributors": 189,
+    "commits_24h": 83,
+    "status": "active"
+   },
+   "five-star-recomp": {
+    "phase": 5,
+    "partial": true,
+    "score": 62.5,
+    "stars": 233,
+    "forks": 18,
+    "contributors": 9,
+    "commits_24h": 135,
+    "status": "active"
+   },
+   "percyscarlett": {
+    "phase": 4,
+    "partial": false,
+    "score": 55.0,
+    "stars": 51,
+    "forks": 5,
+    "contributors": 2,
+    "commits_24h": 0,
+    "status": "active"
+   },
+   "gta6-boottest": {
+    "phase": 4,
+    "partial": true,
+    "score": 47.5,
+    "stars": 46,
+    "forks": 4,
+    "contributors": 1,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "xbox2windows": {
+    "phase": 4,
+    "partial": true,
+    "score": 47.5,
+    "stars": 2083,
+    "forks": 248,
+    "contributors": 126,
+    "commits_24h": 179,
+    "status": "active"
+   },
+   "openscarlett-ce": {
+    "phase": 4,
+    "partial": true,
+    "score": 47.5,
+    "stars": 102,
+    "forks": 5,
+    "contributors": 2,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "openscarlett": {
+    "phase": 4,
+    "partial": true,
+    "score": 47.5,
+    "stars": 107,
+    "forks": 17,
+    "contributors": 6,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "tuxbox": {
+    "phase": 4,
+    "partial": true,
+    "score": 47.5,
+    "stars": 416,
+    "forks": 60,
+    "contributors": 40,
+    "commits_24h": 60,
+    "status": "active"
+   },
+   "holy-interoperability": {
+    "phase": 3,
+    "partial": false,
+    "score": 40.0,
+    "stars": 10,
+    "forks": 0,
+    "contributors": 1,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "palmetto": {
+    "phase": 2,
+    "partial": false,
+    "score": 25.0,
+    "stars": 21,
+    "forks": 3,
+    "contributors": 2,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "g6recomp": {
+    "phase": 2,
+    "partial": false,
+    "score": 25.0,
+    "stars": 17,
+    "forks": 2,
+    "contributors": 1,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "g6shim": {
+    "phase": 2,
+    "partial": false,
+    "score": 25.0,
+    "stars": 12,
+    "forks": 2,
+    "contributors": 3,
+    "commits_24h": 0,
+    "status": "stale"
+   },
+   "leonida-continued": {
+    "phase": 1,
+    "partial": false,
+    "score": 20.0,
+    "stars": 3855,
+    "forks": 819,
+    "contributors": 1011,
+    "commits_24h": 279,
+    "status": "active"
+   },
+   "xbox-emulator": {
+    "phase": 1,
+    "partial": false,
+    "score": 20.0,
+    "stars": 1840,
     "forks": 121,
     "contributors": 31,
     "commits_24h": 0,
@@ -1356,10 +1551,10 @@
     "phase": 1,
     "partial": true,
     "score": 10.0,
-    "stars": 246,
+    "stars": 247,
     "forks": 15,
     "contributors": 4,
-    "commits_24h": 5,
+    "commits_24h": 0,
     "status": "active"
    }
   }
