@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:51:25Z",
+ "generated": "2026-12-08T07:33:35Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 171,
+     "h": 175,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -195,7 +195,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "readmet3xt-lab/foxhound",
-    "stars": 3438,
+    "stars": 3431,
     "forks": 1,
     "open_issues": 401,
     "language": "Rust",
@@ -2269,7 +2269,7 @@
     },
     {
      "code": "stale",
-     "h": 109,
+     "h": 113,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
@@ -2735,7 +2735,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "n-romanovich/NVIctory",
-    "stars": 37,
+    "stars": 36,
     "forks": 3,
     "open_issues": 1,
     "language": "Rust",
@@ -3044,7 +3044,7 @@
     },
     {
      "code": "stale",
-     "h": 124,
+     "h": 128,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -3465,7 +3465,7 @@
     },
     {
      "code": "stale",
-     "h": 102,
+     "h": 106,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -3561,63 +3561,11 @@
        "perf",
        "vendor"
       ]
-     },
-     {
-      "sha": "f7872e969f",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/f7872e969fda30750e14cee5130e6b1278b18aa7",
-      "date": "2026-12-01T04:38:16Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "83826498c0",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/83826498c01509ade253783dae8f173d56eb1fb5",
-      "date": "2026-12-01T04:38:16Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "7a8830f2be",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/7a8830f2beeafbfda57d6df7378c7c528937d70c",
-      "date": "2026-12-01T04:38:16Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "b084391848",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/b084391848602cf7db7e669636cc5632ba5fd65a",
-      "date": "2026-12-01T04:38:16Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "58f3e230ed",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/58f3e230ed76e47c06a0107be2e03706fc9ea0fe",
-      "date": "2026-12-01T04:38:16Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "perf",
-       "vendor"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 8,
-    "commits_sampled": 8,
+    "commits_7d": 3,
+    "commits_sampled": 3,
     "prs_open": 1,
     "prs_merged_24h": 0,
     "problem_issues": [
@@ -3652,20 +3600,20 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 7,
-    "loader": 7,
-    "audio": 4,
-    "perf": 4,
-    "vendor": 4,
-    "docs": 1
+    "audio": 3,
+    "gpu": 2,
+    "loader": 2,
+    "docs": 1,
+    "perf": 1,
+    "vendor": 1
    },
    "commits_24h": 0,
-   "commits_7d": 8,
+   "commits_7d": 3,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "stale",
-     "h": 108,
+     "h": 112,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -3986,7 +3934,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 62,
+     "h": 65,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -4039,7 +3987,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "rpatty-dev/PercyScarlett",
-    "stars": 57,
+    "stars": 58,
     "forks": 5,
     "open_issues": 3,
     "language": "Rust",
@@ -4179,7 +4127,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 204,
+     "h": 208,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -6198,7 +6146,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 295,
+     "h": 298,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -6326,7 +6274,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 338,
+     "h": 342,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -6506,7 +6454,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 306,
+     "h": 309,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -6686,7 +6634,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 235,
+     "h": 238,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -6862,7 +6810,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 226,
+     "h": 229,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -6988,7 +6936,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 291,
+     "h": 295,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -7145,7 +7093,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 302,
+     "h": 306,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -7368,7 +7316,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 91,
+     "h": 95,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -8514,6 +8462,77 @@
  ],
  "items": [
   {
+   "id": "2aed3d3b71d273ba",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@Crazypedia@mypocketpals.online/117749245796372868",
+   "created": "2026-12-08T06:21:43Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "1bae050778c9ed36",
+   "source": "reddit",
+   "source_label": "r/GTA6",
+   "url": "https://www.reddit.com/r/GTA6/comments/1yfoj7e/",
+   "created": "2026-12-08T04:49:20Z",
+   "kind": "video",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yfoj7e",
+   "subreddit": "GTA6",
+   "credibility": "unverified"
+  },
+  {
+   "id": "e2aedf13421b719a",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/nbctech.bsky.social/post/3n44yyaswod23",
+   "created": "2026-12-08T04:25:44Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "9e17794375d37cb2",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/tolandcreditcard.bsky.social/post/3n44y373zr22p",
+   "created": "2026-12-08T04:09:30Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
    "id": "bc9703493105225d",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -8537,8 +8556,8 @@
    "created": "2026-12-08T01:58:34Z",
    "kind": "image",
    "project": null,
-   "score": 1,
-   "comments": 0,
+   "score": 116,
+   "comments": 46,
    "lang": null,
    "by_owner": false,
    "thumb": "https://preview.redd.it/mdbq8gu0t86i1.jpeg?width=1080&auto=webp&s=b79cd8f5bb8969926ef1fb918c8a94111f563ecd",
@@ -8560,7 +8579,7 @@
    "created": "2026-12-08T00:51:27Z",
    "kind": "discussion",
    "project": null,
-   "score": 0,
+   "score": 1,
    "comments": 0,
    "lang": null,
    "by_owner": false,
@@ -8576,8 +8595,8 @@
    "created": "2026-12-08T00:48:17Z",
    "kind": "video",
    "project": null,
-   "score": 57,
-   "comments": 4,
+   "score": 139,
+   "comments": 10,
    "lang": null,
    "by_owner": false,
    "thumb": "https://external-preview.redd.it/MGRycWw3NjBnODZpMcklNbm-qrgCSWhWwuy_ubpNtnFVl0uEnJsq2P9fG7q6.png?width=1080&auto=webp&s=a9860639e5d65acd3e5f11529d6262c7bfd92fe2",
@@ -8589,17 +8608,6 @@
    "completeness": "partial",
    "post_id": "1yfjop5",
    "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "20c9023901d43675",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=4poEdsgXk9c",
-   "thumb": "https://i.ytimg.com/vi/4poEdsgXk9c/hqdefault.jpg",
-   "embed": "4poEdsgXk9c",
-   "source": "youtube",
-   "source_label": "YouTube · ANGEL4EVA",
-   "created": "2026-12-07T23:54:52Z",
    "credibility": "unverified"
   },
   {
@@ -8623,17 +8631,6 @@
    "completeness": "partial",
    "post_id": "1yfi432",
    "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "c2bcc78e75c03eca",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gllg7Lb-rro",
-   "thumb": "https://i.ytimg.com/vi/Gllg7Lb-rro/hqdefault.jpg",
-   "embed": "Gllg7Lb-rro",
-   "source": "youtube",
-   "source_label": "YouTube · D JOE",
-   "created": "2026-12-07T21:54:50Z",
    "credibility": "unverified"
   },
   {
@@ -8683,29 +8680,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "fe64cb686925747d",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yfb4y0/",
-   "created": "2026-12-07T18:47:18Z",
-   "kind": "video",
-   "project": null,
-   "score": 6,
-   "comments": 4,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://external-preview.redd.it/eWg0bzlhcTJvNjZpMSFWkj6XPv4CAOz8JvR26DcNW4qFei6e7gFuYoGTRJvg.png?width=1080&format=pjpg&auto=webp&s=876a21a20ffbac32f3ce245774953a740f29e1e5",
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yfb4y0",
-   "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
    "id": "4eea8bc26fa3be5b",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -8729,27 +8703,11 @@
    "created": "2026-12-07T15:20:40Z",
    "kind": "discussion",
    "project": null,
-   "score": 153,
-   "comments": 21,
+   "score": 181,
+   "comments": 27,
    "lang": null,
    "by_owner": false,
    "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "2caf9f25e5e5c9f5",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@absolutegamer/117745684408286699",
-   "created": "2026-12-07T15:16:01Z",
-   "kind": "image",
-   "project": null,
-   "score": 1,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/745/684/356/109/245/small/17c57651aa6a38dd.jpg",
    "embed": null,
    "credibility": "unverified"
   },
@@ -8818,17 +8776,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "cfca310a5f1187ba",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
-   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
-   "embed": "3u3Cv_coscI",
-   "source": "youtube",
-   "source_label": "YouTube · Wolf from East",
-   "created": "2026-12-07T10:54:46Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "09cb7224df41014d",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -8836,7 +8783,7 @@
    "created": "2026-12-07T10:50:03Z",
    "kind": "discussion",
    "project": null,
-   "score": 2,
+   "score": 3,
    "comments": 1,
    "lang": null,
    "by_owner": false,
@@ -8912,28 +8859,6 @@
    "headline": "Unofficial GTA 6 PC port runs on Lenovo’s Legion Go S handheld"
   },
   {
-   "id": "07ac85ec38262d1d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=DouSZCq_oQs",
-   "thumb": "https://i.ytimg.com/vi/DouSZCq_oQs/hqdefault.jpg",
-   "embed": "DouSZCq_oQs",
-   "source": "youtube",
-   "source_label": "YouTube · SilentOP",
-   "created": "2026-12-07T03:54:52Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "76c49602d695a2a9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=pTdCMo_49hs",
-   "thumb": "https://i.ytimg.com/vi/pTdCMo_49hs/hqdefault.jpg",
-   "embed": "pTdCMo_49hs",
-   "source": "youtube",
-   "source_label": "YouTube · Mega Ticker",
-   "created": "2026-12-07T03:54:46Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "8845358f42fe29b7",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -8989,29 +8914,7 @@
    "embed": "tNhjhWSivCA",
    "source": "youtube",
    "source_label": "YouTube · Tonk PC",
-   "created": "2026-12-06T03:54:48Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "d238f2ff9c8ebd61",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=JNY_Abi2dRo",
-   "thumb": "https://i.ytimg.com/vi/JNY_Abi2dRo/hqdefault.jpg",
-   "embed": "JNY_Abi2dRo",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-06T03:54:44Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "aa1d1f5f687ea4e0",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XuEWJh-vwVE",
-   "thumb": "https://i.ytimg.com/vi/XuEWJh-vwVE/hqdefault.jpg",
-   "embed": "XuEWJh-vwVE",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-06T03:54:44Z",
+   "created": "2026-12-06T07:36:58Z",
    "credibility": "unverified"
   },
   {
@@ -9157,17 +9060,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "ffc6da185adae12d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=I2_tuCqoyzs",
-   "thumb": "https://i.ytimg.com/vi/I2_tuCqoyzs/hqdefault.jpg",
-   "embed": "I2_tuCqoyzs",
-   "source": "youtube",
-   "source_label": "YouTube · YouMustPlayOfficial",
-   "created": "2026-12-05T03:54:46Z",
    "credibility": "unverified"
   },
   {
@@ -9524,6 +9416,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "373513487128d6b1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ev13Yydd18Q",
+   "thumb": "https://i.ytimg.com/vi/ev13Yydd18Q/hqdefault.jpg",
+   "embed": "ev13Yydd18Q",
+   "source": "youtube",
+   "source_label": "YouTube · Blade YT",
+   "created": "2026-12-04T07:36:54Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "d76d47c25848a79b",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -9781,22 +9684,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "c1c5e81b78f1597a",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/morningmoonmeme.bsky.social/post/3n3sf2ndcuk2f",
-   "created": "2026-12-03T23:02:33Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
    "id": "213b3d7c5e5ace10",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -9885,7 +9772,7 @@
    "embed": "1QiiZoe-Vgo",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-03T03:54:50Z",
+   "created": "2026-12-03T07:36:57Z",
    "credibility": "unverified"
   },
   {
@@ -9913,7 +9800,7 @@
    "created": "2026-12-03T00:02:36Z",
    "kind": "discussion",
    "project": null,
-   "score": 19,
+   "score": 20,
    "comments": 0,
    "lang": null,
    "by_owner": false,
@@ -11117,21 +11004,6 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "xbox2windows-commits-2026-12-01T11:22:50Z"
-  },
-  {
-   "kind": "commits",
-   "n": 6,
-   "areas": [
-    "gpu",
-    "shaders",
-    "loader"
-   ],
-   "created": "2026-12-01T07:22:30Z",
-   "url": "https://github.com/ivall/xcl/commits",
-   "project": "xcl",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "xcl-commits-2026-12-01T07:22:30Z"
   }
  ],
  "weekly": [
@@ -11139,16 +11011,8 @@
  ],
  "media": [
   "622d1c4cf76c87ca",
-  "20c9023901d43675",
-  "2caf9f25e5e5c9f5",
-  "c2bcc78e75c03eca",
-  "cfca310a5f1187ba",
-  "07ac85ec38262d1d",
-  "76c49602d695a2a9",
   "baffea769fa5fda6",
-  "d238f2ff9c8ebd61",
-  "aa1d1f5f687ea4e0",
-  "ffc6da185adae12d",
+  "373513487128d6b1",
   "fd91a9c716ff1b50"
  ],
  "media_items": [
@@ -11177,88 +11041,6 @@
    "origin": "community"
   },
   {
-   "id": "20c9023901d43675",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=4poEdsgXk9c",
-   "thumb": "https://i.ytimg.com/vi/4poEdsgXk9c/hqdefault.jpg",
-   "embed": "4poEdsgXk9c",
-   "source": "youtube",
-   "source_label": "YouTube · ANGEL4EVA",
-   "created": "2026-12-07T23:54:52Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "2caf9f25e5e5c9f5",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@absolutegamer/117745684408286699",
-   "created": "2026-12-07T15:16:01Z",
-   "kind": "image",
-   "project": null,
-   "score": 1,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/745/684/356/109/245/small/17c57651aa6a38dd.jpg",
-   "embed": null,
-   "credibility": "unverified",
-   "origin": "community"
-  },
-  {
-   "id": "c2bcc78e75c03eca",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gllg7Lb-rro",
-   "thumb": "https://i.ytimg.com/vi/Gllg7Lb-rro/hqdefault.jpg",
-   "embed": "Gllg7Lb-rro",
-   "source": "youtube",
-   "source_label": "YouTube · D JOE",
-   "created": "2026-12-07T21:54:50Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "cfca310a5f1187ba",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
-   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
-   "embed": "3u3Cv_coscI",
-   "source": "youtube",
-   "source_label": "YouTube · Wolf from East",
-   "created": "2026-12-07T10:54:46Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "07ac85ec38262d1d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=DouSZCq_oQs",
-   "thumb": "https://i.ytimg.com/vi/DouSZCq_oQs/hqdefault.jpg",
-   "embed": "DouSZCq_oQs",
-   "source": "youtube",
-   "source_label": "YouTube · SilentOP",
-   "created": "2026-12-07T03:54:52Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "76c49602d695a2a9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=pTdCMo_49hs",
-   "thumb": "https://i.ytimg.com/vi/pTdCMo_49hs/hqdefault.jpg",
-   "embed": "pTdCMo_49hs",
-   "source": "youtube",
-   "source_label": "YouTube · Mega Ticker",
-   "created": "2026-12-07T03:54:46Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
    "id": "baffea769fa5fda6",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=tNhjhWSivCA",
@@ -11266,46 +11048,20 @@
    "embed": "tNhjhWSivCA",
    "source": "youtube",
    "source_label": "YouTube · Tonk PC",
-   "created": "2026-12-06T03:54:48Z",
+   "created": "2026-12-06T07:36:58Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "d238f2ff9c8ebd61",
+   "id": "373513487128d6b1",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=JNY_Abi2dRo",
-   "thumb": "https://i.ytimg.com/vi/JNY_Abi2dRo/hqdefault.jpg",
-   "embed": "JNY_Abi2dRo",
+   "url": "https://www.youtube.com/watch?v=ev13Yydd18Q",
+   "thumb": "https://i.ytimg.com/vi/ev13Yydd18Q/hqdefault.jpg",
+   "embed": "ev13Yydd18Q",
    "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-06T03:54:44Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "aa1d1f5f687ea4e0",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=XuEWJh-vwVE",
-   "thumb": "https://i.ytimg.com/vi/XuEWJh-vwVE/hqdefault.jpg",
-   "embed": "XuEWJh-vwVE",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-06T03:54:44Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "ffc6da185adae12d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=I2_tuCqoyzs",
-   "thumb": "https://i.ytimg.com/vi/I2_tuCqoyzs/hqdefault.jpg",
-   "embed": "I2_tuCqoyzs",
-   "source": "youtube",
-   "source_label": "YouTube · YouMustPlayOfficial",
-   "created": "2026-12-05T03:54:46Z",
+   "source_label": "YouTube · Blade YT",
+   "created": "2026-12-04T07:36:54Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -11318,7 +11074,7 @@
    "embed": "1QiiZoe-Vgo",
    "source": "youtube",
    "source_label": "YouTube · John GodGames Emus",
-   "created": "2026-12-03T03:54:50Z",
+   "created": "2026-12-03T07:36:57Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -12257,7 +12013,7 @@
  ],
  "scam": {
   "networks": 7,
-  "copies": 268
+  "copies": 269
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -12461,12 +12217,6 @@
    "reasons": [
     {
      "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
     }
    ]
   },
@@ -12643,7 +12393,7 @@
   },
   {
    "code": "dropped",
-   "n": 62
+   "n": 60
   }
  ],
  "trackers": [
@@ -12674,7 +12424,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-08T01:32:10.336Z",
+   "updated": "2026-12-08T04:22:46.236Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -12741,8 +12491,8 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 62,
-  "dropped_spoiler": 8,
+  "dropped_legal": 60,
+  "dropped_spoiler": 11,
   "http_calls": 470
  },
  "phase_changes": [
@@ -13078,8 +12828,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-08T01:58:34Z",
-  "lag_h": 1.9,
+  "newest": "2026-12-08T04:49:20Z",
+  "lag_h": 2.7,
   "stale": false
  }
 }
