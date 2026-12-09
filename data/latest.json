@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:15:41Z",
+ "generated": "2026-12-09T01:28:52Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 188,
+     "h": 193,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -195,8 +195,8 @@
     "exists": true,
     "http_status": 200,
     "full_name": "readmet3xt-lab/foxhound",
-    "stars": 3417,
-    "forks": 1,
+    "stars": 3418,
+    "forks": 2,
     "open_issues": 401,
     "language": "Rust",
     "license": "GPL-3.0",
@@ -1060,1075 +1060,27 @@
       "areas": [
        "audio"
       ]
-     },
-     {
-      "sha": "8df2ba770a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/8df2ba770ac32bd95e52d6ce100c0e2685f9cfdc",
-      "date": "2026-12-02T01:28:39Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "40c316d8de",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/40c316d8dedc6c0568985dc0927c3ab23d48cf98",
-      "date": "2026-12-02T01:28:12Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "5a1f779a0a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/5a1f779a0a5392fc886d032e7625585d2c3ab0ff",
-      "date": "2026-12-02T01:25:08Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "804431e104",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/804431e10463d8ffbba453e06df90f21d97dfd96",
-      "date": "2026-12-02T01:25:08Z",
-      "areas": [
-       "audio",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "f063a59b45",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/f063a59b45e8b0d288fff845aea25bd28764d001",
-      "date": "2026-12-02T01:25:08Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "1b2678b04c",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/1b2678b04cc439b9c9d14819413d2636427d5de9",
-      "date": "2026-12-02T01:25:07Z",
-      "areas": [
-       "audio",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "1ca4805b03",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/1ca4805b030bb17542ec0b42142475cfd601db3e",
-      "date": "2026-12-02T01:25:07Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "6ddd83ea32",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/6ddd83ea32fc0f788294a13394d29062faefb24e",
-      "date": "2026-12-02T01:25:07Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "6571d61938",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/6571d6193865bb9f8baa3cc1faab346cdfc6b5bd",
-      "date": "2026-12-02T01:25:07Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "55e804cb68",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/55e804cb684789fbc34aa6769729e1e181786dcb",
-      "date": "2026-12-02T01:25:06Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "e341893fc2",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/e341893fc290ea8d4ecf83a4f4620fca1ccc867e",
-      "date": "2026-12-02T01:25:06Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "3de78fe028",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/3de78fe0285e08491ef8eeee9631e1d1255df40c",
-      "date": "2026-12-02T01:25:06Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "8ac663422e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/8ac663422e7b690b9d63b1910e46a0576e1293a1",
-      "date": "2026-12-02T01:25:05Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "83dca1b595",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/83dca1b595cd25c51299fb7951cd458f9524a101",
-      "date": "2026-12-02T01:25:05Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "658b770ac4",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/658b770ac4980fc5ce509377fae049dc2a6e3cce",
-      "date": "2026-12-02T01:25:05Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "b7fc457a6d",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/b7fc457a6db1d42f85dedb21034ebdc7df3a9586",
-      "date": "2026-12-02T01:25:04Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "304f946437",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/304f94643793a82e6c7e3ffbd417e20fb29dd549",
-      "date": "2026-12-02T01:25:04Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "a5e7922b67",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a5e7922b678cf038c86f48b87a27c69b24d6c513",
-      "date": "2026-12-02T01:25:04Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "84981b8436",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/84981b8436fd2aa12a9d2953bcc3a1f30fc5abaf",
-      "date": "2026-12-02T01:25:04Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "6ef186e2a2",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/6ef186e2a2f722c465c6f7e0c84b7438bc8451c9",
-      "date": "2026-12-02T01:25:03Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "9b86de2337",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/9b86de2337cdf43be8613927f3dd398eb398f98c",
-      "date": "2026-12-02T01:25:03Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "db48ca30dc",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/db48ca30dc123ac5a445253167b3c8ed17e2c36b",
-      "date": "2026-12-02T01:25:03Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "bbd838b811",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/bbd838b81179db5c2fa7f5ff8c59cc3f761a2bda",
-      "date": "2026-12-02T01:25:02Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "7d605141b7",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/7d605141b71c5e31ae9f1fd36894f9160a35ddcd",
-      "date": "2026-12-02T01:24:47Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "bcba3555ba",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/bcba3555ba3d91ef85081e0bfb3e8204c370f3da",
-      "date": "2026-12-02T01:24:47Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "862e4b24f0",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/862e4b24f047f7bd50ef69febfd680d048e839d9",
-      "date": "2026-12-02T01:24:30Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "fb2e4ab459",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/fb2e4ab45928dfc23179e720135b2200a95a0e51",
-      "date": "2026-12-02T01:24:29Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "cb29015057",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/cb29015057006b62307d88f923c18fe5ee5c2f85",
-      "date": "2026-12-02T01:24:29Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "39de15d95d",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/39de15d95d81416d4b0bcb50d738cca53f8e12a6",
-      "date": "2026-12-02T01:24:29Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "b69720df1a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/b69720df1ae0f6aef22fda30462c07ae29bff644",
-      "date": "2026-12-02T01:24:28Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "f3d6333be7",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/f3d6333be7ad6ae2dfb97a7940240af7315034cf",
-      "date": "2026-12-02T01:24:28Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "40dc11b2cc",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/40dc11b2ccc9ee78e6309948fa1c6a6fa73471fe",
-      "date": "2026-12-02T01:24:27Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "e10d6b4585",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/e10d6b45852b3cf0d9431c6295160a45e1c651f4",
-      "date": "2026-12-02T01:24:27Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "4b1b8da57c",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/4b1b8da57ce1a8c5f66a3764ac80997fc853be6e",
-      "date": "2026-12-02T01:24:27Z",
-      "areas": [
-       "audio",
-       "input",
-       "loader"
-      ]
-     },
-     {
-      "sha": "ffba3b76b2",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/ffba3b76b2ecedadc24a101d6955714245cf024d",
-      "date": "2026-12-02T01:24:27Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "aad54d55c3",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/aad54d55c3226f44e291f2ce2955172b59ba4dae",
-      "date": "2026-12-02T00:52:16Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "input",
-       "docs"
-      ]
-     },
-     {
-      "sha": "9ba8decf89",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/9ba8decf89167021836405b34f939005423b3526",
-      "date": "2026-12-02T00:52:15Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "51241287c2",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/51241287c26e1f2aaa0a19a0e6182ac43e69fbdd",
-      "date": "2026-12-02T00:51:46Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "1370335ea7",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/1370335ea7dfb9345fbcb32df90805e79f44c02b",
-      "date": "2026-12-02T00:19:51Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "a019d11c0b",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a019d11c0b83ab51b269b1fe457b5ffbae30927c",
-      "date": "2026-12-02T00:19:51Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "59ce36191f",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/59ce36191ff68f1113f1369c26153bca2d19e83c",
-      "date": "2026-12-02T00:19:18Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "dfa9f722c5",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/dfa9f722c5e624231b744a774dc6b362c4d4f8c1",
-      "date": "2026-12-02T00:11:11Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "perf"
-      ]
-     },
-     {
-      "sha": "ee9ecf4c7e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/ee9ecf4c7e2c5a6ef6105bb4cedd0436bdc7e7ab",
-      "date": "2026-12-02T00:11:11Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "4f263a532a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/4f263a532a7202c64e93a23600329a8d1567acc1",
-      "date": "2026-12-02T00:11:11Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "6ff03f63c8",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/6ff03f63c850f1f3e5de16a07987d16a6352fc09",
-      "date": "2026-12-02T00:11:10Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "df88866f41",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/df88866f4138f11c0bbf38ee1f808d250927d74b",
-      "date": "2026-12-02T00:11:10Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "31ca09ef53",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/31ca09ef530ba55098bb6256d8ac90d66c8267d1",
-      "date": "2026-12-02T00:11:09Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "200fdcc5f2",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/200fdcc5f280bda79cf309305ed6655619b9ec57",
-      "date": "2026-12-02T00:11:09Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "001958df19",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/001958df192a2503eadcef3a6e4c17ec9f6f84fc",
-      "date": "2026-12-02T00:09:43Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "ed6e29c1e4",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/ed6e29c1e411040fe698a999ea0c11921e5ed715",
-      "date": "2026-12-02T00:09:19Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "a283cfff8a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a283cfff8a599d6376a4444f1f270b1d0a804300",
-      "date": "2026-12-02T00:09:19Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "5b56f6e898",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/5b56f6e8984c668dd43772de9fae3024114f26f5",
-      "date": "2026-12-02T00:08:26Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "96174c82ca",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/96174c82ca94a4a001c425c70584453cd9ddacfa",
-      "date": "2026-12-02T00:07:59Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "3fc98c0ae6",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/3fc98c0ae6b42e05dbd6a62510f81ec30d972b16",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "c7b98fab2e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/c7b98fab2eb852dec5d3ad88cc181b9d4032e9e8",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "a83c787373",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a83c78737356bff534c44e11c35749b385d268fb",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "19c30df818",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/19c30df81852dcb853c3500fce4e1707d38066d2",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "f418ce584f",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/f418ce584f037a2763f69b221a383faa161218b0",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "481db07d9a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/481db07d9af8850c42146767aab55f88a344a27f",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "618da3c563",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/618da3c5634e0e2f322155bd03b5ab30bb32cef2",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "116546b398",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/116546b398d920ad92fed7604f9bd58e03d0b2af",
-      "date": "2026-12-02T00:07:28Z",
-      "areas": [
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "be11465ed5",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/be11465ed511b7fedea178cb8f8b49ae842e03a5",
-      "date": "2026-12-01T23:51:22Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "62ed99b011",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/62ed99b0119c54570363aa2d989b3cf57a529fa0",
-      "date": "2026-12-01T23:47:24Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "f2ab2987ce",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/f2ab2987ce3f4254ace4f0cb308f43da5ef9fcd8",
-      "date": "2026-12-01T23:44:12Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "7f9ca014fb",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/7f9ca014fb02bc2e88d852de9aaca35beeb5c7c3",
-      "date": "2026-12-01T23:44:12Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "dab860d05a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/dab860d05a7db8594a27cb3a32f86a29903b4857",
-      "date": "2026-12-01T23:44:12Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "ef7ca6f2ce",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/ef7ca6f2ce832aa9b7b4515748ac8c5b8e22819e",
-      "date": "2026-12-01T23:44:12Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "a8f6c5a8fe",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a8f6c5a8feb23bc94a2c89676a59ec836fe38f1e",
-      "date": "2026-12-01T23:44:12Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "bdf48992e7",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/bdf48992e79aa0ac5a701ad30768675e3cb5fe0c",
-      "date": "2026-12-01T23:44:12Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "6df255daa3",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/6df255daa3535369baf82f3eebc1395fbd4b0e1e",
-      "date": "2026-12-01T23:44:12Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "bf7c959496",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/bf7c959496baecc1099374ffed9ac26d13bf092e",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "f984a4b351",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/f984a4b351c168735dcabb66ad8175c6bb7f795b",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "90d3d1ce17",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/90d3d1ce178af673abe617a648084b58e92e2c32",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "82f0a99da0",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/82f0a99da018f9a77a2ca2e90397ec6b396868b9",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "a5b389a623",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a5b389a623127659eb1f5f6b6b038d8f725dde9d",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "ac0c9ad601",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/ac0c9ad6010b6a87754cb457c5f02b81b8c98670",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "175442d830",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/175442d8307c3be94379244e9453293030ba80b3",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "49fb27524e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/49fb27524ed7fa01bad8868167777abd06615967",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "a98bdb87cb",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a98bdb87cb367a3c3c43cbee038f52d1de7f4e5b",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "615cbdb320",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/615cbdb32073c76f3ba93f591e8732cdfbca7c55",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "cb5ec9230b",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/cb5ec9230b1ad39fd4c55992dcd5b914d5f4edd9",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "audio",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "29f64bc3a8",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/29f64bc3a8f09cda1a63fa11ea620268390b9b63",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "4c76205b09",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/4c76205b090b560a73426cfaf88847b34f00e0d1",
-      "date": "2026-12-01T23:44:11Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "95c5fac788",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/95c5fac7886c3f7f644511df50ce5541774b8087",
-      "date": "2026-12-01T23:44:10Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "358d4270e4",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/358d4270e4956c56e87a23d521ac610885aaf501",
-      "date": "2026-12-01T23:44:10Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "94aea80a44",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/94aea80a4441583c825cc13ed55670d30dab1076",
-      "date": "2026-12-01T23:44:10Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "5c2a370541",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/5c2a370541381b358a9f8131df317ba883edac0f",
-      "date": "2026-12-01T23:44:10Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "e922ac0a0e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/e922ac0a0e00e3e6e8f8f361fba561b31de0160e",
-      "date": "2026-12-01T23:42:06Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "8713051fcd",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/8713051fcd64ea7809904fc8d00014afb31e151c",
-      "date": "2026-12-01T23:42:06Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "loader",
-       "perf",
-       "vendor"
-      ]
-     },
-     {
-      "sha": "462c20d505",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/462c20d5053554faf4f48e5a22233826a8397afb",
-      "date": "2026-12-01T23:42:06Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "8692e90ae9",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/8692e90ae9b628211fd64b1c1db12bd993ac7c02",
-      "date": "2026-12-01T23:42:05Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "a65bd9b632",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/a65bd9b632274fd7b14127a9c4822063b2c3e906",
-      "date": "2026-12-01T23:37:30Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "5884b9a100",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/5884b9a100ab3ea46054d2e15e3eb3d15d6737ee",
-      "date": "2026-12-01T23:36:02Z",
-      "areas": [
-       "audio",
-       "perf"
-      ]
-     },
-     {
-      "sha": "fa38e5e169",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/fa38e5e1691f0a44abbf50278aa63dbca4fdadc4",
-      "date": "2026-12-01T23:32:16Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "243a53eca5",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/243a53eca56b2031fc02f086ba8ee6e1926e15df",
-      "date": "2026-12-01T23:31:45Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "5853406c98",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/5853406c98292518ea53ff8975343ffc403af7dc",
-      "date": "2026-12-01T23:31:45Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "ee2cc1f17f",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/ee2cc1f17f5cbc7e8da1299de822f9c36440df38",
-      "date": "2026-12-01T23:31:45Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "c187c1582e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/c187c1582e91e936d8e5b5b6d81c34c115fafd28",
-      "date": "2026-12-01T23:31:45Z",
-      "areas": [
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "e05c079264",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/e05c079264f785e23f0e3b2d062086060e9a443e",
-      "date": "2026-12-01T23:31:45Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "47d83bc5d8",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/47d83bc5d8d3749ab2e8e872a25d59cea0f4494b",
-      "date": "2026-12-01T23:31:45Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "0ae5da333e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/0ae5da333e6569e3c6f9c3b186a21ae68b5bd87a",
-      "date": "2026-12-01T23:31:44Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "cb1283d65b",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/cb1283d65ba8dc43ec518db3490474bafd40ea84",
-      "date": "2026-12-01T23:31:44Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "e8b5f8ef29",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/e8b5f8ef292485d4fb967b7ed18cd62f9fcd882d",
-      "date": "2026-12-01T23:26:11Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "77a10786cd",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/77a10786cd6011f4a21d7190d36e8845b3600eac",
-      "date": "2026-12-01T23:16:47Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "aa01517a32",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/aa01517a3284263968b71441db514ff6e971e329",
-      "date": "2026-12-01T23:04:44Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "e74f38b014",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/e74f38b01417c690f4e9430e14268956fe4e7a6d",
-      "date": "2026-12-01T23:03:15Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "d88be9c043",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/d88be9c0432c2818db0db9bdc678a02f10d713aa",
-      "date": "2026-12-01T22:51:55Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "51dbd6b28b",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/51dbd6b28b60c2345ef594ceb2500f078836e60b",
-      "date": "2026-12-01T22:51:55Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "b1e3d5e1e6",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/b1e3d5e1e672c4ef3956a2ce2bb333de031031dc",
-      "date": "2026-12-01T22:51:55Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "b31f611e81",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/b31f611e813173a8784cbf1c504ea9a458980870",
-      "date": "2026-12-01T22:51:55Z",
-      "areas": [
-       "audio"
-      ]
-     },
-     {
-      "sha": "815a762de2",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/815a762de21fe60cb7a5f836f4e50e413f67546f",
-      "date": "2026-12-01T22:50:49Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "loader"
-      ]
-     },
-     {
-      "sha": "674cb13e8e",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/674cb13e8e768d3e911f6e1e9a328b5d080b7e08",
-      "date": "2026-12-01T22:50:17Z",
-      "areas": [
-       "shaders",
-       "audio"
-      ]
-     },
-     {
-      "sha": "2776e2da43",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/2776e2da432d066dd589dcfadd8d40638a33e1d9",
-      "date": "2026-12-01T22:50:17Z",
-      "areas": [
-       "shaders",
-       "audio",
-       "loader",
-       "vendor"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 324,
-    "commits_sampled": 200,
+    "commits_7d": 87,
+    "commits_sampled": 87,
     "prs_open": 71,
     "prs_merged_24h": 0,
     "problem_issues": [
+     {
+      "number": 426,
+      "url": "https://github.com/readmet3xt-lab/foxhound/issues/426",
+      "keywords": [
+       "nvidia"
+      ]
+     },
      {
       "number": 216,
       "url": "https://github.com/readmet3xt-lab/foxhound/issues/216",
       "keywords": [
        "crash",
        "tdr",
-       "nvidia"
-      ]
-     },
-     {
-      "number": 426,
-      "url": "https://github.com/readmet3xt-lab/foxhound/issues/426",
-      "keywords": [
        "nvidia"
       ]
      },
@@ -2249,29 +1201,29 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "audio": 198,
-    "loader": 82,
-    "gpu": 57,
-    "shaders": 54,
-    "docs": 42,
-    "perf": 37,
-    "vendor": 18,
-    "input": 11,
-    "other": 2
+    "audio": 86,
+    "loader": 41,
+    "gpu": 33,
+    "docs": 26,
+    "shaders": 18,
+    "perf": 18,
+    "vendor": 12,
+    "input": 9,
+    "other": 1
    },
    "commits_24h": 0,
-   "commits_7d": 324,
+   "commits_7d": 87,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "activity_down",
      "n24": 0,
-     "avg": 54.0,
+     "avg": 14.5,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
      "code": "stale",
-     "h": 125,
+     "h": 131,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
@@ -2331,7 +1283,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "ToLIManl/VIctory-Hydra",
-    "stars": 191,
+    "stars": 192,
     "forks": 30,
     "open_issues": 10,
     "language": "Rust",
@@ -2507,7 +1459,7 @@
       ]
      }
     ],
-    "commits_24h": 6,
+    "commits_24h": 0,
     "commits_7d": 16,
     "commits_sampled": 16,
     "prs_open": 4,
@@ -2597,16 +1549,7 @@
     "source": "manual"
    },
    "score": 85.0,
-   "areas_24h": {
-    "docs": 6,
-    "perf": 3,
-    "gpu": 2,
-    "loader": 2,
-    "vendor": 2,
-    "shaders": 2,
-    "audio": 1,
-    "input": 1
-   },
+   "areas_24h": {},
    "areas_7d": {
     "docs": 12,
     "gpu": 7,
@@ -2618,16 +1561,9 @@
     "input": 3,
     "other": 1
    },
-   "commits_24h": 6,
+   "commits_24h": 0,
    "commits_7d": 16,
-   "signals_good": [
-    {
-     "code": "activity_up",
-     "n24": 6,
-     "avg": 1.7,
-     "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
-    }
-   ],
+   "signals_good": [],
    "signals_bad": [
     {
      "code": "crash_issues",
@@ -3007,7 +1943,7 @@
     },
     {
      "code": "stale",
-     "h": 140,
+     "h": 146,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -3295,92 +2231,11 @@
        "gpu",
        "perf"
       ]
-     },
-     {
-      "sha": "3509cc689d",
-      "url": "https://github.com/Lkxex/LucVIa/commit/3509cc689d4697661a6ab87a10ceaabd27f59409",
-      "date": "2026-12-02T00:42:57Z",
-      "areas": [
-       "perf",
-       "docs"
-      ]
-     },
-     {
-      "sha": "64097fd299",
-      "url": "https://github.com/Lkxex/LucVIa/commit/64097fd299cfcbaa5a6e48e3a67284059c2adade",
-      "date": "2026-12-02T00:41:10Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "401ad4d3ed",
-      "url": "https://github.com/Lkxex/LucVIa/commit/401ad4d3ed435abec9a8e40698e460e68d415e25",
-      "date": "2026-12-02T00:38:16Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "e573f2dd45",
-      "url": "https://github.com/Lkxex/LucVIa/commit/e573f2dd456c694c00d0500f96286ec76e33b039",
-      "date": "2026-12-01T23:46:47Z",
-      "areas": [
-       "gpu",
-       "perf"
-      ]
-     },
-     {
-      "sha": "5aac128337",
-      "url": "https://github.com/Lkxex/LucVIa/commit/5aac12833758cf53bacfeca578ce6df16602fb32",
-      "date": "2026-12-01T23:19:15Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "ce1c343f76",
-      "url": "https://github.com/Lkxex/LucVIa/commit/ce1c343f765bcfe3ec078cf425fcd5978683749f",
-      "date": "2026-12-01T22:39:49Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "69e930ef90",
-      "url": "https://github.com/Lkxex/LucVIa/commit/69e930ef901c41c0473b82031b96ccf5f65fb23d",
-      "date": "2026-12-01T22:22:05Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "c0e4ff422b",
-      "url": "https://github.com/Lkxex/LucVIa/commit/c0e4ff422b7c44ac131c104dc37210fdb45efa66",
-      "date": "2026-12-01T22:17:13Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "73af55bf77",
-      "url": "https://github.com/Lkxex/LucVIa/commit/73af55bf77c2c29ffc4ffda5b2d2f96fe559d085",
-      "date": "2026-12-01T21:59:17Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "input",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 32,
-    "commits_sampled": 32,
+    "commits_7d": 23,
+    "commits_sampled": 23,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -3406,29 +2261,22 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 20,
-    "perf": 16,
-    "docs": 6,
-    "other": 5,
-    "vendor": 5,
-    "shaders": 4,
-    "loader": 4,
-    "audio": 2,
-    "input": 1
+    "gpu": 17,
+    "perf": 13,
+    "vendor": 4,
+    "shaders": 3,
+    "other": 3,
+    "docs": 2,
+    "loader": 2,
+    "audio": 1
    },
    "commits_24h": 0,
-   "commits_7d": 32,
+   "commits_7d": 23,
    "signals_good": [],
    "signals_bad": [
     {
-     "code": "activity_down",
-     "n24": 0,
-     "avg": 5.3,
-     "evidence": "https://github.com/Lkxex/LucVIa/commits"
-    },
-    {
      "code": "stale",
-     "h": 119,
+     "h": 124,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -3563,7 +2411,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 124,
+     "h": 130,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -3778,31 +2626,11 @@
        "vendor",
        "docs"
       ]
-     },
-     {
-      "sha": "1ec1789300",
-      "url": "https://github.com/TeoAra/ArcLab/commit/1ec17893000bb52298756eff95e8cde065fcf052",
-      "date": "2026-12-02T01:29:56Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
-     },
-     {
-      "sha": "945c07f731",
-      "url": "https://github.com/TeoAra/ArcLab/commit/945c07f731c3b4a98c1a6dcb48bfd3c1cdca0e87",
-      "date": "2026-12-02T01:28:56Z",
-      "areas": [
-       "gpu",
-       "loader",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 18,
-    "commits_sampled": 18,
+    "commits_7d": 16,
+    "commits_sampled": 16,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -3833,20 +2661,20 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 18,
-    "docs": 15,
-    "loader": 3,
+    "gpu": 16,
+    "docs": 13,
     "vendor": 2,
+    "loader": 1,
     "perf": 1,
     "shaders": 1
    },
    "commits_24h": 0,
-   "commits_7d": 18,
+   "commits_7d": 16,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "stale",
-     "h": 78,
+     "h": 83,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -4039,7 +2867,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 220,
+     "h": 226,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -5654,147 +4482,11 @@
       "areas": [
        "other"
       ]
-     },
-     {
-      "sha": "7db9d2950c",
-      "url": "https://github.com/fabionfsc/sixseven/commit/7db9d2950c5b7a3e515645da46ece7eacaa49a04",
-      "date": "2026-12-02T00:13:43Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "9d1b3c0c36",
-      "url": "https://github.com/fabionfsc/sixseven/commit/9d1b3c0c363f337ae52e93b73749d971e038ee91",
-      "date": "2026-12-02T00:07:51Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "23d1fa5dc7",
-      "url": "https://github.com/fabionfsc/sixseven/commit/23d1fa5dc701ffdeb61cc50beeb2090ccb49a81a",
-      "date": "2026-12-02T00:02:49Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "eae0e4bf0c",
-      "url": "https://github.com/fabionfsc/sixseven/commit/eae0e4bf0c5d92ad46359c731addc1dfc5956818",
-      "date": "2026-12-01T23:55:13Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "69a1a98963",
-      "url": "https://github.com/fabionfsc/sixseven/commit/69a1a98963cf9198f118c28492cc4b2dd6b63dc1",
-      "date": "2026-12-01T23:45:57Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "00cf3ac042",
-      "url": "https://github.com/fabionfsc/sixseven/commit/00cf3ac04287f0c95eb82c0e7f2c4005fd20f2ff",
-      "date": "2026-12-01T23:43:39Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "b4deba875d",
-      "url": "https://github.com/fabionfsc/sixseven/commit/b4deba875d8535065bf5305c52fe16c43a561b00",
-      "date": "2026-12-01T23:40:26Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "059229a30f",
-      "url": "https://github.com/fabionfsc/sixseven/commit/059229a30fe4ffe880a510998dbcf418f054575a",
-      "date": "2026-12-01T23:29:30Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "6e3e2b0b39",
-      "url": "https://github.com/fabionfsc/sixseven/commit/6e3e2b0b39d51a076df6c2c46e8032b798f17786",
-      "date": "2026-12-01T23:28:28Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "98c2df6754",
-      "url": "https://github.com/fabionfsc/sixseven/commit/98c2df67544d213e79a96e92ab7a10b1b013c31c",
-      "date": "2026-12-01T23:22:30Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "120b34256c",
-      "url": "https://github.com/fabionfsc/sixseven/commit/120b34256cb3146a6f588810646e8bf0fd31640e",
-      "date": "2026-12-01T23:15:10Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "e9a105ae1b",
-      "url": "https://github.com/fabionfsc/sixseven/commit/e9a105ae1b131a37f7458fb27e18f6627d3ae657",
-      "date": "2026-12-01T23:09:46Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "08c8db3d19",
-      "url": "https://github.com/fabionfsc/sixseven/commit/08c8db3d1994f5b96850ff28ef56eec4e66a5b5a",
-      "date": "2026-12-01T23:03:39Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "a089d7f9f8",
-      "url": "https://github.com/fabionfsc/sixseven/commit/a089d7f9f86779aab90b3ad66ebdee783316b226",
-      "date": "2026-12-01T22:57:39Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "33bad6e29b",
-      "url": "https://github.com/fabionfsc/sixseven/commit/33bad6e29b08c3ba287f4b0c6077317cea7f2413",
-      "date": "2026-12-01T22:52:01Z",
-      "areas": [
-       "loader"
-      ]
-     },
-     {
-      "sha": "3e44698ef7",
-      "url": "https://github.com/fabionfsc/sixseven/commit/3e44698ef7c7ce8bce5413099783d2d4fc299097",
-      "date": "2026-12-01T22:46:04Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "6957a2e126",
-      "url": "https://github.com/fabionfsc/sixseven/commit/6957a2e126f22cf7c5943d8e312892b4922d3d3e",
-      "date": "2026-12-01T22:40:34Z",
-      "areas": [
-       "other"
-      ]
      }
     ],
     "commits_24h": 15,
-    "commits_7d": 210,
-    "commits_sampled": 200,
+    "commits_7d": 183,
+    "commits_sampled": 183,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -5874,17 +4566,17 @@
    },
    "areas_7d": {
     "gpu": 83,
-    "other": 55,
     "docs": 52,
+    "other": 44,
     "perf": 31,
-    "loader": 30,
+    "loader": 24,
     "shaders": 7,
     "vendor": 2,
     "audio": 1,
     "input": 1
    },
    "commits_24h": 15,
-   "commits_7d": 210,
+   "commits_7d": 183,
    "signals_good": [],
    "signals_bad": [
     {
@@ -6059,7 +4751,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 311,
+     "h": 316,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -6187,7 +4879,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 355,
+     "h": 360,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -6367,7 +5059,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 322,
+     "h": 327,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -6547,7 +5239,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 251,
+     "h": 256,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -6723,7 +5415,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 242,
+     "h": 247,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -6849,7 +5541,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 308,
+     "h": 313,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -7006,7 +5698,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 319,
+     "h": 324,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -7090,7 +5782,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "sammwyy/xvalkyrie",
-    "stars": 254,
+    "stars": 253,
     "forks": 16,
     "open_issues": 13,
     "language": "C++",
@@ -7221,7 +5913,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 107,
+     "h": 112,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -8367,11 +7059,11 @@
  ],
  "items": [
   {
-   "id": "05547ec54c2065bf",
+   "id": "8d303edb95d5a95a",
    "source": "reddit",
-   "source_label": "r/pcgaming",
-   "url": "https://www.reddit.com/r/pcgaming/comments/1yg6rjj/",
-   "created": "2026-12-08T19:59:34Z",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1ygdyz3/",
+   "created": "2026-12-09T01:27:28Z",
    "kind": "discussion",
    "project": null,
    "score": 1,
@@ -8385,8 +7077,95 @@
     "arcticshift"
    ],
    "completeness": "partial",
-   "post_id": "1yg6rjj",
-   "subreddit": "pcgaming",
+   "post_id": "1ygdyz3",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "6216d69616090624",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/viridianjcm.bsky.social/post/3n473rone422g",
+   "created": "2026-12-09T00:21:05Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "02b016c1ac143f8b",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/huiliehuilie.eurosky.social/post/3n4724fl4vc2r",
+   "created": "2026-12-08T23:51:17Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "17d826a18d429caf",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/aftermath.site/post/3n46wz77wr62j",
+   "created": "2026-12-08T22:55:49Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 154,
+   "comments": 5,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "ba3fe4897b69b093",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yga6hl/",
+   "created": "2026-12-08T22:27:05Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 27,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yga6hl",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "13fa2607690b6d7c",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@team20.news.blog@team20.news.blog/117752644504285573",
+   "created": "2026-12-08T20:45:17Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/cache/media_attachments/files/117/752/693/392/108/629/small/5e515cb4f3cffd8b.jpg",
+   "embed": null,
    "credibility": "unverified"
   },
   {
@@ -8397,8 +7176,8 @@
    "created": "2026-12-08T19:01:11Z",
    "kind": "discussion",
    "project": null,
-   "score": 1,
-   "comments": 0,
+   "score": 0,
+   "comments": 8,
    "lang": null,
    "by_owner": false,
    "thumb": null,
@@ -8436,8 +7215,8 @@
    "created": "2026-12-08T18:10:02Z",
    "kind": "discussion",
    "project": null,
-   "score": 1,
-   "comments": 0,
+   "score": 0,
+   "comments": 17,
    "lang": null,
    "by_owner": false,
    "thumb": null,
@@ -8449,29 +7228,6 @@
    "completeness": "partial",
    "post_id": "1yg42cw",
    "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "4f5cff7eef82edba",
-   "source": "reddit",
-   "source_label": "r/GTA6",
-   "url": "https://www.reddit.com/r/GTA6/comments/1yg3xwh/",
-   "created": "2026-12-08T18:05:11Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yg3xwh",
-   "subreddit": "GTA6",
    "credibility": "unverified"
   },
   {
@@ -8491,6 +7247,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "f289a31eb4c39319",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JHSTU1kQfO0",
+   "thumb": "https://i.ytimg.com/vi/JHSTU1kQfO0/hqdefault.jpg",
+   "embed": "JHSTU1kQfO0",
+   "source": "youtube",
+   "source_label": "YouTube · Techolay",
+   "created": "2026-12-08T16:33:29Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "5130177a661de156",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -8504,86 +7271,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "aac4fd2c486c6375",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yfz7fv/",
-   "created": "2026-12-08T14:54:30Z",
-   "kind": "image",
-   "project": null,
-   "score": 2,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://preview.redd.it/kd7pwvxbnc6i1.png?width=960&auto=webp&s=46bddce5491990d01b93f135cf07ab69556b7d9c",
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yfz7fv",
-   "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "ab78103002c8e696",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yfyo5s/",
-   "created": "2026-12-08T14:30:51Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 3,
-   "comments": 3,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yfyo5s",
-   "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "24f82366d570110b",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yfxra0/",
-   "created": "2026-12-08T13:49:45Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 35,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://preview.redd.it/c7veecewbc6i1.jpeg?width=1080&auto=webp&s=118e812aa714620e11fe2ec98f1ca6d439c17492",
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yfxra0",
-   "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "34884222ead30bb9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ZFkaEudvo6g",
-   "thumb": "https://i.ytimg.com/vi/ZFkaEudvo6g/hqdefault.jpg",
-   "embed": "ZFkaEudvo6g",
-   "source": "youtube",
-   "source_label": "YouTube · irbaaz Gaming (MK)",
-   "created": "2026-12-08T13:20:09Z",
    "credibility": "unverified"
   },
   {
@@ -8604,52 +7291,6 @@
    "headline": "Official GTA 6 PC port: Leaker thinks Rockstar might release game earlier but wanted to wait for next-gen CPUs"
   },
   {
-   "id": "146e33fd44e611e6",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yfvdp0/",
-   "created": "2026-12-08T11:43:56Z",
-   "kind": "image",
-   "project": null,
-   "score": 6,
-   "comments": 37,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://preview.redd.it/pclo32jgpb6i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=18334e03e15e5b22a5119cea27394acd4ba6d9e8",
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yfvdp0",
-   "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
-   "id": "bef66415df7a506d",
-   "source": "reddit",
-   "source_label": "r/GTA",
-   "url": "https://www.reddit.com/r/GTA/comments/1yfub0x/",
-   "created": "2026-12-08T10:37:08Z",
-   "kind": "image",
-   "project": null,
-   "score": 4,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://preview.redd.it/8qekuwsidb6i1.png?width=140&height=78&auto=webp&s=9b34e40975b737cfa03427a71171909d66c648fc",
-   "embed": null,
-   "via": "arcticshift",
-   "vias": [
-    "arcticshift"
-   ],
-   "completeness": "partial",
-   "post_id": "1yfub0x",
-   "subreddit": "GTA",
-   "credibility": "unverified"
-  },
-  {
    "id": "c63ed87f90b4cf74",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -8657,7 +7298,7 @@
    "created": "2026-12-08T08:52:55Z",
    "kind": "discussion",
    "project": null,
-   "score": 53,
+   "score": 55,
    "comments": 5,
    "lang": null,
    "by_owner": false,
@@ -8673,23 +7314,7 @@
    "embed": "cCZPROtl1As",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-08T07:20:09Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "2aed3d3b71d273ba",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@Crazypedia@mypocketpals.online/117749245796372868",
-   "created": "2026-12-08T06:21:43Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 0,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
+   "created": "2026-12-08T07:33:31Z",
    "credibility": "unverified"
   },
   {
@@ -8725,17 +7350,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "43980d1e43f88747",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=2PUwhUsdi-A",
-   "thumb": "https://i.ytimg.com/vi/2PUwhUsdi-A/hqdefault.jpg",
-   "embed": "2PUwhUsdi-A",
-   "source": "youtube",
-   "source_label": "YouTube · ERLANOS",
-   "created": "2026-12-08T03:20:09Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "20c9023901d43675",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=4poEdsgXk9c",
@@ -8743,29 +7357,7 @@
    "embed": "4poEdsgXk9c",
    "source": "youtube",
    "source_label": "YouTube · ANGEL4EVA",
-   "created": "2026-12-07T23:20:09Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "c2bcc78e75c03eca",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gllg7Lb-rro",
-   "thumb": "https://i.ytimg.com/vi/Gllg7Lb-rro/hqdefault.jpg",
-   "embed": "Gllg7Lb-rro",
-   "source": "youtube",
-   "source_label": "YouTube · D JOE",
-   "created": "2026-12-07T22:20:07Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "cfca310a5f1187ba",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
-   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
-   "embed": "3u3Cv_coscI",
-   "source": "youtube",
-   "source_label": "YouTube · Wolf from East",
-   "created": "2026-12-07T20:20:03Z",
+   "created": "2026-12-08T01:33:29Z",
    "credibility": "unverified"
   },
   {
@@ -8776,8 +7368,8 @@
    "created": "2026-12-07T15:20:40Z",
    "kind": "discussion",
    "project": null,
-   "score": 247,
-   "comments": 40,
+   "score": 257,
+   "comments": 41,
    "lang": null,
    "by_owner": false,
    "thumb": null,
@@ -8882,22 +7474,6 @@
    "headline": "Finally playable? GTA 6 PC port makes unexpected progress, hits nearly 30 FPS"
   },
   {
-   "id": "72831e8c8b2881af",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@earningOnlineTech/117744080820962753",
-   "created": "2026-12-07T08:28:12Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/744/080/592/138/817/small/77e00b2592d5e3f0.jpg",
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
    "id": "ceb13ecb5a3c61f2",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -8928,17 +7504,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "76c49602d695a2a9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=pTdCMo_49hs",
-   "thumb": "https://i.ytimg.com/vi/pTdCMo_49hs/hqdefault.jpg",
-   "embed": "pTdCMo_49hs",
-   "source": "youtube",
-   "source_label": "YouTube · Mega Ticker",
-   "created": "2026-12-06T20:20:03Z",
    "credibility": "unverified"
   },
   {
@@ -9552,22 +8117,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "07ddd552c804de6e",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/knitcoop.com/post/3n3swuo6kpc2r",
-   "created": "2026-12-04T04:21:20Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 4,
-   "comments": 2,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
    "id": "98a6a0e11f65880c",
    "source": "hn",
    "source_label": "Hacker News",
@@ -9601,54 +8150,6 @@
    "headline": "Take-Two's own takedown notices all but confirm GTA VI is coming to PC"
   },
   {
-   "id": "3456c71c40a0c02f",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/girl.northsky.social/post/3n3slf2q5bc2m",
-   "created": "2026-12-04T00:55:45Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 2,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "48cfc99d2c5376eb",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/sonicman69.bsky.social/post/3n3sjr7mllc2d",
-   "created": "2026-12-04T00:26:45Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "82d0d5da1e54b61d",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/candycornstudios.bsky.social/post/3n3shau5h422q",
-   "created": "2026-12-03T23:41:49Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 33,
-   "comments": 5,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
    "id": "3e50b5e8d40821d4",
    "source": "hn",
    "source_label": "Hacker News",
@@ -9662,17 +8163,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "846f109e00292fdb",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
-   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
-   "embed": "gjcfbzc7_ak",
-   "source": "youtube",
-   "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-03T20:20:11Z",
    "credibility": "unverified"
   },
   {
@@ -10751,184 +9241,26 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "openscarlett-commits-2026-12-02T05:08:41Z"
-  },
-  {
-   "kind": "commits",
-   "n": 4,
-   "areas": [
-    "gpu",
-    "shaders",
-    "loader"
-   ],
-   "created": "2026-12-01T22:07:17Z",
-   "url": "https://github.com/ivall/xcl/commits",
-   "project": "xcl",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "xcl-commits-2026-12-01T22:07:17Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/Marvisak/VIctory#readme",
-   "project": "victory",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "victory-readme-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "status_change",
-   "status": "dmca",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/Marvisak/VIctory",
-   "project": "victory",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "victory-status_change-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/LooperSalty/AnyXboxX#readme",
-   "project": "anyxboxx",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "anyxboxx-readme-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "status_change",
-   "status": "dmca",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/LooperSalty/AnyXboxX",
-   "project": "anyxboxx",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "anyxboxx-status_change-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/ivall/xcl#readme",
-   "project": "xcl",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "xcl-readme-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/ThatRecompDev/five-star-recomp#readme",
-   "project": "five-star-recomp",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "five-star-recomp-readme-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/brcly/TuxBox#readme",
-   "project": "tuxbox",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "tuxbox-readme-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/Kajcsi/G6Recomp#readme",
-   "project": "g6recomp",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "g6recomp-readme-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "status_change",
-   "status": "missing",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/Kajcsi/G6Recomp",
-   "project": "g6recomp",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "g6recomp-status_change-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-01T21:24:01Z",
-   "url": "https://github.com/ubiquitarianism/leonida#readme",
-   "project": "leonida-continued",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "leonida-continued-readme-2026-12-01T21:24:01Z"
-  },
-  {
-   "kind": "commits",
-   "n": 48,
-   "areas": [
-    "gpu",
-    "shaders",
-    "loader"
-   ],
-   "created": "2026-12-01T20:57:28Z",
-   "url": "https://github.com/brcly/TuxBox/commits",
-   "project": "tuxbox",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "tuxbox-commits-2026-12-01T20:57:28Z"
-  },
-  {
-   "kind": "commits",
-   "n": 18,
-   "areas": [
-    "docs",
-    "shaders",
-    "loader"
-   ],
-   "created": "2026-12-01T20:56:59Z",
-   "url": "https://github.com/ThatRecompDev/five-star-recomp/commits",
-   "project": "five-star-recomp",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "five-star-recomp-commits-2026-12-01T20:56:59Z"
-  },
-  {
-   "kind": "commits",
-   "n": 144,
-   "areas": [
-    "other",
-    "gpu",
-    "docs"
-   ],
-   "created": "2026-12-01T20:54:04Z",
-   "url": "https://github.com/ubiquitarianism/leonida/commits",
-   "project": "leonida-continued",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "leonida-continued-commits-2026-12-01T20:54:04Z"
   }
  ],
  "weekly": [
   "48f8a0a9b80572b7"
  ],
  "media": [
-  "34884222ead30bb9",
+  "f289a31eb4c39319",
   "8cb4c5c42135b21b",
-  "43980d1e43f88747",
-  "20c9023901d43675",
-  "c2bcc78e75c03eca",
-  "cfca310a5f1187ba",
-  "76c49602d695a2a9",
-  "846f109e00292fdb"
+  "20c9023901d43675"
  ],
  "media_items": [
   {
-   "id": "34884222ead30bb9",
+   "id": "f289a31eb4c39319",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ZFkaEudvo6g",
-   "thumb": "https://i.ytimg.com/vi/ZFkaEudvo6g/hqdefault.jpg",
-   "embed": "ZFkaEudvo6g",
+   "url": "https://www.youtube.com/watch?v=JHSTU1kQfO0",
+   "thumb": "https://i.ytimg.com/vi/JHSTU1kQfO0/hqdefault.jpg",
+   "embed": "JHSTU1kQfO0",
    "source": "youtube",
-   "source_label": "YouTube · irbaaz Gaming (MK)",
-   "created": "2026-12-08T13:20:09Z",
+   "source_label": "YouTube · Techolay",
+   "created": "2026-12-08T16:33:29Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -10941,20 +9273,7 @@
    "embed": "cCZPROtl1As",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-08T07:20:09Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "43980d1e43f88747",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=2PUwhUsdi-A",
-   "thumb": "https://i.ytimg.com/vi/2PUwhUsdi-A/hqdefault.jpg",
-   "embed": "2PUwhUsdi-A",
-   "source": "youtube",
-   "source_label": "YouTube · ERLANOS",
-   "created": "2026-12-08T03:20:09Z",
+   "created": "2026-12-08T07:33:31Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -10967,59 +9286,7 @@
    "embed": "4poEdsgXk9c",
    "source": "youtube",
    "source_label": "YouTube · ANGEL4EVA",
-   "created": "2026-12-07T23:20:09Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "c2bcc78e75c03eca",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gllg7Lb-rro",
-   "thumb": "https://i.ytimg.com/vi/Gllg7Lb-rro/hqdefault.jpg",
-   "embed": "Gllg7Lb-rro",
-   "source": "youtube",
-   "source_label": "YouTube · D JOE",
-   "created": "2026-12-07T22:20:07Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "cfca310a5f1187ba",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
-   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
-   "embed": "3u3Cv_coscI",
-   "source": "youtube",
-   "source_label": "YouTube · Wolf from East",
-   "created": "2026-12-07T20:20:03Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "76c49602d695a2a9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=pTdCMo_49hs",
-   "thumb": "https://i.ytimg.com/vi/pTdCMo_49hs/hqdefault.jpg",
-   "embed": "pTdCMo_49hs",
-   "source": "youtube",
-   "source_label": "YouTube · Mega Ticker",
-   "created": "2026-12-06T20:20:03Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "846f109e00292fdb",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=gjcfbzc7_ak",
-   "thumb": "https://i.ytimg.com/vi/gjcfbzc7_ak/hqdefault.jpg",
-   "embed": "gjcfbzc7_ak",
-   "source": "youtube",
-   "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-03T20:20:11Z",
+   "created": "2026-12-08T01:33:29Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -11957,7 +10224,7 @@
  ],
  "scam": {
   "networks": 7,
-  "copies": 269
+  "copies": 270
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -12148,16 +10415,22 @@
   },
   {
    "code": "clone",
-   "repo": "PlaneShieldRivet/gta-6-pc-port",
+   "repo": "Uploadtreclip/gta6-gta-6-pc-updated",
    "reasons": [
     {
      "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
     }
    ]
   },
   {
    "code": "clone",
-   "repo": "Finphorectifier/GTA-6-KytyPS5-GTA6-GTAVI",
+   "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
    "reasons": [
     {
      "code": "binaries"
@@ -12195,76 +10468,37 @@
   },
   {
    "code": "clone",
-   "repo": "mortarjaguarterminal/gta-6-gta6-pc-port-newest",
+   "repo": "PlaneShieldRivet/gta-6-pc-port",
    "reasons": [
     {
      "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
     }
    ]
   },
   {
    "code": "clone",
-   "repo": "Mindveraise69/gta-6-pc-gta6-build",
+   "repo": "luannzin/port-gellhorn",
    "reasons": [
     {
      "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
     }
    ]
   },
   {
    "code": "clone",
-   "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
+   "repo": "lennix1337/butucas-build",
    "reasons": [
     {
      "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
     }
    ]
   },
   {
    "code": "clone",
-   "repo": "Giantbeyondcrochet/gta6-gta-6-gta6-pc",
+   "repo": "AntiDajjal/m0-mod-menu",
    "reasons": [
     {
      "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "Uploadtreclip/gta6-gta-6-pc-updated",
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
     }
    ]
   },
@@ -12422,7 +10656,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-08T19:16:40.373Z",
+   "updated": "2026-12-08T22:09:44.061Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -12485,13 +10719,13 @@
     "date": "2026-12-01"
    }
   },
-  "scanned": 259
+  "scanned": 270
  },
  "max_reached": 6,
  "stats": {
   "dropped_legal": 62,
-  "dropped_spoiler": 13,
-  "http_calls": 474
+  "dropped_spoiler": 12,
+  "http_calls": 475
  },
  "phase_changes": [
   {
@@ -12826,8 +11060,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-08T19:59:34Z",
-  "lag_h": 0.3,
+  "newest": "2026-12-09T01:27:28Z",
+  "lag_h": 0.0,
   "stale": false
  }
 }
