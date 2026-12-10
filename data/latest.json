@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:44:00Z",
+ "generated": "2026-12-10T09:24:07Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 220,
+     "h": 225,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -195,7 +195,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "readmet3xt-lab/foxhound",
-    "stars": 3394,
+    "stars": 3391,
     "forks": 5,
     "open_issues": 401,
     "language": "Rust",
@@ -260,49 +260,11 @@
        "gpu",
        "audio"
       ]
-     },
-     {
-      "sha": "5d13a2ceeb",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/5d13a2ceebc9f20384884f127cc904ee13a17a5c",
-      "date": "2026-12-03T09:17:39Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "55cb0c447a",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/55cb0c447aa305d85dd608a0222d15964356b5c2",
-      "date": "2026-12-03T09:17:39Z",
-      "areas": [
-       "gpu",
-       "audio"
-      ]
-     },
-     {
-      "sha": "f73c26d5ea",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/f73c26d5ea11cd2f16d2eaa138deed7aa1d9ffa4",
-      "date": "2026-12-03T09:17:39Z",
-      "areas": [
-       "gpu",
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "d2131de7e1",
-      "url": "https://github.com/readmet3xt-lab/foxhound/commit/d2131de7e11ab5737eb73bfae11d3c518452c441",
-      "date": "2026-12-03T07:49:52Z",
-      "areas": [
-       "audio",
-       "loader",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 9,
-    "commits_sampled": 9,
+    "commits_7d": 5,
+    "commits_sampled": 5,
     "prs_open": 71,
     "prs_merged_24h": 0,
     "problem_issues": [
@@ -439,22 +401,22 @@
    "score": 85.0,
    "areas_24h": {},
    "areas_7d": {
-    "audio": 9,
-    "docs": 6,
-    "gpu": 5,
-    "loader": 4,
+    "audio": 5,
+    "gpu": 3,
+    "loader": 3,
+    "docs": 3,
     "shaders": 1,
     "input": 1,
     "perf": 1,
     "vendor": 1
    },
    "commits_24h": 0,
-   "commits_7d": 9,
+   "commits_7d": 5,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "stale",
-     "h": 158,
+     "h": 163,
      "evidence": "https://github.com/readmet3xt-lab/foxhound/commits"
     },
     {
@@ -514,7 +476,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "ToLIManl/VIctory-Hydra",
-    "stars": 196,
+    "stars": 198,
     "forks": 30,
     "open_issues": 10,
     "language": "Rust",
@@ -696,7 +658,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 55,
+     "h": 60,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -843,7 +805,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 173,
+     "h": 178,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -1140,7 +1102,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 151,
+     "h": 156,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -1275,7 +1237,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 157,
+     "h": 162,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -1435,7 +1397,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 110,
+     "h": 115,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1628,7 +1590,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 253,
+     "h": 257,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -3083,7 +3045,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 343,
+     "h": 348,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -3211,7 +3173,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 387,
+     "h": 392,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -3391,7 +3353,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 355,
+     "h": 359,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -3571,7 +3533,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 283,
+     "h": 288,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -3747,7 +3709,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 274,
+     "h": 279,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -3873,7 +3835,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 340,
+     "h": 345,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -4030,7 +3992,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 351,
+     "h": 356,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -4245,7 +4207,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 140,
+     "h": 144,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -5391,6 +5353,102 @@
  ],
  "items": [
   {
+   "id": "2e64504984ca31c1",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yheo3s/",
+   "created": "2026-12-10T09:26:46Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yheo3s",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "9baf42ddd1757f24",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@absolutegamer/117761097156419481",
+   "created": "2026-12-10T08:35:41Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/761/097/096/005/633/small/a0a4686d01f51422.jpg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "144b17d72bb65a42",
+   "source": "reddit",
+   "source_label": "r/GTA6",
+   "url": "https://www.reddit.com/r/GTA6/comments/1yhdiqz/",
+   "created": "2026-12-10T08:07:24Z",
+   "kind": "video",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yhdiqz",
+   "subreddit": "GTA6",
+   "credibility": "unverified"
+  },
+  {
+   "id": "41b2dce4828d6983",
+   "source": "reddit",
+   "source_label": "r/GTA",
+   "url": "https://www.reddit.com/r/GTA/comments/1yhc9pc/",
+   "created": "2026-12-10T06:45:33Z",
+   "kind": "image",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://preview.redd.it/plvwl6j1io6i1.jpeg?width=1080&auto=webp&s=62c3642f2b76251d4958cc746b67aeae1e2d5789",
+   "embed": null,
+   "via": "arcticshift",
+   "vias": [
+    "arcticshift"
+   ],
+   "completeness": "partial",
+   "post_id": "1yhc9pc",
+   "subreddit": "GTA",
+   "credibility": "unverified"
+  },
+  {
+   "id": "18fe10eef808596b",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PZFGB2WPAkQ",
+   "thumb": "https://i.ytimg.com/vi/PZFGB2WPAkQ/hqdefault.jpg",
+   "embed": "PZFGB2WPAkQ",
+   "source": "youtube",
+   "source_label": "YouTube · gBasya",
+   "created": "2026-12-10T03:28:19Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "3e3aa1c44cfaede2",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -5440,33 +5498,6 @@
    "headline": "¿GTA 6 para PC en The Game Awards? Un extraño movimiento de Rockstar en Steam dispara los rumores"
   },
   {
-   "id": "bed873ae93bd14f4",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@codorco/117757372565102125",
-   "created": "2026-12-09T16:48:28Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/757/372/342/126/810/small/b24ec1e5ead609de.jpeg",
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "8efff65b781fecf2",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=LvStc7Sd6HM",
-   "thumb": "https://i.ytimg.com/vi/LvStc7Sd6HM/hqdefault.jpg",
-   "embed": "LvStc7Sd6HM",
-   "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-09T15:47:12Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "30fb1580dc4607ff",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -5480,6 +5511,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "8efff65b781fecf2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=LvStc7Sd6HM",
+   "thumb": "https://i.ytimg.com/vi/LvStc7Sd6HM/hqdefault.jpg",
+   "embed": "LvStc7Sd6HM",
+   "source": "youtube",
+   "source_label": "YouTube · ApTreX",
+   "created": "2026-12-09T15:28:31Z",
    "credibility": "unverified"
   },
   {
@@ -5500,28 +5542,6 @@
    "headline": "Game Awards 2026 predictions: GTA 6 on PC, Divinity, and a new Warlock trailer make my top 10 shortlist"
   },
   {
-   "id": "a07e2686ad3ec5e5",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=CHnzJEG1REk",
-   "thumb": "https://i.ytimg.com/vi/CHnzJEG1REk/hqdefault.jpg",
-   "embed": "CHnzJEG1REk",
-   "source": "youtube",
-   "source_label": "YouTube · irbaaz Gaming (MK)",
-   "created": "2026-12-09T14:47:12Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "096f1f875cdccfd5",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=MgLgjZLZ3SQ",
-   "thumb": "https://i.ytimg.com/vi/MgLgjZLZ3SQ/hqdefault.jpg",
-   "embed": "MgLgjZLZ3SQ",
-   "source": "youtube",
-   "source_label": "YouTube · Ineffable Benchmarks",
-   "created": "2026-12-09T13:47:12Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "a380aab09697f536",
    "source": "news",
    "source_label": "gamesradar.com",
@@ -5539,6 +5559,17 @@
    "headline": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards"
   },
   {
+   "id": "01a977f84add72bb",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3tXSzphDWOM",
+   "thumb": "https://i.ytimg.com/vi/3tXSzphDWOM/hqdefault.jpg",
+   "embed": "3tXSzphDWOM",
+   "source": "youtube",
+   "source_label": "YouTube · BenchTests4K",
+   "created": "2026-12-09T09:28:31Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "9ebfef02678404ba",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=gkL3WcmLVoY",
@@ -5546,7 +5577,7 @@
    "embed": "gkL3WcmLVoY",
    "source": "youtube",
    "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-09T08:47:06Z",
+   "created": "2026-12-09T09:28:25Z",
    "credibility": "unverified"
   },
   {
@@ -5599,17 +5630,6 @@
    "headline": "Official GTA 6 PC release possible after unusual Steam activity from Rockstar"
   },
   {
-   "id": "01a977f84add72bb",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3tXSzphDWOM",
-   "thumb": "https://i.ytimg.com/vi/3tXSzphDWOM/hqdefault.jpg",
-   "embed": "3tXSzphDWOM",
-   "source": "youtube",
-   "source_label": "YouTube · BenchTests4K",
-   "created": "2026-12-09T04:47:12Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "6216d69616090624",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -5649,7 +5669,7 @@
    "created": "2026-12-08T22:55:49Z",
    "kind": "discussion",
    "project": null,
-   "score": 366,
+   "score": 368,
    "comments": 13,
    "lang": null,
    "by_owner": false,
@@ -5675,7 +5695,7 @@
    "vias": [
     "arcticshift"
    ],
-   "completeness": "partial",
+   "completeness": "full",
    "post_id": "1yg6rjj",
    "subreddit": "pcgaming",
    "credibility": "unverified"
@@ -5714,6 +5734,17 @@
    "headline": "Official GTA 6 PC port: Leaker thinks Rockstar might release game earlier but wanted to wait for next-gen CPUs"
   },
   {
+   "id": "cfca310a5f1187ba",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
+   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
+   "embed": "3u3Cv_coscI",
+   "source": "youtube",
+   "source_label": "YouTube · Wolf from East",
+   "created": "2026-12-08T09:28:25Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "c63ed87f90b4cf74",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -5727,17 +5758,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "cfca310a5f1187ba",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
-   "thumb": "https://i.ytimg.com/vi/3u3Cv_coscI/hqdefault.jpg",
-   "embed": "3u3Cv_coscI",
-   "source": "youtube",
-   "source_label": "YouTube · Wolf from East",
-   "created": "2026-12-08T04:47:06Z",
    "credibility": "unverified"
   },
   {
@@ -5780,7 +5800,7 @@
    "created": "2026-12-07T15:20:40Z",
    "kind": "discussion",
    "project": null,
-   "score": 273,
+   "score": 274,
    "comments": 46,
    "lang": null,
    "by_owner": false,
@@ -5951,6 +5971,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "ac185d0aceb9fd54",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uetsGKEYPq0",
+   "thumb": "https://i.ytimg.com/vi/uetsGKEYPq0/hqdefault.jpg",
+   "embed": "uetsGKEYPq0",
+   "source": "youtube",
+   "source_label": "YouTube · Undocumented Behavior",
+   "created": "2026-12-06T09:28:35Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "4e0aca2628d695c3",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -6023,7 +6054,7 @@
    "created": "2026-12-05T14:32:23Z",
    "kind": "discussion",
    "project": null,
-   "score": 135,
+   "score": 142,
    "comments": 4,
    "lang": null,
    "by_owner": false,
@@ -6417,33 +6448,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "3dcb9a170d5e690f",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/caesarvincens.bsky.social/post/3n3t2vif6e22h",
-   "created": "2026-12-04T05:33:22Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "366896ef46a5331a",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=vtL7E8TFR-A",
-   "thumb": "https://i.ytimg.com/vi/vtL7E8TFR-A/hqdefault.jpg",
-   "embed": "vtL7E8TFR-A",
-   "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-04T04:47:04Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "98a6a0e11f65880c",
    "source": "hn",
    "source_label": "Hacker News",
@@ -6523,23 +6527,6 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "9aeba70503db7450",
-   "source": "news",
-   "source_label": "notebookcheck.net",
-   "url": "https://www.notebookcheck.net/GTA-6-fan-made-PC-port-shuts-down-after-founder-s-alleged-600-000-AI-exploit.1466837.0.html",
-   "created": "2026-12-03T12:10:00Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "GTA 6 fan-made PC port shuts down after founder's alleged $600,000 AI exploit"
   },
   {
    "id": "47162d1ebeed2f0f",
@@ -7318,15 +7305,27 @@
   "48f8a0a9b80572b7"
  ],
  "media": [
+  "18fe10eef808596b",
   "8efff65b781fecf2",
-  "a07e2686ad3ec5e5",
-  "096f1f875cdccfd5",
-  "9ebfef02678404ba",
   "01a977f84add72bb",
+  "9ebfef02678404ba",
   "cfca310a5f1187ba",
-  "366896ef46a5331a"
+  "ac185d0aceb9fd54"
  ],
  "media_items": [
+  {
+   "id": "18fe10eef808596b",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PZFGB2WPAkQ",
+   "thumb": "https://i.ytimg.com/vi/PZFGB2WPAkQ/hqdefault.jpg",
+   "embed": "PZFGB2WPAkQ",
+   "source": "youtube",
+   "source_label": "YouTube · gBasya",
+   "created": "2026-12-10T03:28:19Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
   {
    "id": "8efff65b781fecf2",
    "kind": "video",
@@ -7335,46 +7334,7 @@
    "embed": "LvStc7Sd6HM",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-09T15:47:12Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "a07e2686ad3ec5e5",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=CHnzJEG1REk",
-   "thumb": "https://i.ytimg.com/vi/CHnzJEG1REk/hqdefault.jpg",
-   "embed": "CHnzJEG1REk",
-   "source": "youtube",
-   "source_label": "YouTube · irbaaz Gaming (MK)",
-   "created": "2026-12-09T14:47:12Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "096f1f875cdccfd5",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=MgLgjZLZ3SQ",
-   "thumb": "https://i.ytimg.com/vi/MgLgjZLZ3SQ/hqdefault.jpg",
-   "embed": "MgLgjZLZ3SQ",
-   "source": "youtube",
-   "source_label": "YouTube · Ineffable Benchmarks",
-   "created": "2026-12-09T13:47:12Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "9ebfef02678404ba",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=gkL3WcmLVoY",
-   "thumb": "https://i.ytimg.com/vi/gkL3WcmLVoY/hqdefault.jpg",
-   "embed": "gkL3WcmLVoY",
-   "source": "youtube",
-   "source_label": "YouTube · Ozarcz",
-   "created": "2026-12-09T08:47:06Z",
+   "created": "2026-12-09T15:28:31Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -7387,7 +7347,20 @@
    "embed": "3tXSzphDWOM",
    "source": "youtube",
    "source_label": "YouTube · BenchTests4K",
-   "created": "2026-12-09T04:47:12Z",
+   "created": "2026-12-09T09:28:31Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "9ebfef02678404ba",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=gkL3WcmLVoY",
+   "thumb": "https://i.ytimg.com/vi/gkL3WcmLVoY/hqdefault.jpg",
+   "embed": "gkL3WcmLVoY",
+   "source": "youtube",
+   "source_label": "YouTube · Ozarcz",
+   "created": "2026-12-09T09:28:25Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -7400,20 +7373,20 @@
    "embed": "3u3Cv_coscI",
    "source": "youtube",
    "source_label": "YouTube · Wolf from East",
-   "created": "2026-12-08T04:47:06Z",
+   "created": "2026-12-08T09:28:25Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "366896ef46a5331a",
+   "id": "ac185d0aceb9fd54",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=vtL7E8TFR-A",
-   "thumb": "https://i.ytimg.com/vi/vtL7E8TFR-A/hqdefault.jpg",
-   "embed": "vtL7E8TFR-A",
+   "url": "https://www.youtube.com/watch?v=uetsGKEYPq0",
+   "thumb": "https://i.ytimg.com/vi/uetsGKEYPq0/hqdefault.jpg",
+   "embed": "uetsGKEYPq0",
    "source": "youtube",
-   "source_label": "YouTube · KyoKat",
-   "created": "2026-12-04T04:47:04Z",
+   "source_label": "YouTube · Undocumented Behavior",
+   "created": "2026-12-06T09:28:35Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -7429,8 +7402,7 @@
   "ceb13ecb5a3c61f2",
   "cc068cad6f9ad718",
   "e6cbb71f2a04b992",
-  "e6150df7da5ce4f0",
-  "9aeba70503db7450"
+  "e6150df7da5ce4f0"
  ],
  "external": [
   {
@@ -8354,7 +8326,7 @@
  ],
  "scam": {
   "networks": 7,
-  "copies": 273
+  "copies": 274
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -8530,15 +8502,6 @@
   },
   {
    "code": "clone",
-   "repo": "DesignWithTommy/i95-GTA6-PC-Launcher",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
    "reasons": [
     {
@@ -8580,24 +8543,6 @@
   },
   {
    "code": "clone",
-   "repo": "AntiDajjal/m0-mod-menu",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "luannzin/port-gellhorn",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "lennix1337/butucas-build",
    "reasons": [
     {
@@ -8611,6 +8556,15 @@
    "reasons": [
     {
      "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "CODE-THEJ/game-scarlett-master",
+   "reasons": [
+    {
+     "code": "hosting"
     }
    ]
   },
@@ -8737,7 +8691,7 @@
   },
   {
    "code": "dropped",
-   "n": 66
+   "n": 64
   }
  ],
  "trackers": [
@@ -8768,7 +8722,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-10T01:57:22.963Z",
+   "updated": "2026-12-10T08:14:25.662Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -8835,9 +8789,9 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 66,
-  "dropped_spoiler": 6,
-  "http_calls": 471
+  "dropped_legal": 64,
+  "dropped_spoiler": 9,
+  "http_calls": 477
  },
  "phase_changes": [
   {
@@ -9172,8 +9126,8 @@
   }
  ],
  "reddit_freshness": {
-  "newest": "2026-12-08T19:59:34Z",
-  "lag_h": 32.7,
-  "stale": true
+  "newest": "2026-12-10T09:26:46Z",
+  "lag_h": -0.0,
+  "stale": false
  }
 }
