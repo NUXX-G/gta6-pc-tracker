@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-13T02:44:02Z",
+ "generated": "2026-12-13T04:53:19Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 9190,
+   "stars": 9197,
    "created_at": "2026-11-21T23:16:41Z",
    "pushed_at": "2026-12-11T19:53:09Z",
    "age_days": 21,
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3136,
+   "stars": 3140,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-13T01:20:06Z",
    "age_days": 17,
@@ -37,14 +37,14 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.053
+   "similarity": 0.067
   },
   {
    "full_name": "tyr0nsur/Darner",
    "url": "https://github.com/tyr0nsur/Darner",
-   "stars": 2087,
+   "stars": 2093,
    "created_at": "2026-11-25T00:06:55Z",
-   "pushed_at": "2026-12-13T02:00:11Z",
+   "pushed_at": "2026-12-13T04:30:12Z",
    "age_days": 18,
    "language": "HLSL",
    "size_kb": 45312,
@@ -58,19 +58,19 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.059
+   "similarity": 0.058
   },
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1673,
+   "stars": 1672,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-13T00:33:45Z",
+   "pushed_at": "2026-12-13T04:34:10Z",
    "age_days": 19,
    "language": "Rust",
    "size_kb": 40837,
    "has_code": true,
-   "commits": 3885,
+   "commits": 3886,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -116,21 +116,42 @@
    "similarity": 0.046
   },
   {
+   "full_name": "LuckyHead11/ViceLauncher",
+   "url": "https://github.com/LuckyHead11/ViceLauncher",
+   "stars": 316,
+   "created_at": "2026-11-28T17:12:27Z",
+   "pushed_at": "2026-12-13T04:41:47Z",
+   "age_days": 14,
+   "language": "Python",
+   "size_kb": 34679,
+   "has_code": true,
+   "commits": 329,
+   "first_seen": "2026-12-13T04:54:40Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.054
+  },
+  {
    "full_name": "ranveersoni98/Xenora",
    "url": "https://github.com/ranveersoni98/Xenora",
    "stars": 203,
    "created_at": "2026-11-22T03:52:19Z",
-   "pushed_at": "2026-12-12T21:33:18Z",
-   "age_days": 20,
+   "pushed_at": "2026-12-13T04:33:36Z",
+   "age_days": 21,
    "language": "Rust",
-   "size_kb": 48926,
+   "size_kb": 50332,
    "has_code": true,
    "commits": 7978,
    "first_seen": "2026-11-25T16:12:59Z",
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.052
+   "similarity": 0.168
   },
   {
    "full_name": "pixl27/ProjectReCity",
@@ -138,7 +159,7 @@
    "stars": 190,
    "created_at": "2026-11-22T04:40:06Z",
    "pushed_at": "2026-12-06T17:22:39Z",
-   "age_days": 20,
+   "age_days": 21,
    "language": "Python",
    "size_kb": 5850,
    "has_code": true,
@@ -168,19 +189,19 @@
      "code": "blocklist"
     }
    ],
-   "similarity": 0.042
+   "similarity": 0.043
   },
   {
    "full_name": "Guernica4u/GTA6-PC-Port-Archive",
    "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
    "stars": 104,
    "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-13T02:33:22Z",
+   "pushed_at": "2026-12-13T04:29:05Z",
    "age_days": 19,
    "language": "Rust",
-   "size_kb": 14011062,
+   "size_kb": 14083279,
    "has_code": true,
-   "commits": 435,
+   "commits": 437,
    "first_seen": "2026-12-06T00:11:36Z",
    "flagged": true,
    "inspected": true,
@@ -189,7 +210,24 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.033
+   "similarity": 0.031
+  },
+  {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-13T02:42:12Z",
+   "age_days": 82,
+   "language": "HTML",
+   "size_kb": 999,
+   "has_code": true,
+   "commits": 333,
+   "first_seen": "2026-12-13T04:54:40Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.039
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -213,12 +251,12 @@
    "url": "https://github.com/ProtectorProvide71/gta-6-pc-port",
    "stars": 44,
    "created_at": "2026-12-03T14:51:53Z",
-   "pushed_at": "2026-12-13T01:15:32Z",
+   "pushed_at": "2026-12-13T03:37:12Z",
    "age_days": 9,
    "language": "C++",
-   "size_kb": 301,
+   "size_kb": 305,
    "has_code": true,
-   "commits": 175,
+   "commits": 176,
    "first_seen": "2026-12-06T01:14:23Z",
    "flagged": true,
    "inspected": true,
@@ -227,7 +265,24 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.047
+   "similarity": 0.044
+  },
+  {
+   "full_name": "Deya012/VIvid",
+   "url": "https://github.com/Deya012/VIvid",
+   "stars": 42,
+   "created_at": "2026-11-29T07:31:00Z",
+   "pushed_at": "2026-12-02T13:29:55Z",
+   "age_days": 13,
+   "language": "Rust",
+   "size_kb": 11049,
+   "has_code": true,
+   "commits": 2275,
+   "first_seen": "2026-12-06T04:21:43Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.069
   },
   {
    "full_name": "bonemeld/El1xr",
@@ -256,23 +311,6 @@
    "similarity": 1.0
   },
   {
-   "full_name": "Deya012/VIvid",
-   "url": "https://github.com/Deya012/VIvid",
-   "stars": 41,
-   "created_at": "2026-11-29T07:31:00Z",
-   "pushed_at": "2026-12-02T13:29:55Z",
-   "age_days": 13,
-   "language": "Rust",
-   "size_kb": 11049,
-   "has_code": true,
-   "commits": 2275,
-   "first_seen": "2026-12-06T04:21:43Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.066
-  },
-  {
    "full_name": "AntiDajjal/m0-mod-menu",
    "url": "https://github.com/AntiDajjal/m0-mod-menu",
    "stars": 39,
@@ -291,12 +329,12 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.061
+   "similarity": 0.064
   },
   {
    "full_name": "APOTHEKKER/GrandTheftMenu",
    "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
-   "stars": 37,
+   "stars": 39,
    "created_at": "2026-12-10T15:43:36Z",
    "pushed_at": "2026-12-12T20:29:03Z",
    "age_days": 2,
@@ -317,7 +355,7 @@
   {
    "full_name": "dliedke/gta6master-vodka",
    "url": "https://github.com/dliedke/gta6master-vodka",
-   "stars": 26,
+   "stars": 27,
    "created_at": "2026-12-09T23:34:26Z",
    "pushed_at": "2026-12-12T23:06:00Z",
    "age_days": 3,
@@ -333,7 +371,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.053
+   "similarity": 0.05
   },
   {
    "full_name": "Linox-IDK/LNX-xsp",
@@ -451,41 +489,7 @@
      "code": "hosting"
     }
    ],
-   "similarity": 0.039
-  },
-  {
-   "full_name": "psyrax/child-of-eden-recomp",
-   "url": "https://github.com/psyrax/child-of-eden-recomp",
-   "stars": 10,
-   "created_at": "2026-11-25T20:53:08Z",
-   "pushed_at": "2026-12-08T21:14:23Z",
-   "age_days": 17,
-   "language": "C++",
-   "size_kb": 714,
-   "has_code": true,
-   "commits": 21,
-   "first_seen": "2026-12-11T10:42:08Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.053
-  },
-  {
-   "full_name": "fitgirlrecomp/FitGirl",
-   "url": "https://github.com/fitgirlrecomp/FitGirl",
-   "stars": 10,
-   "created_at": "2026-11-26T18:49:58Z",
-   "pushed_at": "2026-12-02T00:33:58Z",
-   "age_days": 16,
-   "language": "C++",
-   "size_kb": 1433,
-   "has_code": true,
-   "commits": 116,
-   "first_seen": "2026-12-13T02:45:28Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.045
+   "similarity": 0.034
   }
  ],
  "forks_flagged": [
