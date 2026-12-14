@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-14T09:09:00Z",
+ "generated": "2026-12-14T14:58:02Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 9213,
+   "stars": 9220,
    "created_at": "2026-11-21T23:16:41Z",
    "pushed_at": "2026-12-11T19:53:09Z",
    "age_days": 22,
@@ -21,14 +21,14 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3236,
+   "stars": 3256,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-14T00:27:47Z",
-   "age_days": 18,
+   "pushed_at": "2026-12-14T14:54:24Z",
+   "age_days": 19,
    "language": "C#",
-   "size_kb": 41262,
+   "size_kb": 40381,
    "has_code": true,
-   "commits": 955,
+   "commits": 971,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -42,7 +42,7 @@
   {
    "full_name": "tyr0nsur/Darner",
    "url": "https://github.com/tyr0nsur/Darner",
-   "stars": 2090,
+   "stars": 2091,
    "created_at": "2026-11-25T00:06:55Z",
    "pushed_at": "2026-12-14T00:00:08Z",
    "age_days": 19,
@@ -63,10 +63,10 @@
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1691,
+   "stars": 1693,
    "created_at": "2026-11-23T12:57:17Z",
    "pushed_at": "2026-12-14T04:36:08Z",
-   "age_days": 20,
+   "age_days": 21,
    "language": "Rust",
    "size_kb": 40841,
    "has_code": true,
@@ -84,7 +84,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1204,
+   "stars": 1206,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-13T14:56:46Z",
    "age_days": 22,
@@ -158,12 +158,12 @@
    "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
    "stars": 106,
    "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-14T09:09:10Z",
+   "pushed_at": "2026-12-14T14:35:16Z",
    "age_days": 20,
    "language": "Rust",
-   "size_kb": 15127387,
+   "size_kb": 15380125,
    "has_code": true,
-   "commits": 466,
+   "commits": 472,
    "first_seen": "2026-12-06T00:11:36Z",
    "flagged": true,
    "inspected": true,
@@ -175,17 +175,17 @@
    "similarity": 0.031
   },
   {
-   "full_name": "dreamtickpier/GTA-6-KytyPS5-GTA6-GTAVI",
-   "url": "https://github.com/dreamtickpier/GTA-6-KytyPS5-GTA6-GTAVI",
+   "full_name": "SavageMizukagePower/GTA-6-KytyPS5-GTA6-GTAVI",
+   "url": "https://github.com/SavageMizukagePower/GTA-6-KytyPS5-GTA6-GTAVI",
    "stars": 81,
-   "created_at": "2026-10-16T08:36:04Z",
-   "pushed_at": "2026-12-14T07:12:37Z",
+   "created_at": "2026-10-16T09:19:58Z",
+   "pushed_at": "2026-12-14T14:45:53Z",
    "age_days": 59,
    "language": null,
-   "size_kb": 42,
+   "size_kb": 0,
    "has_code": false,
-   "commits": 101,
-   "first_seen": "2026-12-14T07:42:47Z",
+   "commits": 46,
+   "first_seen": "2026-12-14T14:59:46Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
@@ -202,21 +202,70 @@
    "similarity": 0.066
   },
   {
-   "full_name": "heeeet111/gta2-seuko-vice-edition",
-   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
-   "stars": 57,
-   "created_at": "2026-09-21T21:27:16Z",
-   "pushed_at": "2026-12-14T07:37:15Z",
-   "age_days": 83,
-   "language": "HTML",
-   "size_kb": 1014,
+   "full_name": "Noamb15/gta6-save-to-anything",
+   "url": "https://github.com/Noamb15/gta6-save-to-anything",
+   "stars": 66,
+   "created_at": "2026-11-28T16:22:05Z",
+   "pushed_at": "2026-12-14T11:30:11Z",
+   "age_days": 15,
+   "language": "Rust",
+   "size_kb": 23156,
    "has_code": true,
-   "commits": 335,
-   "first_seen": "2026-12-14T09:10:25Z",
-   "flagged": false,
+   "commits": 56,
+   "first_seen": "2026-12-14T14:59:46Z",
+   "flagged": true,
    "inspected": true,
-   "reasons": [],
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
    "similarity": 0.039
+  },
+  {
+   "full_name": "APOTHEKKER/GrandTheftMenu",
+   "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
+   "stars": 61,
+   "created_at": "2026-12-10T15:43:36Z",
+   "pushed_at": "2026-12-14T12:45:13Z",
+   "age_days": 3,
+   "language": "JavaScript",
+   "size_kb": 68533,
+   "has_code": true,
+   "commits": 36,
+   "first_seen": "2026-12-14T14:59:46Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.068
+  },
+  {
+   "full_name": "viper-community/viper",
+   "url": "https://github.com/viper-community/viper",
+   "stars": 60,
+   "created_at": "2026-11-25T15:56:31Z",
+   "pushed_at": "2026-12-14T11:08:19Z",
+   "age_days": 18,
+   "language": "Rust",
+   "size_kb": 18179,
+   "has_code": true,
+   "commits": 137,
+   "first_seen": "2026-12-14T14:59:46Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.049
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -240,12 +289,12 @@
    "url": "https://github.com/ProtectorProvide71/gta-6-pc-port",
    "stars": 44,
    "created_at": "2026-12-03T14:51:53Z",
-   "pushed_at": "2026-12-14T07:51:15Z",
-   "age_days": 10,
+   "pushed_at": "2026-12-14T14:45:13Z",
+   "age_days": 11,
    "language": "C++",
-   "size_kb": 389,
+   "size_kb": 399,
    "has_code": true,
-   "commits": 194,
+   "commits": 197,
    "first_seen": "2026-12-06T01:14:23Z",
    "flagged": true,
    "inspected": true,
@@ -279,7 +328,7 @@
    "stars": 42,
    "created_at": "2026-11-27T14:39:35Z",
    "pushed_at": "2026-12-01T06:29:41Z",
-   "age_days": 16,
+   "age_days": 17,
    "language": "Python",
    "size_kb": 24315,
    "has_code": true,
@@ -302,7 +351,7 @@
   {
    "full_name": "Linox-IDK/LNX-xsp",
    "url": "https://github.com/Linox-IDK/LNX-xsp",
-   "stars": 27,
+   "stars": 28,
    "created_at": "2026-11-24T21:56:08Z",
    "pushed_at": "2026-12-14T06:13:59Z",
    "age_days": 19,
@@ -323,19 +372,19 @@
   {
    "full_name": "Lanza17/VIctory-GTX1060-ES",
    "url": "https://github.com/Lanza17/VIctory-GTX1060-ES",
-   "stars": 24,
+   "stars": 25,
    "created_at": "2026-11-28T10:57:54Z",
-   "pushed_at": "2026-12-14T05:47:04Z",
-   "age_days": 15,
+   "pushed_at": "2026-12-14T13:39:26Z",
+   "age_days": 16,
    "language": "Rust",
-   "size_kb": 9420,
+   "size_kb": 9478,
    "has_code": true,
-   "commits": 19,
+   "commits": 22,
    "first_seen": "2026-12-14T07:42:47Z",
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.053
+   "similarity": 0.039
   },
   {
    "full_name": "Dathinel/victory-4gb",
@@ -380,12 +429,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 11,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-12T09:27:37Z",
-   "age_days": 28,
+   "pushed_at": "2026-12-14T11:18:16Z",
+   "age_days": 29,
    "language": "Rust",
-   "size_kb": 69502,
+   "size_kb": 69609,
    "has_code": true,
-   "commits": 3406,
+   "commits": 3412,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": true,
    "inspected": true,
@@ -394,7 +443,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.05
+   "similarity": 0.049
   },
   {
    "full_name": "CODE-THEJ/game-scarlett-master",
@@ -450,23 +499,6 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.057
-  },
-  {
-   "full_name": "fitgirlrecomp/FitGirl",
-   "url": "https://github.com/fitgirlrecomp/FitGirl",
-   "stars": 10,
-   "created_at": "2026-11-26T18:49:58Z",
-   "pushed_at": "2026-12-02T00:33:58Z",
-   "age_days": 17,
-   "language": "C++",
-   "size_kb": 1433,
-   "has_code": true,
-   "commits": 116,
-   "first_seen": "2026-12-14T00:15:14Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.045
   }
  ],
  "forks_flagged": [
