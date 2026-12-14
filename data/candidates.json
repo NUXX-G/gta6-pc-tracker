@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:41:14Z",
+ "generated": "2026-12-14T09:09:00Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -63,7 +63,7 @@
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1692,
+   "stars": 1691,
    "created_at": "2026-11-23T12:57:17Z",
    "pushed_at": "2026-12-14T04:36:08Z",
    "age_days": 20,
@@ -84,7 +84,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1202,
+   "stars": 1204,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-13T14:56:46Z",
    "age_days": 22,
@@ -97,27 +97,6 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.06
-  },
-  {
-   "full_name": "LuckyHead11/ViceLauncher",
-   "url": "https://github.com/LuckyHead11/ViceLauncher",
-   "stars": 324,
-   "created_at": "2026-11-28T17:12:27Z",
-   "pushed_at": "2026-12-14T04:19:20Z",
-   "age_days": 15,
-   "language": "Python",
-   "size_kb": 37525,
-   "has_code": true,
-   "commits": 353,
-   "first_seen": "2026-12-14T00:15:14Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.044
   },
   {
    "full_name": "ranveersoni98/Xenora",
@@ -144,7 +123,7 @@
    "pushed_at": "2026-12-14T07:34:43Z",
    "age_days": 22,
    "language": "Python",
-   "size_kb": 5850,
+   "size_kb": 15884,
    "has_code": true,
    "commits": 1874,
    "first_seen": "2026-11-24T13:01:19Z",
@@ -179,12 +158,12 @@
    "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
    "stars": 106,
    "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-14T07:31:34Z",
+   "pushed_at": "2026-12-14T09:09:10Z",
    "age_days": 20,
    "language": "Rust",
-   "size_kb": 15102802,
+   "size_kb": 15127387,
    "has_code": true,
-   "commits": 465,
+   "commits": 466,
    "first_seen": "2026-12-06T00:11:36Z",
    "flagged": true,
    "inspected": true,
@@ -201,9 +180,9 @@
    "stars": 81,
    "created_at": "2026-10-16T08:36:04Z",
    "pushed_at": "2026-12-14T07:12:37Z",
-   "age_days": 58,
+   "age_days": 59,
    "language": null,
-   "size_kb": 0,
+   "size_kb": 42,
    "has_code": false,
    "commits": 101,
    "first_seen": "2026-12-14T07:42:47Z",
@@ -221,6 +200,23 @@
     }
    ],
    "similarity": 0.066
+  },
+  {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-14T07:37:15Z",
+   "age_days": 83,
+   "language": "HTML",
+   "size_kb": 1014,
+   "has_code": true,
+   "commits": 335,
+   "first_seen": "2026-12-14T09:10:25Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.039
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -244,12 +240,12 @@
    "url": "https://github.com/ProtectorProvide71/gta-6-pc-port",
    "stars": 44,
    "created_at": "2026-12-03T14:51:53Z",
-   "pushed_at": "2026-12-14T05:34:34Z",
+   "pushed_at": "2026-12-14T07:51:15Z",
    "age_days": 10,
    "language": "C++",
-   "size_kb": 384,
+   "size_kb": 389,
    "has_code": true,
-   "commits": 193,
+   "commits": 194,
    "first_seen": "2026-12-06T01:14:23Z",
    "flagged": true,
    "inspected": true,
@@ -471,27 +467,6 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.045
-  },
-  {
-   "full_name": "NitricAcidDev/Omega-VI",
-   "url": "https://github.com/NitricAcidDev/Omega-VI",
-   "stars": 10,
-   "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-14T07:25:44Z",
-   "age_days": 19,
-   "language": "C#",
-   "size_kb": 19968,
-   "has_code": true,
-   "commits": 646,
-   "first_seen": "2026-12-14T07:42:47Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.056
   }
  ],
  "forks_flagged": [

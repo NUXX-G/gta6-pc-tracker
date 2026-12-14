@@ -2935,7 +2935,7 @@
   }
  },
  {
-  "t": "2026-12-07T03:51:00Z",
+  "t": "2026-12-07T08:57:15Z",
   "p": {
    "el1xr": {
     "phase": 7,
@@ -2947,12 +2947,22 @@
     "commits_24h": 0,
     "status": "stale"
    },
+   "foxhound": {
+    "phase": 7,
+    "partial": true,
+    "score": 85.0,
+    "stars": 3464,
+    "forks": 0,
+    "contributors": 35,
+    "commits_24h": 0,
+    "status": "stale"
+   },
    "victory-hydra": {
     "phase": 7,
     "partial": true,
     "score": 85.0,
-    "stars": 188,
-    "forks": 29,
+    "stars": 187,
+    "forks": 30,
     "contributors": 1,
     "commits_24h": 0,
     "status": "stale"
@@ -2991,7 +3001,7 @@
     "phase": 7,
     "partial": true,
     "score": 85.0,
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "contributors": 2,
     "commits_24h": 0,
@@ -3082,7 +3092,7 @@
     "partial": false,
     "score": 20.0,
     "stars": 1832,
-    "forks": 117,
+    "forks": 116,
     "contributors": 31,
     "commits_24h": 0,
     "status": "stale"
@@ -3091,7 +3101,7 @@
     "phase": 1,
     "partial": true,
     "score": 10.0,
-    "stars": 252,
+    "stars": 254,
     "forks": 16,
     "contributors": 4,
     "commits_24h": 0,
@@ -3106,16 +3116,6 @@
     "contributors": null,
     "commits_24h": 0,
     "status": "dmca"
-   },
-   "foxhound": {
-    "phase": 7,
-    "partial": true,
-    "score": 85.0,
-    "stars": null,
-    "forks": null,
-    "contributors": null,
-    "commits_24h": 0,
-    "status": "missing"
    },
    "leonida-continued": {
     "phase": 7,
