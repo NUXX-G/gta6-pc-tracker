@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:38:23Z",
+ "generated": "2026-12-16T22:45:37Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3406,
+   "stars": 3408,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-16T20:02:31Z",
    "age_days": 21,
@@ -137,12 +137,12 @@
    "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
    "stars": 116,
    "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-16T21:11:57Z",
+   "pushed_at": "2026-12-16T22:11:50Z",
    "age_days": 22,
    "language": "Rust",
-   "size_kb": 16315514,
+   "size_kb": 16315762,
    "has_code": true,
-   "commits": 521,
+   "commits": 522,
    "first_seen": "2026-12-06T00:11:36Z",
    "flagged": true,
    "inspected": true,
@@ -156,10 +156,10 @@
   {
    "full_name": "0x000NULL/vicehook",
    "url": "https://github.com/0x000NULL/vicehook",
-   "stars": 102,
+   "stars": 103,
    "created_at": "2026-11-30T21:45:36Z",
    "pushed_at": "2026-12-16T20:23:03Z",
-   "age_days": 15,
+   "age_days": 16,
    "language": "C++",
    "size_kb": 2634,
    "has_code": true,
@@ -202,6 +202,44 @@
    "similarity": 0.066
   },
   {
+   "full_name": "dliedke/gta6master-vodka",
+   "url": "https://github.com/dliedke/gta6master-vodka",
+   "stars": 60,
+   "created_at": "2026-12-09T23:34:26Z",
+   "pushed_at": "2026-12-16T15:47:38Z",
+   "age_days": 6,
+   "language": "C++",
+   "size_kb": 1900,
+   "has_code": true,
+   "commits": 17,
+   "first_seen": "2026-12-16T22:46:57Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.045
+  },
+  {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-16T21:37:22Z",
+   "age_days": 86,
+   "language": "HTML",
+   "size_kb": 1046,
+   "has_code": true,
+   "commits": 339,
+   "first_seen": "2026-12-16T22:46:57Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.039
+  },
+  {
    "full_name": "HyperExtendedReality/strata",
    "url": "https://github.com/HyperExtendedReality/strata",
    "stars": 47,
@@ -224,7 +262,7 @@
    "stars": 36,
    "created_at": "2026-11-24T21:56:08Z",
    "pushed_at": "2026-12-15T23:33:07Z",
-   "age_days": 21,
+   "age_days": 22,
    "language": "HLSL",
    "size_kb": 14596,
    "has_code": true,
@@ -281,7 +319,7 @@
    "pushed_at": "2026-12-16T21:07:49Z",
    "age_days": 31,
    "language": "Rust",
-   "size_kb": 71697,
+   "size_kb": 72269,
    "has_code": true,
    "commits": 3423,
    "first_seen": "2026-12-13T17:26:20Z",
@@ -337,12 +375,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 10,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-16T21:39:51Z",
+   "pushed_at": "2026-12-16T22:37:54Z",
    "age_days": 22,
    "language": "C#",
-   "size_kb": 17460,
+   "size_kb": 17494,
    "has_code": true,
-   "commits": 768,
+   "commits": 774,
    "first_seen": "2026-12-15T12:18:45Z",
    "flagged": true,
    "inspected": true,
@@ -354,6 +392,27 @@
    "similarity": 0.06
   },
   {
+   "full_name": "ZazaTsar/the-contractor",
+   "url": "https://github.com/ZazaTsar/the-contractor",
+   "stars": 8,
+   "created_at": "2026-12-14T02:51:25Z",
+   "pushed_at": "2026-12-16T21:49:53Z",
+   "age_days": 2,
+   "language": "Luau",
+   "size_kb": 62810,
+   "has_code": true,
+   "commits": 11,
+   "first_seen": "2026-12-16T22:46:57Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.041
+  },
+  {
    "full_name": "lordon1a/rampa",
    "url": "https://github.com/lordon1a/rampa",
    "stars": 6,
@@ -361,7 +420,7 @@
    "pushed_at": "2026-12-16T21:26:58Z",
    "age_days": 10,
    "language": "Rust",
-   "size_kb": 18553,
+   "size_kb": 18873,
    "has_code": true,
    "commits": 232,
    "first_seen": "2026-12-16T12:15:40Z",
@@ -396,6 +455,23 @@
    "similarity": 0.043
   },
   {
+   "full_name": "edupode/anyxboxseries",
+   "url": "https://github.com/edupode/anyxboxseries",
+   "stars": 5,
+   "created_at": "2026-11-20T22:59:15Z",
+   "pushed_at": "2026-12-16T21:22:21Z",
+   "age_days": 25,
+   "language": "Rust",
+   "size_kb": 20998,
+   "has_code": true,
+   "commits": 65,
+   "first_seen": "2026-12-16T22:46:57Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.054
+  },
+  {
    "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
    "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
    "stars": 5,
@@ -415,89 +491,6 @@
     }
    ],
    "similarity": 0.034
-  },
-  {
-   "full_name": "1ilence/lasvegas-launcher",
-   "url": "https://github.com/1ilence/lasvegas-launcher",
-   "stars": 5,
-   "created_at": "2026-12-09T23:04:02Z",
-   "pushed_at": "2026-12-16T21:37:47Z",
-   "age_days": 6,
-   "language": "PowerShell",
-   "size_kb": 13712,
-   "has_code": true,
-   "commits": 104,
-   "first_seen": "2026-12-16T21:39:54Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "hosting"
-    }
-   ],
-   "similarity": 0.059
-  },
-  {
-   "full_name": "Wallsy19/scorpion-emu",
-   "url": "https://github.com/Wallsy19/scorpion-emu",
-   "stars": 5,
-   "created_at": "2026-11-29T04:07:29Z",
-   "pushed_at": "2026-12-16T05:27:01Z",
-   "age_days": 17,
-   "language": "Rust",
-   "size_kb": 6138,
-   "has_code": true,
-   "commits": 51,
-   "first_seen": "2026-12-16T21:39:54Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.033
-  },
-  {
-   "full_name": "ihateturtles41sigma/larp-rdna1",
-   "url": "https://github.com/ihateturtles41sigma/larp-rdna1",
-   "stars": 5,
-   "created_at": "2026-12-12T11:27:11Z",
-   "pushed_at": "2026-12-15T06:08:17Z",
-   "age_days": 4,
-   "language": "HLSL",
-   "size_kb": 13912,
-   "has_code": true,
-   "commits": 190,
-   "first_seen": "2026-12-16T21:39:54Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.067
-  },
-  {
-   "full_name": "amedevteam/AME",
-   "url": "https://github.com/amedevteam/AME",
-   "stars": 5,
-   "created_at": "2026-11-29T02:25:10Z",
-   "pushed_at": "2026-12-09T09:25:11Z",
-   "age_days": 17,
-   "language": "C++",
-   "size_kb": 63353,
-   "has_code": true,
-   "commits": 20,
-   "first_seen": "2026-12-16T21:39:54Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.059
   }
  ],
  "forks_flagged": [
