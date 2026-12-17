@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:13:07Z",
+ "generated": "2026-12-17T03:30:07Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3419,
+   "stars": 3421,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-17T00:27:31Z",
    "age_days": 21,
@@ -63,7 +63,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1233,
+   "stars": 1234,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-16T12:51:13Z",
    "age_days": 25,
@@ -76,6 +76,27 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.06
+  },
+  {
+   "full_name": "LuckyHead11/ViceLauncher",
+   "url": "https://github.com/LuckyHead11/ViceLauncher",
+   "stars": 343,
+   "created_at": "2026-11-28T17:12:27Z",
+   "pushed_at": "2026-12-17T03:29:19Z",
+   "age_days": 18,
+   "language": "Python",
+   "size_kb": 39334,
+   "has_code": true,
+   "commits": 367,
+   "first_seen": "2026-12-17T03:31:41Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.047
   },
   {
    "full_name": "ranveersoni98/Xenora",
@@ -140,7 +161,7 @@
    "pushed_at": "2026-12-17T02:11:45Z",
    "age_days": 23,
    "language": "Rust",
-   "size_kb": 16315763,
+   "size_kb": 16322461,
    "has_code": true,
    "commits": 524,
    "first_seen": "2026-12-06T00:11:36Z",
@@ -156,14 +177,14 @@
   {
    "full_name": "0x000NULL/vicehook",
    "url": "https://github.com/0x000NULL/vicehook",
-   "stars": 107,
+   "stars": 109,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-17T02:09:05Z",
+   "pushed_at": "2026-12-17T03:23:35Z",
    "age_days": 16,
    "language": "C++",
-   "size_kb": 3536,
+   "size_kb": 3790,
    "has_code": true,
-   "commits": 349,
+   "commits": 364,
    "first_seen": "2026-12-16T01:01:48Z",
    "flagged": true,
    "inspected": true,
@@ -173,6 +194,44 @@
     }
    ],
    "similarity": 0.046
+  },
+  {
+   "full_name": "dliedke/gta6master-vodka",
+   "url": "https://github.com/dliedke/gta6master-vodka",
+   "stars": 60,
+   "created_at": "2026-12-09T23:34:26Z",
+   "pushed_at": "2026-12-17T01:20:39Z",
+   "age_days": 7,
+   "language": "C++",
+   "size_kb": 1905,
+   "has_code": true,
+   "commits": 18,
+   "first_seen": "2026-12-17T03:31:41Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.045
+  },
+  {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-17T02:08:16Z",
+   "age_days": 86,
+   "language": "HTML",
+   "size_kb": 1054,
+   "has_code": true,
+   "commits": 340,
+   "first_seen": "2026-12-17T03:31:41Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.039
   },
   {
    "full_name": "AntiDajjal/m0-mod-menu",
@@ -258,7 +317,7 @@
    "pushed_at": "2026-12-17T01:32:29Z",
    "age_days": 15,
    "language": "Rust",
-   "size_kb": 6522,
+   "size_kb": 9170,
    "has_code": true,
    "commits": 47,
    "first_seen": "2026-12-17T02:14:39Z",
@@ -277,7 +336,7 @@
    "stars": 12,
    "created_at": "2026-11-25T02:39:10Z",
    "pushed_at": "2026-12-07T15:05:38Z",
-   "age_days": 21,
+   "age_days": 22,
    "language": "C++",
    "size_kb": 17390,
    "has_code": true,
@@ -352,12 +411,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 10,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-17T02:12:59Z",
+   "pushed_at": "2026-12-17T02:26:01Z",
    "age_days": 22,
    "language": "C#",
-   "size_kb": 17628,
+   "size_kb": 18053,
    "has_code": true,
-   "commits": 789,
+   "commits": 792,
    "first_seen": "2026-12-15T12:18:45Z",
    "flagged": true,
    "inspected": true,
@@ -374,7 +433,7 @@
    "stars": 9,
    "created_at": "2026-12-14T02:51:25Z",
    "pushed_at": "2026-12-16T23:18:29Z",
-   "age_days": 2,
+   "age_days": 3,
    "language": "Luau",
    "size_kb": 63257,
    "has_code": true,
@@ -397,7 +456,7 @@
    "pushed_at": "2026-12-17T01:54:33Z",
    "age_days": 26,
    "language": "Rust",
-   "size_kb": 20998,
+   "size_kb": 21005,
    "has_code": true,
    "commits": 66,
    "first_seen": "2026-12-16T22:46:57Z",
@@ -426,72 +485,6 @@
     }
    ],
    "similarity": 0.034
-  },
-  {
-   "full_name": "Wallsy19/scorpion-emu",
-   "url": "https://github.com/Wallsy19/scorpion-emu",
-   "stars": 5,
-   "created_at": "2026-11-29T04:07:29Z",
-   "pushed_at": "2026-12-17T00:53:06Z",
-   "age_days": 17,
-   "language": "Rust",
-   "size_kb": 6571,
-   "has_code": true,
-   "commits": 54,
-   "first_seen": "2026-12-16T23:37:50Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.033
-  },
-  {
-   "full_name": "1ilence/lasvegas-launcher",
-   "url": "https://github.com/1ilence/lasvegas-launcher",
-   "stars": 5,
-   "created_at": "2026-12-09T23:04:02Z",
-   "pushed_at": "2026-12-17T01:45:44Z",
-   "age_days": 7,
-   "language": "PowerShell",
-   "size_kb": 13794,
-   "has_code": true,
-   "commits": 104,
-   "first_seen": "2026-12-17T02:14:39Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "hosting"
-    }
-   ],
-   "similarity": 0.059
-  },
-  {
-   "full_name": "ihateturtles41sigma/larp-rdna1",
-   "url": "https://github.com/ihateturtles41sigma/larp-rdna1",
-   "stars": 5,
-   "created_at": "2026-12-12T11:27:11Z",
-   "pushed_at": "2026-12-15T06:08:17Z",
-   "age_days": 4,
-   "language": "HLSL",
-   "size_kb": 13912,
-   "has_code": true,
-   "commits": 190,
-   "first_seen": "2026-12-17T02:14:39Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.067
   }
  ],
  "forks_flagged": [
