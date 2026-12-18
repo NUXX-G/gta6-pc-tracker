@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:27:40Z",
+ "generated": "2026-12-18T07:09:51Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3470,
+   "stars": 3471,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-18T00:21:26Z",
    "age_days": 22,
@@ -44,12 +44,12 @@
    "url": "https://github.com/zortos293/XSEmu",
    "stars": 1692,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-18T06:27:17Z",
+   "pushed_at": "2026-12-18T06:53:38Z",
    "age_days": 24,
    "language": "Rust",
    "size_kb": 41355,
    "has_code": true,
-   "commits": 3898,
+   "commits": 3899,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -101,12 +101,12 @@
   {
    "full_name": "pixl27/ProjectReCity",
    "url": "https://github.com/pixl27/ProjectReCity",
-   "stars": 307,
+   "stars": 310,
    "created_at": "2026-11-22T04:40:06Z",
    "pushed_at": "2026-12-18T05:48:20Z",
    "age_days": 26,
    "language": "Python",
-   "size_kb": 15884,
+   "size_kb": 15885,
    "has_code": true,
    "commits": 1875,
    "first_seen": "2026-11-24T13:01:19Z",
@@ -162,7 +162,7 @@
    "url": "https://github.com/0x000NULL/vicehook",
    "stars": 119,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-18T05:23:55Z",
+   "pushed_at": "2026-12-18T07:05:23Z",
    "age_days": 17,
    "language": "C++",
    "size_kb": 6336,
@@ -177,30 +177,6 @@
     }
    ],
    "similarity": 0.044
-  },
-  {
-   "full_name": "Noamb15/gta6-save-to-anything",
-   "url": "https://github.com/Noamb15/gta6-save-to-anything",
-   "stars": 102,
-   "created_at": "2026-11-28T16:22:05Z",
-   "pushed_at": "2026-12-17T23:10:40Z",
-   "age_days": 19,
-   "language": "Rust",
-   "size_kb": 24661,
-   "has_code": true,
-   "commits": 70,
-   "first_seen": "2026-12-17T16:28:18Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.041
   },
   {
    "full_name": "Guernica4u/GTA6-PC-Port-Archive",
@@ -224,25 +200,28 @@
    "similarity": 0.031
   },
   {
-   "full_name": "dliedke/gta6master-vodka",
-   "url": "https://github.com/dliedke/gta6master-vodka",
-   "stars": 64,
-   "created_at": "2026-12-09T23:34:26Z",
-   "pushed_at": "2026-12-17T23:42:54Z",
-   "age_days": 8,
-   "language": "C++",
-   "size_kb": 1974,
+   "full_name": "ReVIvedMP/ReVIved-MP",
+   "url": "https://github.com/ReVIvedMP/ReVIved-MP",
+   "stars": 76,
+   "created_at": "2026-12-09T07:08:24Z",
+   "pushed_at": "2026-12-18T06:53:26Z",
+   "age_days": 9,
+   "language": "Rust",
+   "size_kb": 6763,
    "has_code": true,
-   "commits": 21,
-   "first_seen": "2026-12-17T21:07:50Z",
+   "commits": 1101,
+   "first_seen": "2026-12-18T07:11:09Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
     {
      "code": "binaries"
+    },
+    {
+     "code": "password"
     }
    ],
-   "similarity": 0.044
+   "similarity": 0.06
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -281,23 +260,6 @@
     }
    ],
    "similarity": 0.049
-  },
-  {
-   "full_name": "soldsawn/ps5-gta6-rawaim",
-   "url": "https://github.com/soldsawn/ps5-gta6-rawaim",
-   "stars": 25,
-   "created_at": "2026-11-29T01:08:33Z",
-   "pushed_at": "2026-12-18T00:11:50Z",
-   "age_days": 19,
-   "language": "C",
-   "size_kb": 2651,
-   "has_code": true,
-   "commits": 24,
-   "first_seen": "2026-12-18T00:29:07Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.039
   },
   {
    "full_name": "Dathinel/victory-4gb",
@@ -456,6 +418,27 @@
    "similarity": 0.07
   },
   {
+   "full_name": "CrumbleCode/aVIary",
+   "url": "https://github.com/CrumbleCode/aVIary",
+   "stars": 6,
+   "created_at": "2026-12-12T10:20:23Z",
+   "pushed_at": "2026-12-18T05:36:21Z",
+   "age_days": 5,
+   "language": "Rust",
+   "size_kb": 6917,
+   "has_code": true,
+   "commits": 53,
+   "first_seen": "2026-12-18T07:11:09Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.043
+  },
+  {
    "full_name": "edupode/anyxboxseries",
    "url": "https://github.com/edupode/anyxboxseries",
    "stars": 5,
@@ -463,7 +446,7 @@
    "pushed_at": "2026-12-18T05:51:49Z",
    "age_days": 27,
    "language": "Rust",
-   "size_kb": 21086,
+   "size_kb": 21093,
    "has_code": true,
    "commits": 70,
    "first_seen": "2026-12-18T06:28:58Z",
@@ -492,6 +475,27 @@
     }
    ],
    "similarity": 0.034
+  },
+  {
+   "full_name": "Wallsy19/scorpion-emu",
+   "url": "https://github.com/Wallsy19/scorpion-emu",
+   "stars": 5,
+   "created_at": "2026-11-29T04:07:29Z",
+   "pushed_at": "2026-12-17T04:37:39Z",
+   "age_days": 19,
+   "language": "Rust",
+   "size_kb": 6965,
+   "has_code": true,
+   "commits": 55,
+   "first_seen": "2026-12-18T07:11:09Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.037
   }
  ],
  "forks_flagged": [
