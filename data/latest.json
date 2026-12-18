@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:45:08Z",
+ "generated": "2026-12-18T14:28:24Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 421,
+     "h": 422,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 256,
+     "h": 257,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 374,
+     "h": 375,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 352,
+     "h": 353,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 311,
+     "h": 312,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 454,
+     "h": 455,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1558,34 +1558,11 @@
        "loader",
        "docs"
       ]
-     },
-     {
-      "sha": "88e69c825c",
-      "url": "https://github.com/fabionfsc/sixseven/commit/88e69c825c1d57cf9b092de202a7722ccb5f025d",
-      "date": "2026-12-11T14:25:19Z",
-      "areas": [
-       "other"
-      ]
-     },
-     {
-      "sha": "3711db2c1b",
-      "url": "https://github.com/fabionfsc/sixseven/commit/3711db2c1b149e8f74381d5d5d5610be27122320",
-      "date": "2026-12-11T14:23:45Z",
-      "areas": [
-       "gpu",
-       "shaders",
-       "audio",
-       "input",
-       "loader",
-       "perf",
-       "vendor",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 11,
-    "commits_7d": 55,
-    "commits_sampled": 55,
+    "commits_7d": 53,
+    "commits_sampled": 53,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -1661,19 +1638,25 @@
     "shaders": 2
    },
    "areas_7d": {
-    "docs": 33,
-    "gpu": 30,
-    "loader": 11,
-    "shaders": 7,
-    "perf": 7,
-    "input": 4,
-    "other": 4,
-    "vendor": 2,
-    "audio": 1
+    "docs": 32,
+    "gpu": 29,
+    "loader": 10,
+    "shaders": 6,
+    "perf": 6,
+    "input": 3,
+    "other": 3,
+    "vendor": 1
    },
    "commits_24h": 11,
-   "commits_7d": 55,
-   "signals_good": [],
+   "commits_7d": 53,
+   "signals_good": [
+    {
+     "code": "activity_up",
+     "n24": 11,
+     "avg": 7.0,
+     "evidence": "https://github.com/fabionfsc/sixseven/commits"
+    }
+   ],
    "signals_bad": [
     {
      "code": "binaries",
@@ -1847,7 +1830,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 544,
+     "h": 545,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1975,7 +1958,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 588,
+     "h": 589,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -2335,7 +2318,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 484,
+     "h": 485,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2511,7 +2494,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 475,
+     "h": 476,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2637,7 +2620,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 541,
+     "h": 542,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2794,7 +2777,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 552,
+     "h": 553,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -4398,14 +4381,14 @@
    "credibility": "unverified"
   },
   {
-   "id": "ffb8265dd184eb9c",
+   "id": "81859ccb000afb49",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=RWtM5TLIMPQ",
-   "thumb": "https://i.ytimg.com/vi/RWtM5TLIMPQ/hqdefault.jpg",
-   "embed": "RWtM5TLIMPQ",
+   "url": "https://www.youtube.com/watch?v=2gKfG8M4rZ4",
+   "thumb": "https://i.ytimg.com/vi/2gKfG8M4rZ4/hqdefault.jpg",
+   "embed": "2gKfG8M4rZ4",
    "source": "youtube",
-   "source_label": "YouTube · ERLANOS",
-   "created": "2026-12-17T13:48:23Z",
+   "source_label": "YouTube · Karan Benchmarks",
+   "created": "2026-12-17T14:31:53Z",
    "credibility": "unverified"
   },
   {
@@ -4416,7 +4399,7 @@
    "embed": "NULcEgSiyiM",
    "source": "youtube",
    "source_label": "YouTube · Vira Gaming",
-   "created": "2026-12-17T13:48:19Z",
+   "created": "2026-12-17T14:31:50Z",
    "credibility": "unverified"
   },
   {
@@ -4761,6 +4744,28 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "f248017ab6987939",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KKNchOzO6YY",
+   "thumb": "https://i.ytimg.com/vi/KKNchOzO6YY/hqdefault.jpg",
+   "embed": "KKNchOzO6YY",
+   "source": "youtube",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-15T14:31:46Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "d7a2963b2ef8c834",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=W5ZqhKS1F7M",
+   "thumb": "https://i.ytimg.com/vi/W5ZqhKS1F7M/hqdefault.jpg",
+   "embed": "W5ZqhKS1F7M",
+   "source": "youtube",
+   "source_label": "YouTube · Gaming Optimized",
+   "created": "2026-12-15T14:31:38Z",
    "credibility": "unverified"
   },
   {
@@ -5213,19 +5218,21 @@
  ],
  "weekly": [],
  "media": [
-  "ffb8265dd184eb9c",
-  "41dc8ffadc0b0dc3"
+  "81859ccb000afb49",
+  "41dc8ffadc0b0dc3",
+  "f248017ab6987939",
+  "d7a2963b2ef8c834"
  ],
  "media_items": [
   {
-   "id": "ffb8265dd184eb9c",
+   "id": "81859ccb000afb49",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=RWtM5TLIMPQ",
-   "thumb": "https://i.ytimg.com/vi/RWtM5TLIMPQ/hqdefault.jpg",
-   "embed": "RWtM5TLIMPQ",
+   "url": "https://www.youtube.com/watch?v=2gKfG8M4rZ4",
+   "thumb": "https://i.ytimg.com/vi/2gKfG8M4rZ4/hqdefault.jpg",
+   "embed": "2gKfG8M4rZ4",
    "source": "youtube",
-   "source_label": "YouTube · ERLANOS",
-   "created": "2026-12-17T13:48:23Z",
+   "source_label": "YouTube · Karan Benchmarks",
+   "created": "2026-12-17T14:31:53Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5238,7 +5245,33 @@
    "embed": "NULcEgSiyiM",
    "source": "youtube",
    "source_label": "YouTube · Vira Gaming",
-   "created": "2026-12-17T13:48:19Z",
+   "created": "2026-12-17T14:31:50Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "f248017ab6987939",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KKNchOzO6YY",
+   "thumb": "https://i.ytimg.com/vi/KKNchOzO6YY/hqdefault.jpg",
+   "embed": "KKNchOzO6YY",
+   "source": "youtube",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-15T14:31:46Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "d7a2963b2ef8c834",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=W5ZqhKS1F7M",
+   "thumb": "https://i.ytimg.com/vi/W5ZqhKS1F7M/hqdefault.jpg",
+   "embed": "W5ZqhKS1F7M",
+   "source": "youtube",
+   "source_label": "YouTube · Gaming Optimized",
+   "created": "2026-12-15T14:31:38Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -6905,7 +6938,7 @@
  "stats": {
   "dropped_legal": 53,
   "dropped_spoiler": 15,
-  "http_calls": 463
+  "http_calls": 464
  },
  "phase_changes": [
   {
@@ -7241,7 +7274,7 @@
  ],
  "reddit_freshness": {
   "newest": "2026-12-17T16:42:12Z",
-  "lag_h": 21.0,
+  "lag_h": 21.8,
   "stale": true
  }
 }
