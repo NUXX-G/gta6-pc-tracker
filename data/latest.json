@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:00:16Z",
+ "generated": "2026-12-19T14:45:10Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 445,
+     "h": 446,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 398,
+     "h": 399,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 376,
+     "h": 377,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 478,
+     "h": 479,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1915,7 +1915,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 612,
+     "h": 613,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -2095,7 +2095,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 580,
+     "h": 581,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -2577,7 +2577,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 565,
+     "h": 566,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2734,7 +2734,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 576,
+     "h": 577,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2905,7 +2905,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 365,
+     "h": 366,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -4130,7 +4130,7 @@
    "embed": "-YU5EZaVS-I",
    "source": "youtube",
    "source_label": "YouTube · Ash Pd",
-   "created": "2026-12-19T09:03:45Z",
+   "created": "2026-12-19T09:48:03Z",
    "credibility": "unverified"
   },
   {
@@ -4141,7 +4141,7 @@
    "embed": "b6TzVNWXntE",
    "source": "youtube",
    "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T09:03:31Z",
+   "created": "2026-12-19T09:47:57Z",
    "credibility": "unverified"
   },
   {
@@ -4305,6 +4305,17 @@
    "embed": null,
    "credibility": "community",
    "headline": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More"
+  },
+  {
+   "id": "29c9b82840d5eb17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D9Kh0YglAfI",
+   "thumb": "https://i.ytimg.com/vi/D9Kh0YglAfI/hqdefault.jpg",
+   "embed": "D9Kh0YglAfI",
+   "source": "youtube",
+   "source_label": "YouTube · Glitch Dad",
+   "created": "2026-12-18T14:47:57Z",
+   "credibility": "unverified"
   },
   {
    "id": "09392fbfd8d534cc",
@@ -5041,7 +5052,8 @@
  "weekly": [],
  "media": [
   "d690196babe3a685",
-  "ef6ba57cf686b7ea"
+  "ef6ba57cf686b7ea",
+  "29c9b82840d5eb17"
  ],
  "media_items": [
   {
@@ -5052,7 +5064,7 @@
    "embed": "-YU5EZaVS-I",
    "source": "youtube",
    "source_label": "YouTube · Ash Pd",
-   "created": "2026-12-19T09:03:45Z",
+   "created": "2026-12-19T09:48:03Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5065,7 +5077,20 @@
    "embed": "b6TzVNWXntE",
    "source": "youtube",
    "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T09:03:31Z",
+   "created": "2026-12-19T09:47:57Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "29c9b82840d5eb17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D9Kh0YglAfI",
+   "thumb": "https://i.ytimg.com/vi/D9Kh0YglAfI/hqdefault.jpg",
+   "embed": "D9Kh0YglAfI",
+   "source": "youtube",
+   "source_label": "YouTube · Glitch Dad",
+   "created": "2026-12-18T14:47:57Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -6455,6 +6480,15 @@
   },
   {
    "code": "clone",
+   "repo": "evaildev/vodka-evail",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "NitricAcidDev/Omega-VI",
    "reasons": [
     {
@@ -6492,27 +6526,6 @@
   {
    "code": "clone",
    "repo": "Wallsy19/scorpion-emu",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "1ilence/lasvegas-launcher",
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "hosting"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "ProjectReCity/ProjectReCity",
    "reasons": [
     {
      "code": "binaries"
@@ -6743,7 +6756,7 @@
  "stats": {
   "dropped_legal": 49,
   "dropped_spoiler": 11,
-  "http_calls": 459
+  "http_calls": 457
  },
  "phase_changes": [
   {
@@ -7079,7 +7092,7 @@
  ],
  "reddit_freshness": {
   "newest": "2026-12-17T16:42:12Z",
-  "lag_h": 45.3,
+  "lag_h": 46.0,
   "stale": true
  }
 }
