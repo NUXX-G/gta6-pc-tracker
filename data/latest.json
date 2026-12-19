@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:42:23Z",
+ "generated": "2026-12-19T09:37:06Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 440,
+     "h": 441,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 275,
+     "h": 276,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 393,
+     "h": 394,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 371,
+     "h": 372,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -706,7 +706,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 57,
+     "h": 58,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 330,
+     "h": 331,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 473,
+     "h": 474,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1787,7 +1787,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 563,
+     "h": 564,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1915,7 +1915,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 607,
+     "h": 608,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -2275,7 +2275,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 503,
+     "h": 504,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2451,7 +2451,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 494,
+     "h": 495,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2577,7 +2577,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 560,
+     "h": 561,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2734,7 +2734,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 571,
+     "h": 572,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2905,7 +2905,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 360,
+     "h": 361,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -4196,7 +4196,7 @@
    "kind": "video",
    "project": null,
    "score": 0,
-   "comments": 0,
+   "comments": 1,
    "lang": null,
    "by_owner": false,
    "thumb": "https://files.mastodon.social/cache/media_attachments/files/117/811/299/218/497/337/small/90017e07398a2a7b.png",
@@ -4233,6 +4233,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "1f03535c204ef371",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=A1Vlgj7Yy-4",
+   "thumb": "https://i.ytimg.com/vi/A1Vlgj7Yy-4/hqdefault.jpg",
+   "embed": "A1Vlgj7Yy-4",
+   "source": "youtube",
+   "source_label": "YouTube · D JOE",
+   "created": "2026-12-18T23:39:45Z",
    "credibility": "unverified"
   },
   {
@@ -4706,17 +4717,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "f248017ab6987939",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=KKNchOzO6YY",
-   "thumb": "https://i.ytimg.com/vi/KKNchOzO6YY/hqdefault.jpg",
-   "embed": "KKNchOzO6YY",
-   "source": "youtube",
-   "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-15T08:45:03Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "d14f19c0eacda104",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -5107,18 +5107,18 @@
  ],
  "weekly": [],
  "media": [
-  "f248017ab6987939"
+  "1f03535c204ef371"
  ],
  "media_items": [
   {
-   "id": "f248017ab6987939",
+   "id": "1f03535c204ef371",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=KKNchOzO6YY",
-   "thumb": "https://i.ytimg.com/vi/KKNchOzO6YY/hqdefault.jpg",
-   "embed": "KKNchOzO6YY",
+   "url": "https://www.youtube.com/watch?v=A1Vlgj7Yy-4",
+   "thumb": "https://i.ytimg.com/vi/A1Vlgj7Yy-4/hqdefault.jpg",
+   "embed": "A1Vlgj7Yy-4",
    "source": "youtube",
-   "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-15T08:45:03Z",
+   "source_label": "YouTube · D JOE",
+   "created": "2026-12-18T23:39:45Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -6427,15 +6427,6 @@
   },
   {
    "code": "clone",
-   "repo": "LuckyHead11/ViceLauncher",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "pixl27/ProjectReCity",
    "reasons": [
     {
@@ -6479,15 +6470,6 @@
     },
     {
      "code": "password"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "dliedke/gta6master-vodka",
-   "reasons": [
-    {
-     "code": "binaries"
     }
    ]
   },
@@ -6558,6 +6540,27 @@
    "code": "clone",
    "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
    "reasons": [
+    {
+     "code": "hosting"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "Wallsy19/scorpion-emu",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "1ilence/lasvegas-launcher",
+   "reasons": [
+    {
+     "code": "binaries"
+    },
     {
      "code": "hosting"
     }
@@ -6717,7 +6720,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-19T06:17:20.935Z",
+   "updated": "2026-12-19T09:17:14.940Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -6787,7 +6790,7 @@
  "stats": {
   "dropped_legal": 49,
   "dropped_spoiler": 13,
-  "http_calls": 459
+  "http_calls": 458
  },
  "phase_changes": [
   {
@@ -7123,7 +7126,7 @@
  ],
  "reddit_freshness": {
   "newest": "2026-12-17T16:42:12Z",
-  "lag_h": 40.0,
+  "lag_h": 40.9,
   "stale": true
  }
 }
