@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:14:50Z",
+ "generated": "2026-12-19T18:55:44Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 449,
+     "h": 450,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 285,
+     "h": 286,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 402,
+     "h": 403,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -706,7 +706,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 67,
+     "h": 68,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 340,
+     "h": 341,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 482,
+     "h": 483,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1673,7 +1673,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 573,
+     "h": 574,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1981,7 +1981,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 584,
+     "h": 585,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -2161,7 +2161,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 513,
+     "h": 514,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2337,7 +2337,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 504,
+     "h": 505,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2534,7 +2534,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "omonkeyz/xbox-emulator",
-    "stars": 1808,
+    "stars": 1809,
     "forks": 116,
     "open_issues": 54,
     "language": "Rust",
@@ -2620,7 +2620,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 580,
+     "h": 581,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2791,7 +2791,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 369,
+     "h": 370,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -4041,6 +4041,28 @@
    "credibility": "unverified"
   },
   {
+   "id": "d690196babe3a685",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-YU5EZaVS-I",
+   "thumb": "https://i.ytimg.com/vi/-YU5EZaVS-I/hqdefault.jpg",
+   "embed": "-YU5EZaVS-I",
+   "source": "youtube",
+   "source_label": "YouTube · Ash Pd",
+   "created": "2026-12-19T09:58:08Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "ef6ba57cf686b7ea",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
+   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
+   "embed": "b6TzVNWXntE",
+   "source": "youtube",
+   "source_label": "YouTube · Sh00ter Stu",
+   "created": "2026-12-19T09:57:53Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "82e97afd2611ddf9",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4135,6 +4157,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "29c9b82840d5eb17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D9Kh0YglAfI",
+   "thumb": "https://i.ytimg.com/vi/D9Kh0YglAfI/hqdefault.jpg",
+   "embed": "D9Kh0YglAfI",
+   "source": "youtube",
+   "source_label": "YouTube · Glitch Dad",
+   "created": "2026-12-18T18:58:01Z",
    "credibility": "unverified"
   },
   {
@@ -4777,8 +4810,52 @@
   }
  ],
  "weekly": [],
- "media": [],
- "media_items": [],
+ "media": [
+  "d690196babe3a685",
+  "ef6ba57cf686b7ea",
+  "29c9b82840d5eb17"
+ ],
+ "media_items": [
+  {
+   "id": "d690196babe3a685",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-YU5EZaVS-I",
+   "thumb": "https://i.ytimg.com/vi/-YU5EZaVS-I/hqdefault.jpg",
+   "embed": "-YU5EZaVS-I",
+   "source": "youtube",
+   "source_label": "YouTube · Ash Pd",
+   "created": "2026-12-19T09:58:08Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "ef6ba57cf686b7ea",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
+   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
+   "embed": "b6TzVNWXntE",
+   "source": "youtube",
+   "source_label": "YouTube · Sh00ter Stu",
+   "created": "2026-12-19T09:57:53Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "29c9b82840d5eb17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D9Kh0YglAfI",
+   "thumb": "https://i.ytimg.com/vi/D9Kh0YglAfI/hqdefault.jpg",
+   "embed": "D9Kh0YglAfI",
+   "source": "youtube",
+   "source_label": "YouTube · Glitch Dad",
+   "created": "2026-12-18T18:58:01Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  }
+ ],
  "press": [
   "569a85c93d47c5ad",
   "cfb9e0f04d48dde0",
@@ -6378,7 +6455,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-19T15:17:29.521Z",
+   "updated": "2026-12-19T18:17:26.785Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
