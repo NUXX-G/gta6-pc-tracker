@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:10:34Z",
+ "generated": "2026-12-20T18:03:05Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3576,
+   "stars": 3579,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-20T11:17:41Z",
    "age_days": 25,
@@ -82,7 +82,7 @@
    "url": "https://github.com/pixl27/ProjectReCity",
    "stars": 328,
    "created_at": "2026-11-22T04:40:06Z",
-   "pushed_at": "2026-12-18T05:48:20Z",
+   "pushed_at": "2026-12-20T17:22:39Z",
    "age_days": 28,
    "language": "Python",
    "size_kb": 15885,
@@ -185,12 +185,12 @@
    "url": "https://github.com/0x000NULL/vicehook",
    "stars": 150,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-20T17:05:08Z",
+   "pushed_at": "2026-12-20T18:03:50Z",
    "age_days": 19,
    "language": "C++",
-   "size_kb": 16279,
+   "size_kb": 17833,
    "has_code": true,
-   "commits": 967,
+   "commits": 970,
    "first_seen": "2026-12-16T01:01:48Z",
    "flagged": true,
    "inspected": true,
@@ -248,12 +248,12 @@
    "url": "https://github.com/dliedke/gta6master-vodka",
    "stars": 83,
    "created_at": "2026-12-09T23:34:26Z",
-   "pushed_at": "2026-12-20T15:22:11Z",
+   "pushed_at": "2026-12-20T17:38:36Z",
    "age_days": 10,
    "language": "C++",
    "size_kb": 2077,
    "has_code": true,
-   "commits": 29,
+   "commits": 30,
    "first_seen": "2026-12-20T13:28:15Z",
    "flagged": true,
    "inspected": true,
@@ -270,7 +270,7 @@
    "stars": 47,
    "created_at": "2026-11-26T17:36:59Z",
    "pushed_at": "2026-12-20T06:46:43Z",
-   "age_days": 23,
+   "age_days": 24,
    "language": "Rust",
    "size_kb": 8898,
    "has_code": true,
@@ -360,27 +360,6 @@
     }
    ],
    "similarity": 0.039
-  },
-  {
-   "full_name": "evaildev/vodka-evail",
-   "url": "https://github.com/evaildev/vodka-evail",
-   "stars": 15,
-   "created_at": "2026-12-15T10:24:47Z",
-   "pushed_at": "2026-12-20T14:45:23Z",
-   "age_days": 5,
-   "language": "Rust",
-   "size_kb": 8142,
-   "has_code": true,
-   "commits": 24,
-   "first_seen": "2026-12-20T17:12:01Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.042
   },
   {
    "full_name": "Yeetbot159/Yeetshot",
@@ -508,6 +487,27 @@
     }
    ],
    "similarity": 0.036
+  },
+  {
+   "full_name": "ihateturtles41sigma/larp-rdna1",
+   "url": "https://github.com/ihateturtles41sigma/larp-rdna1",
+   "stars": 8,
+   "created_at": "2026-12-12T11:27:11Z",
+   "pushed_at": "2026-12-17T13:34:30Z",
+   "age_days": 8,
+   "language": "HLSL",
+   "size_kb": 13912,
+   "has_code": true,
+   "commits": 190,
+   "first_seen": "2026-12-20T18:04:22Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.07
   }
  ],
  "forks_flagged": [

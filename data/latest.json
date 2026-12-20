@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:10:34Z",
+ "generated": "2026-12-20T18:03:05Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 472,
+     "h": 473,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 308,
+     "h": 309,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 425,
+     "h": 426,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 403,
+     "h": 404,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -706,7 +706,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 90,
+     "h": 91,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 363,
+     "h": 364,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 505,
+     "h": 506,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1207,52 +1207,11 @@
        "perf",
        "docs"
       ]
-     },
-     {
-      "sha": "e013a8ec28",
-      "url": "https://github.com/fabionfsc/sixseven/commit/e013a8ec28e72658a3ba16bc38f1f2c9a8358ba0",
-      "date": "2026-12-13T17:40:18Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "627eb1bdec",
-      "url": "https://github.com/fabionfsc/sixseven/commit/627eb1bdec64ceec5af1c05b08b32efd62fd8f36",
-      "date": "2026-12-13T17:40:00Z",
-      "areas": [
-       "gpu",
-       "loader"
-      ]
-     },
-     {
-      "sha": "18e75e5d86",
-      "url": "https://github.com/fabionfsc/sixseven/commit/18e75e5d86225da4077ac84d4e58b72b27c09f2d",
-      "date": "2026-12-13T17:38:58Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "1706c248c1",
-      "url": "https://github.com/fabionfsc/sixseven/commit/1706c248c1d5616d2c9e56df7d3ee9fa871d2893",
-      "date": "2026-12-13T17:38:58Z",
-      "areas": [
-       "gpu"
-      ]
-     },
-     {
-      "sha": "946ff6ce05",
-      "url": "https://github.com/fabionfsc/sixseven/commit/946ff6ce058e0cf0c44d764ee482c3569e3a1fe6",
-      "date": "2026-12-13T17:38:58Z",
-      "areas": [
-       "shaders"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 18,
-    "commits_sampled": 18,
+    "commits_7d": 13,
+    "commits_sampled": 13,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -1323,19 +1282,19 @@
    "score": 62.5,
    "areas_24h": {},
    "areas_7d": {
-    "gpu": 11,
-    "docs": 5,
-    "loader": 5,
-    "shaders": 3,
+    "gpu": 8,
+    "docs": 4,
+    "loader": 4,
+    "shaders": 2,
     "perf": 1
    },
    "commits_24h": 0,
-   "commits_7d": 18,
+   "commits_7d": 13,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "stale",
-     "h": 66,
+     "h": 67,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1492,7 +1451,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 596,
+     "h": 597,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1800,7 +1759,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 607,
+     "h": 608,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1980,7 +1939,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 536,
+     "h": 537,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2156,7 +2115,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 527,
+     "h": 528,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2439,7 +2398,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 603,
+     "h": 604,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2610,7 +2569,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 392,
+     "h": 393,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3957,6 +3916,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "a67ea386bd0549fc",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=o8fIVABi5X8",
+   "thumb": "https://i.ytimg.com/vi/o8fIVABi5X8/hqdefault.jpg",
+   "embed": "o8fIVABi5X8",
+   "source": "youtube",
+   "source_label": "YouTube · Official AIO Entertainment",
+   "created": "2026-12-20T01:05:20Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "1c9b255758e36bda",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -3965,7 +3935,7 @@
    "kind": "discussion",
    "project": null,
    "score": 3,
-   "comments": 0,
+   "comments": 1,
    "lang": null,
    "by_owner": false,
    "thumb": null,
@@ -4018,6 +3988,28 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "6397060ad1057aec",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
+   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
+   "embed": "Gf1qxKzxNHw",
+   "source": "youtube",
+   "source_label": "YouTube · Get Droid Tips",
+   "created": "2026-12-19T18:05:30Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "d690196babe3a685",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-YU5EZaVS-I",
+   "thumb": "https://i.ytimg.com/vi/-YU5EZaVS-I/hqdefault.jpg",
+   "embed": "-YU5EZaVS-I",
+   "source": "youtube",
+   "source_label": "YouTube · Ash Pd",
+   "created": "2026-12-19T18:05:18Z",
    "credibility": "unverified"
   },
   {
@@ -4126,7 +4118,7 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T17:13:07Z",
+   "created": "2026-12-18T18:05:26Z",
    "credibility": "unverified"
   },
   {
@@ -4209,6 +4201,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "41dc8ffadc0b0dc3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=NULcEgSiyiM",
+   "thumb": "https://i.ytimg.com/vi/NULcEgSiyiM/hqdefault.jpg",
+   "embed": "NULcEgSiyiM",
+   "source": "youtube",
+   "source_label": "YouTube · Vira Gaming",
+   "created": "2026-12-17T18:05:30Z",
    "credibility": "unverified"
   },
   {
@@ -4467,54 +4470,6 @@
    "embed": null,
    "credibility": "community",
    "headline": "Fan finds GTA 6 weather fix after updates failed to make Leonida map stormy"
-  },
-  {
-   "id": "7d68af9c8056144d",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/luisemtpikah.bsky.social/post/3n4kyki7r3c2l",
-   "created": "2026-12-13T17:55:19Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 1,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "6e771a51f2536e83",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/calvobianco.com/post/3n4kxgkiuic2v",
-   "created": "2026-12-13T17:35:14Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 3,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "d838207819e3cd15",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/ecothegamingmutt.bsky.social/post/3n4kwve6k7k2m",
-   "created": "2026-12-13T17:25:36Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 3,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
   }
  ],
  "events": [
@@ -4617,38 +4572,56 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "sixseven-commits-2026-12-13T23:44:39Z"
-  },
-  {
-   "kind": "release",
-   "created": "2026-12-13T17:49:43Z",
-   "url": "https://github.com/fabionfsc/sixseven/releases/tag/v0.1.0-preview.39",
-   "binaries": true,
-   "project": "sixseven",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "sixseven-release-2026-12-13T17:49:43Z"
-  },
-  {
-   "kind": "commits",
-   "n": 5,
-   "areas": [
-    "gpu",
-    "docs",
-    "loader"
-   ],
-   "created": "2026-12-13T17:40:18Z",
-   "url": "https://github.com/fabionfsc/sixseven/commits",
-   "project": "sixseven",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "sixseven-commits-2026-12-13T17:40:18Z"
   }
  ],
  "weekly": [],
  "media": [
-  "29c9b82840d5eb17"
+  "a67ea386bd0549fc",
+  "6397060ad1057aec",
+  "d690196babe3a685",
+  "29c9b82840d5eb17",
+  "41dc8ffadc0b0dc3"
  ],
  "media_items": [
+  {
+   "id": "a67ea386bd0549fc",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=o8fIVABi5X8",
+   "thumb": "https://i.ytimg.com/vi/o8fIVABi5X8/hqdefault.jpg",
+   "embed": "o8fIVABi5X8",
+   "source": "youtube",
+   "source_label": "YouTube · Official AIO Entertainment",
+   "created": "2026-12-20T01:05:20Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "6397060ad1057aec",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
+   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
+   "embed": "Gf1qxKzxNHw",
+   "source": "youtube",
+   "source_label": "YouTube · Get Droid Tips",
+   "created": "2026-12-19T18:05:30Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "d690196babe3a685",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-YU5EZaVS-I",
+   "thumb": "https://i.ytimg.com/vi/-YU5EZaVS-I/hqdefault.jpg",
+   "embed": "-YU5EZaVS-I",
+   "source": "youtube",
+   "source_label": "YouTube · Ash Pd",
+   "created": "2026-12-19T18:05:18Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
   {
    "id": "29c9b82840d5eb17",
    "kind": "video",
@@ -4657,7 +4630,20 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T17:13:07Z",
+   "created": "2026-12-18T18:05:26Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "41dc8ffadc0b0dc3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=NULcEgSiyiM",
+   "thumb": "https://i.ytimg.com/vi/NULcEgSiyiM/hqdefault.jpg",
+   "embed": "NULcEgSiyiM",
+   "source": "youtube",
+   "source_label": "YouTube · Vira Gaming",
+   "created": "2026-12-17T18:05:30Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -6063,15 +6049,6 @@
   },
   {
    "code": "clone",
-   "repo": "evaildev/vodka-evail",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "Yeetbot159/Yeetshot",
    "reasons": [
     {
@@ -6112,6 +6089,15 @@
     },
     {
      "code": "external"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "ihateturtles41sigma/larp-rdna1",
+   "reasons": [
+    {
+     "code": "binaries"
     }
    ]
   },
@@ -6238,7 +6224,7 @@
   },
   {
    "code": "dropped",
-   "n": 50
+   "n": 48
   }
  ],
  "trackers": [
@@ -6337,7 +6323,7 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 50,
+  "dropped_legal": 48,
   "dropped_spoiler": 9,
   "http_calls": 454
  },
