@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20T18:03:05Z",
+ "generated": "2026-12-20T18:48:03Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 9242,
+   "stars": 9243,
    "created_at": "2026-11-21T23:16:41Z",
    "pushed_at": "2026-12-11T19:53:09Z",
    "age_days": 28,
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3579,
+   "stars": 3580,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-20T11:17:41Z",
    "age_days": 25,
@@ -85,7 +85,7 @@
    "pushed_at": "2026-12-20T17:22:39Z",
    "age_days": 28,
    "language": "Python",
-   "size_kb": 15885,
+   "size_kb": 15891,
    "has_code": true,
    "commits": 1875,
    "first_seen": "2026-11-24T13:01:19Z",
@@ -97,33 +97,6 @@
     }
    ],
    "similarity": 0.067
-  },
-  {
-   "full_name": "PostLoaderPlant/GTA-VI-PC",
-   "url": "https://github.com/PostLoaderPlant/GTA-VI-PC",
-   "stars": 267,
-   "created_at": "2026-06-10T14:00:39Z",
-   "pushed_at": "2026-12-20T15:16:10Z",
-   "age_days": 193,
-   "language": null,
-   "size_kb": 19,
-   "has_code": false,
-   "commits": 6,
-   "first_seen": "2026-12-20T17:12:01Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ],
-   "similarity": 0.044
   },
   {
    "full_name": "ranveersoni98/Xenora",
@@ -147,7 +120,7 @@
    "url": "https://github.com/DiplomatPipe68/gta6-pc-version-port",
    "stars": 170,
    "created_at": "2026-11-27T23:51:20Z",
-   "pushed_at": "2026-12-20T14:15:05Z",
+   "pushed_at": "2026-12-20T18:41:12Z",
    "age_days": 22,
    "language": null,
    "size_kb": 5,
@@ -167,7 +140,7 @@
    "pushed_at": "2026-12-20T17:10:14Z",
    "age_days": 23,
    "language": "HTML",
-   "size_kb": 953,
+   "size_kb": 955,
    "has_code": true,
    "commits": 72,
    "first_seen": "2026-11-28T03:01:04Z",
@@ -185,12 +158,12 @@
    "url": "https://github.com/0x000NULL/vicehook",
    "stars": 150,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-20T18:03:50Z",
+   "pushed_at": "2026-12-20T18:45:43Z",
    "age_days": 19,
    "language": "C++",
-   "size_kb": 17833,
+   "size_kb": 18991,
    "has_code": true,
-   "commits": 970,
+   "commits": 978,
    "first_seen": "2026-12-16T01:01:48Z",
    "flagged": true,
    "inspected": true,
@@ -202,9 +175,33 @@
    "similarity": 0.047
   },
   {
+   "full_name": "Noamb15/gta6-save-to-anything",
+   "url": "https://github.com/Noamb15/gta6-save-to-anything",
+   "stars": 129,
+   "created_at": "2026-11-28T16:22:05Z",
+   "pushed_at": "2026-12-20T18:15:39Z",
+   "age_days": 22,
+   "language": "Rust",
+   "size_kb": 25175,
+   "has_code": true,
+   "commits": 75,
+   "first_seen": "2026-12-20T18:49:13Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.041
+  },
+  {
    "full_name": "VertexLand/FlamingoLauncher",
    "url": "https://github.com/VertexLand/FlamingoLauncher",
-   "stars": 112,
+   "stars": 113,
    "created_at": "2026-12-18T16:36:23Z",
    "pushed_at": "2026-12-20T15:30:36Z",
    "age_days": 2,
@@ -251,7 +248,7 @@
    "pushed_at": "2026-12-20T17:38:36Z",
    "age_days": 10,
    "language": "C++",
-   "size_kb": 2077,
+   "size_kb": 2126,
    "has_code": true,
    "commits": 30,
    "first_seen": "2026-12-20T13:28:15Z",
@@ -263,6 +260,27 @@
     }
    ],
    "similarity": 0.039
+  },
+  {
+   "full_name": "emretascii/gta6-tr-yama",
+   "url": "https://github.com/emretascii/gta6-tr-yama",
+   "stars": 69,
+   "created_at": "2026-11-28T11:23:06Z",
+   "pushed_at": "2026-12-20T17:46:27Z",
+   "age_days": 22,
+   "language": "Rust",
+   "size_kb": 14491,
+   "has_code": true,
+   "commits": 9,
+   "first_seen": "2026-12-20T18:49:13Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.037
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -366,7 +384,7 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 13,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-20T14:20:41Z",
+   "pushed_at": "2026-12-20T18:10:59Z",
    "age_days": 35,
    "language": "Rust",
    "size_kb": 72408,
@@ -421,12 +439,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 11,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-20T05:47:54Z",
+   "pushed_at": "2026-12-20T18:07:06Z",
    "age_days": 26,
    "language": "C#",
    "size_kb": 19771,
    "has_code": true,
-   "commits": 888,
+   "commits": 889,
    "first_seen": "2026-12-15T12:18:45Z",
    "flagged": true,
    "inspected": true,
@@ -440,7 +458,7 @@
   {
    "full_name": "codyrainy-bit/LarpCeption",
    "url": "https://github.com/codyrainy-bit/LarpCeption",
-   "stars": 10,
+   "stars": 9,
    "created_at": "2026-12-12T01:20:53Z",
    "pushed_at": "2026-12-14T12:27:34Z",
    "age_days": 8,
@@ -457,36 +475,6 @@
     }
    ],
    "similarity": 0.049
-  },
-  {
-   "full_name": "Take-Two1/GTA-6-PC-Port",
-   "url": "https://github.com/Take-Two1/GTA-6-PC-Port",
-   "stars": 9,
-   "created_at": "2026-12-20T10:44:43Z",
-   "pushed_at": "2026-12-20T14:45:59Z",
-   "age_days": 0,
-   "language": null,
-   "size_kb": 29,
-   "has_code": false,
-   "commits": 9,
-   "first_seen": "2026-12-20T17:12:01Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "hosting"
-    },
-    {
-     "code": "password"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ],
-   "similarity": 0.036
   },
   {
    "full_name": "ihateturtles41sigma/larp-rdna1",
