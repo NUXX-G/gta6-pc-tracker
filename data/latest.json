@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:59:15Z",
+ "generated": "2026-12-20T13:26:48Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 467,
+     "h": 469,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 303,
+     "h": 304,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 420,
+     "h": 422,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 398,
+     "h": 400,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -706,7 +706,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 85,
+     "h": 86,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 358,
+     "h": 359,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 500,
+     "h": 502,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1335,7 +1335,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 61,
+     "h": 62,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1492,7 +1492,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 591,
+     "h": 592,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1620,7 +1620,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 634,
+     "h": 636,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1800,7 +1800,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 602,
+     "h": 603,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1980,7 +1980,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 531,
+     "h": 532,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2156,7 +2156,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 522,
+     "h": 523,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2282,7 +2282,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 587,
+     "h": 589,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2439,7 +2439,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 598,
+     "h": 600,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2610,7 +2610,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 387,
+     "h": 388,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3828,6 +3828,55 @@
  ],
  "items": [
   {
+   "id": "f4c0a59360d6ac9e",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@thatgiga/117818629300493263",
+   "created": "2026-12-20T12:26:52Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 1,
+   "comments": 1,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "c5ca7ed9839ed936",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/techfirehose.com/post/3n53z32pnes2g",
+   "created": "2026-12-20T12:19:51Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "82925d40de521737",
+   "source": "news",
+   "source_label": "tomshardware.com",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable",
+   "created": "2026-12-20T12:10:00Z",
+   "kind": "news",
+   "project": null,
+   "score": null,
+   "comments": null,
+   "lang": "en",
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "community",
+   "headline": "Unofficial GTA 6 Linux port clears 30 FPS"
+  },
+  {
    "id": "d0af64b589861dd7",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -3883,7 +3932,7 @@
    "created": "2026-12-19T22:15:19Z",
    "kind": "discussion",
    "project": null,
-   "score": 91,
+   "score": 93,
    "comments": 5,
    "lang": null,
    "by_owner": false,
@@ -3924,6 +3973,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "6397060ad1057aec",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
+   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
+   "embed": "Gf1qxKzxNHw",
+   "source": "youtube",
+   "source_label": "YouTube · Get Droid Tips",
+   "created": "2026-12-19T16:29:25Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "706cf170758bfae3",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -3937,17 +3997,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "6397060ad1057aec",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
-   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
-   "embed": "Gf1qxKzxNHw",
-   "source": "youtube",
-   "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T16:02:07Z",
    "credibility": "unverified"
   },
   {
@@ -4040,7 +4089,7 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T12:02:02Z",
+   "created": "2026-12-18T13:29:12Z",
    "credibility": "unverified"
   },
   {
@@ -4588,7 +4637,7 @@
    "embed": "Gf1qxKzxNHw",
    "source": "youtube",
    "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T16:02:07Z",
+   "created": "2026-12-19T16:29:25Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4601,13 +4650,14 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T12:02:02Z",
+   "created": "2026-12-18T13:29:12Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   }
  ],
  "press": [
+  "82925d40de521737",
   "569a85c93d47c5ad",
   "cfb9e0f04d48dde0",
   "f923f88121978eaa",
@@ -5937,7 +5987,7 @@
   },
   {
    "code": "clone",
-   "repo": "Guernica4u/GTA6-PC-Port-Archive",
+   "repo": "dliedke/gta6master-vodka",
    "reasons": [
     {
      "code": "binaries"
@@ -6018,6 +6068,15 @@
   },
   {
    "code": "clone",
+   "repo": "noburuboer/gta6-no-honor",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "ihateturtles41sigma/larp-rdna1",
    "reasons": [
     {
@@ -6027,7 +6086,7 @@
   },
   {
    "code": "clone",
-   "repo": "noburuboer/gta6-no-honor",
+   "repo": "cipriansimion2584-cmyk/gta6-ro",
    "reasons": [
     {
      "code": "binaries"
@@ -6040,15 +6099,6 @@
    "reasons": [
     {
      "code": "hosting"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "BattleOnTheRock/VINCO",
-   "reasons": [
-    {
-     "code": "binaries"
     }
    ]
   },
@@ -6206,7 +6256,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-20T09:17:19.473Z",
+   "updated": "2026-12-20T12:17:30.020Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -6276,7 +6326,7 @@
  "stats": {
   "dropped_legal": 50,
   "dropped_spoiler": 9,
-  "http_calls": 455
+  "http_calls": 454
  },
  "phase_changes": [
   {
