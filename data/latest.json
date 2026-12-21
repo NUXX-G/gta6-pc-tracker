@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T07:57:35Z",
+ "generated": "2026-12-21T08:44:28Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 487,
+     "h": 488,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 440,
+     "h": 441,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 418,
+     "h": 419,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 520,
+     "h": 521,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1560,7 +1560,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 654,
+     "h": 655,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1740,7 +1740,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 622,
+     "h": 623,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -2222,7 +2222,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 607,
+     "h": 608,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2295,7 +2295,7 @@
     "full_name": "omonkeyz/xbox-emulator",
     "stars": 1808,
     "forks": 116,
-    "open_issues": 54,
+    "open_issues": 55,
     "language": "Rust",
     "license": "GPL-3.0",
     "pushed_at": "2026-11-25T13:47:56Z",
@@ -2379,7 +2379,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 618,
+     "h": 619,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2550,7 +2550,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 407,
+     "h": 408,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3768,6 +3768,17 @@
  ],
  "items": [
   {
+   "id": "321a894752f048e2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dhzOkdJfSdo",
+   "thumb": "https://i.ytimg.com/vi/dhzOkdJfSdo/hqdefault.jpg",
+   "embed": "dhzOkdJfSdo",
+   "source": "youtube",
+   "source_label": "YouTube · sageraven",
+   "created": "2026-12-20T23:46:45Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "0cc86c6ddac8ad34",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -4260,18 +4271,7 @@
    "embed": "n45Ey3fMl60",
    "source": "youtube",
    "source_label": "YouTube · Nae",
-   "created": "2026-12-16T08:00:14Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "36dc00e4eca51f5b",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=CjPVCCD5_P4",
-   "thumb": "https://i.ytimg.com/vi/CjPVCCD5_P4/hqdefault.jpg",
-   "embed": "CjPVCCD5_P4",
-   "source": "youtube",
-   "source_label": "YouTube · Games & Such",
-   "created": "2026-12-16T08:00:10Z",
+   "created": "2026-12-16T08:46:53Z",
    "credibility": "unverified"
   },
   {
@@ -4467,10 +4467,23 @@
  ],
  "weekly": [],
  "media": [
-  "08c5b4121b7d3e21",
-  "36dc00e4eca51f5b"
+  "321a894752f048e2",
+  "08c5b4121b7d3e21"
  ],
  "media_items": [
+  {
+   "id": "321a894752f048e2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dhzOkdJfSdo",
+   "thumb": "https://i.ytimg.com/vi/dhzOkdJfSdo/hqdefault.jpg",
+   "embed": "dhzOkdJfSdo",
+   "source": "youtube",
+   "source_label": "YouTube · sageraven",
+   "created": "2026-12-20T23:46:45Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
   {
    "id": "08c5b4121b7d3e21",
    "kind": "video",
@@ -4479,20 +4492,7 @@
    "embed": "n45Ey3fMl60",
    "source": "youtube",
    "source_label": "YouTube · Nae",
-   "created": "2026-12-16T08:00:14Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "36dc00e4eca51f5b",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=CjPVCCD5_P4",
-   "thumb": "https://i.ytimg.com/vi/CjPVCCD5_P4/hqdefault.jpg",
-   "embed": "CjPVCCD5_P4",
-   "source": "youtube",
-   "source_label": "YouTube · Games & Such",
-   "created": "2026-12-16T08:00:10Z",
+   "created": "2026-12-16T08:46:53Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5945,6 +5945,15 @@
   },
   {
    "code": "clone",
+   "repo": "IkBrian/VI-Presence",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "TitaniumPlus/OpenScarlett",
    "reasons": [
     {
@@ -6066,7 +6075,7 @@
   },
   {
    "code": "dropped",
-   "n": 50
+   "n": 52
   }
  ],
  "trackers": [
@@ -6165,7 +6174,7 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 50,
+  "dropped_legal": 52,
   "dropped_spoiler": 9,
   "http_calls": 454
  },
