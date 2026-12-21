@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:07:40Z",
+ "generated": "2026-12-21T02:14:04Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -21,14 +21,14 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3597,
+   "stars": 3598,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-21T01:06:49Z",
+   "pushed_at": "2026-12-21T01:32:56Z",
    "age_days": 25,
    "language": "C#",
-   "size_kb": 45657,
+   "size_kb": 45766,
    "has_code": true,
-   "commits": 1245,
+   "commits": 1248,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -78,33 +78,6 @@
    "similarity": 0.055
   },
   {
-   "full_name": "PostLoaderPlant/GTA-VI-PC",
-   "url": "https://github.com/PostLoaderPlant/GTA-VI-PC",
-   "stars": 489,
-   "created_at": "2026-06-10T14:00:39Z",
-   "pushed_at": "2026-12-20T21:34:04Z",
-   "age_days": 193,
-   "language": null,
-   "size_kb": 21,
-   "has_code": false,
-   "commits": 7,
-   "first_seen": "2026-12-20T22:30:06Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ],
-   "similarity": 0.044
-  },
-  {
    "full_name": "pixl27/ProjectReCity",
    "url": "https://github.com/pixl27/ProjectReCity",
    "stars": 328,
@@ -133,7 +106,7 @@
    "pushed_at": "2026-12-21T01:05:33Z",
    "age_days": 23,
    "language": null,
-   "size_kb": 5,
+   "size_kb": 3,
    "has_code": false,
    "commits": 1,
    "first_seen": "2026-12-20T17:12:01Z",
@@ -167,7 +140,7 @@
    "pushed_at": "2026-12-21T01:00:34Z",
    "age_days": 24,
    "language": "HTML",
-   "size_kb": 957,
+   "size_kb": 959,
    "has_code": true,
    "commits": 74,
    "first_seen": "2026-11-28T03:01:04Z",
@@ -185,12 +158,12 @@
    "url": "https://github.com/0x000NULL/vicehook",
    "stars": 152,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-21T01:04:18Z",
+   "pushed_at": "2026-12-21T02:11:20Z",
    "age_days": 20,
    "language": "C++",
-   "size_kb": 15780,
+   "size_kb": 16290,
    "has_code": true,
-   "commits": 1023,
+   "commits": 1032,
    "first_seen": "2026-12-16T01:01:48Z",
    "flagged": true,
    "inspected": true,
@@ -228,9 +201,9 @@
    "stars": 99,
    "created_at": "2026-11-24T01:15:37Z",
    "pushed_at": "2026-12-21T00:11:43Z",
-   "age_days": 26,
+   "age_days": 27,
    "language": "Rust",
-   "size_kb": 16326324,
+   "size_kb": 16326447,
    "has_code": true,
    "commits": 567,
    "first_seen": "2026-12-20T17:12:01Z",
@@ -489,7 +462,7 @@
    "stars": 9,
    "created_at": "2026-12-12T01:20:53Z",
    "pushed_at": "2026-12-14T12:27:34Z",
-   "age_days": 8,
+   "age_days": 9,
    "language": "Rust",
    "size_kb": 13718,
    "has_code": true,
@@ -503,6 +476,27 @@
     }
    ],
    "similarity": 0.049
+  },
+  {
+   "full_name": "ihateturtles41sigma/larp-rdna1",
+   "url": "https://github.com/ihateturtles41sigma/larp-rdna1",
+   "stars": 8,
+   "created_at": "2026-12-12T11:27:11Z",
+   "pushed_at": "2026-12-17T13:34:30Z",
+   "age_days": 8,
+   "language": "HLSL",
+   "size_kb": 13912,
+   "has_code": true,
+   "commits": 190,
+   "first_seen": "2026-12-21T02:15:19Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.07
   }
  ],
  "forks_flagged": [
