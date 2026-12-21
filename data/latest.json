@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:28:48Z",
+ "generated": "2026-12-21T01:07:40Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 478,
+     "h": 480,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 313,
+     "h": 316,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 431,
+     "h": 433,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 409,
+     "h": 411,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -706,7 +706,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 95,
+     "h": 98,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 368,
+     "h": 371,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 511,
+     "h": 513,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1189,29 +1189,11 @@
       "areas": [
        "gpu"
       ]
-     },
-     {
-      "sha": "c15e7a2504",
-      "url": "https://github.com/fabionfsc/sixseven/commit/c15e7a2504603a566bda264f22ca768ef9b8cd3d",
-      "date": "2026-12-13T23:44:39Z",
-      "areas": [
-       "docs"
-      ]
-     },
-     {
-      "sha": "8d29f93bbf",
-      "url": "https://github.com/fabionfsc/sixseven/commit/8d29f93bbf792221e5dc1a97f87500cc8a51f521",
-      "date": "2026-12-13T23:38:31Z",
-      "areas": [
-       "loader",
-       "perf",
-       "docs"
-      ]
      }
     ],
     "commits_24h": 0,
-    "commits_7d": 13,
-    "commits_sampled": 13,
+    "commits_7d": 11,
+    "commits_sampled": 11,
     "prs_open": 0,
     "prs_merged_24h": 0,
     "problem_issues": [],
@@ -1283,18 +1265,17 @@
    "areas_24h": {},
    "areas_7d": {
     "gpu": 8,
-    "docs": 4,
-    "loader": 4,
-    "shaders": 2,
-    "perf": 1
+    "loader": 3,
+    "docs": 2,
+    "shaders": 2
    },
    "commits_24h": 0,
-   "commits_7d": 13,
+   "commits_7d": 11,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "stale",
-     "h": 71,
+     "h": 74,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1451,7 +1432,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 601,
+     "h": 604,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1579,7 +1560,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 645,
+     "h": 648,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1759,7 +1740,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 612,
+     "h": 615,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1939,7 +1920,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 541,
+     "h": 544,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2115,7 +2096,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 532,
+     "h": 535,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2241,7 +2222,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 598,
+     "h": 601,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2398,7 +2379,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 609,
+     "h": 611,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2569,7 +2550,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 397,
+     "h": 400,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3949,19 +3930,14 @@
    "headline": "Unofficial GTA 6 Linux port clears 30 FPS"
   },
   {
-   "id": "d0af64b589861dd7",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@news4itc.wordpress.com@news4itc.wordpress.com/117817175306528849",
-   "created": "2026-12-20T06:15:00Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/cache/media_attachments/files/117/817/175/241/407/101/small/9c5a145f3fb95611.jpg",
-   "embed": null,
+   "id": "6397060ad1057aec",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
+   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
+   "embed": "Gf1qxKzxNHw",
+   "source": "youtube",
+   "source_label": "YouTube · Get Droid Tips",
+   "created": "2026-12-20T01:10:23Z",
    "credibility": "unverified"
   },
   {
@@ -3978,17 +3954,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "6397060ad1057aec",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
-   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
-   "embed": "Gf1qxKzxNHw",
-   "source": "youtube",
-   "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T22:31:19Z",
    "credibility": "unverified"
   },
   {
@@ -4536,30 +4501,6 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "foxhound-status_change-2026-12-16T01:00:30Z"
-  },
-  {
-   "kind": "readme",
-   "created": "2026-12-14T00:13:45Z",
-   "url": "https://github.com/fabionfsc/sixseven#readme",
-   "project": "sixseven",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "sixseven-readme-2026-12-14T00:13:45Z"
-  },
-  {
-   "kind": "commits",
-   "n": 2,
-   "areas": [
-    "docs",
-    "loader",
-    "perf"
-   ],
-   "created": "2026-12-13T23:44:39Z",
-   "url": "https://github.com/fabionfsc/sixseven/commits",
-   "project": "sixseven",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "sixseven-commits-2026-12-13T23:44:39Z"
   }
  ],
  "weekly": [],
@@ -4575,7 +4516,7 @@
    "embed": "Gf1qxKzxNHw",
    "source": "youtube",
    "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T22:31:19Z",
+   "created": "2026-12-20T01:10:23Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5927,18 +5868,6 @@
   },
   {
    "code": "clone",
-   "repo": "Noamb15/gta6-save-to-anything",
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "VertexLand/FlamingoLauncher",
    "reasons": [
     {
@@ -6030,6 +5959,15 @@
   {
    "code": "clone",
    "repo": "NitricAcidDev/Omega-VI",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "codyrainy-bit/LarpCeption",
    "reasons": [
     {
      "code": "binaries"
@@ -6159,7 +6097,7 @@
   },
   {
    "code": "dropped",
-   "n": 49
+   "n": 48
   }
  ],
  "trackers": [
@@ -6190,7 +6128,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-20T21:17:15.252Z",
+   "updated": "2026-12-21T00:17:29.773Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -6258,9 +6196,9 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 49,
+  "dropped_legal": 48,
   "dropped_spoiler": 9,
-  "http_calls": 454
+  "http_calls": 455
  },
  "phase_changes": [
   {
