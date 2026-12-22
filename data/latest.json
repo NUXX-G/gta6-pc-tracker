@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:43:31Z",
+ "generated": "2026-12-22T09:30:22Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 512,
+     "h": 513,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 347,
+     "h": 348,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 465,
+     "h": 466,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 443,
+     "h": 444,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -706,7 +706,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 129,
+     "h": 130,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 402,
+     "h": 403,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 545,
+     "h": 546,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1275,7 +1275,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 105,
+     "h": 106,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1432,7 +1432,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 635,
+     "h": 636,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1560,7 +1560,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 679,
+     "h": 680,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1920,7 +1920,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 575,
+     "h": 576,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2096,7 +2096,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 566,
+     "h": 567,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2222,7 +2222,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 632,
+     "h": 633,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2379,7 +2379,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 643,
+     "h": 644,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -3768,17 +3768,6 @@
  ],
  "items": [
   {
-   "id": "8462387ba023f539",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=SWJIAVSl2tk",
-   "thumb": "https://i.ytimg.com/vi/SWJIAVSl2tk/hqdefault.jpg",
-   "embed": "SWJIAVSl2tk",
-   "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-22T07:46:06Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "12699a03aa4f6486",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -3811,6 +3800,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "7e95ba167260703c",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
+   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
+   "embed": "uznFbTbdGtE",
+   "source": "youtube",
+   "source_label": "YouTube · Crumble Paste",
+   "created": "2026-12-21T17:32:47Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "8c64dca0e84710bc",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=QihDX_cNJKc",
@@ -3818,40 +3818,7 @@
    "embed": "QihDX_cNJKc",
    "source": "youtube",
    "source_label": "YouTube · ImmortaL SlayeR",
-   "created": "2026-12-21T15:46:06Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "01a14345364d3ed8",
-   "source": "news",
-   "source_label": "xataka.com",
-   "url": "https://www.xataka.com/videojuegos/port-no-oficial-gta-vi-avanzado-no-esta-hecho-para-windows-apunta-a-linux-a-consolas-portatiles",
-   "created": "2026-12-21T12:40:33Z",
-   "kind": "news",
-   "project": "victory",
-   "score": null,
-   "comments": null,
-   "lang": "es",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "El port no oficial de ‘GTA VI’ más avanzado no está hecho para Windows: apunta a Linux y a las consolas portátiles"
-  },
-  {
-   "id": "8ee36faf34b857d8",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@MadiqIzichi@kopiti.am/117824340287876409",
-   "created": "2026-12-21T12:39:13Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
+   "created": "2026-12-21T15:32:53Z",
    "credibility": "unverified"
   },
   {
@@ -3938,14 +3905,14 @@
    "headline": "Unofficial GTA 6 Linux port clears 30 FPS"
   },
   {
-   "id": "430cc8e5d4f4fd74",
+   "id": "6397060ad1057aec",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=QNAVspQ8cdc",
-   "thumb": "https://i.ytimg.com/vi/QNAVspQ8cdc/hqdefault.jpg",
-   "embed": "QNAVspQ8cdc",
+   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
+   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
+   "embed": "Gf1qxKzxNHw",
    "source": "youtube",
-   "source_label": "YouTube · FaultX",
-   "created": "2026-12-20T08:46:02Z",
+   "source_label": "YouTube · Get Droid Tips",
+   "created": "2026-12-20T09:32:51Z",
    "credibility": "unverified"
   },
   {
@@ -4069,7 +4036,7 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T08:46:09Z",
+   "created": "2026-12-18T09:32:51Z",
    "credibility": "unverified"
   },
   {
@@ -4151,17 +4118,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "81859ccb000afb49",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=2gKfG8M4rZ4",
-   "thumb": "https://i.ytimg.com/vi/2gKfG8M4rZ4/hqdefault.jpg",
-   "embed": "2gKfG8M4rZ4",
-   "source": "youtube",
-   "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-17T08:45:59Z",
    "credibility": "unverified"
   },
   {
@@ -4389,22 +4345,21 @@
  ],
  "weekly": [],
  "media": [
-  "8462387ba023f539",
+  "7e95ba167260703c",
   "8c64dca0e84710bc",
-  "430cc8e5d4f4fd74",
-  "29c9b82840d5eb17",
-  "81859ccb000afb49"
+  "6397060ad1057aec",
+  "29c9b82840d5eb17"
  ],
  "media_items": [
   {
-   "id": "8462387ba023f539",
+   "id": "7e95ba167260703c",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=SWJIAVSl2tk",
-   "thumb": "https://i.ytimg.com/vi/SWJIAVSl2tk/hqdefault.jpg",
-   "embed": "SWJIAVSl2tk",
+   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
+   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
+   "embed": "uznFbTbdGtE",
    "source": "youtube",
-   "source_label": "YouTube · ApTreX",
-   "created": "2026-12-22T07:46:06Z",
+   "source_label": "YouTube · Crumble Paste",
+   "created": "2026-12-21T17:32:47Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4417,20 +4372,20 @@
    "embed": "QihDX_cNJKc",
    "source": "youtube",
    "source_label": "YouTube · ImmortaL SlayeR",
-   "created": "2026-12-21T15:46:06Z",
+   "created": "2026-12-21T15:32:53Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "430cc8e5d4f4fd74",
+   "id": "6397060ad1057aec",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=QNAVspQ8cdc",
-   "thumb": "https://i.ytimg.com/vi/QNAVspQ8cdc/hqdefault.jpg",
-   "embed": "QNAVspQ8cdc",
+   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
+   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
+   "embed": "Gf1qxKzxNHw",
    "source": "youtube",
-   "source_label": "YouTube · FaultX",
-   "created": "2026-12-20T08:46:02Z",
+   "source_label": "YouTube · Get Droid Tips",
+   "created": "2026-12-20T09:32:51Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4443,27 +4398,13 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T08:46:09Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "81859ccb000afb49",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=2gKfG8M4rZ4",
-   "thumb": "https://i.ytimg.com/vi/2gKfG8M4rZ4/hqdefault.jpg",
-   "embed": "2gKfG8M4rZ4",
-   "source": "youtube",
-   "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-17T08:45:59Z",
+   "created": "2026-12-18T09:32:51Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   }
  ],
  "press": [
-  "01a14345364d3ed8",
   "3048b7bd0ebea90c",
   "333d9a9330df0690",
   "82925d40de521737",
@@ -5937,15 +5878,6 @@
   },
   {
    "code": "clone",
-   "repo": "ihateturtles41sigma/larp-rdna1",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "TitaniumPlus/OpenScarlett",
    "reasons": [
     {
@@ -6098,7 +6030,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-22T06:17:23.763Z",
+   "updated": "2026-12-22T09:17:08.574Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
