@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:03:10Z",
+ "generated": "2026-12-22T08:43:31Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 511,
+     "h": 512,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 464,
+     "h": 465,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 442,
+     "h": 443,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 544,
+     "h": 545,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1560,7 +1560,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 678,
+     "h": 679,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1740,7 +1740,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 646,
+     "h": 647,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -2222,7 +2222,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 631,
+     "h": 632,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2379,7 +2379,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 642,
+     "h": 643,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2550,7 +2550,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 431,
+     "h": 432,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3775,7 +3775,7 @@
    "embed": "SWJIAVSl2tk",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-22T07:05:31Z",
+   "created": "2026-12-22T07:46:06Z",
    "credibility": "unverified"
   },
   {
@@ -3811,17 +3811,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "7e95ba167260703c",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
-   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
-   "embed": "uznFbTbdGtE",
-   "source": "youtube",
-   "source_label": "YouTube · Crumble Paste",
-   "created": "2026-12-21T17:05:37Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "8c64dca0e84710bc",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=QihDX_cNJKc",
@@ -3829,7 +3818,7 @@
    "embed": "QihDX_cNJKc",
    "source": "youtube",
    "source_label": "YouTube · ImmortaL SlayeR",
-   "created": "2026-12-21T16:05:43Z",
+   "created": "2026-12-21T15:46:06Z",
    "credibility": "unverified"
   },
   {
@@ -3949,6 +3938,17 @@
    "headline": "Unofficial GTA 6 Linux port clears 30 FPS"
   },
   {
+   "id": "430cc8e5d4f4fd74",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QNAVspQ8cdc",
+   "thumb": "https://i.ytimg.com/vi/QNAVspQ8cdc/hqdefault.jpg",
+   "embed": "QNAVspQ8cdc",
+   "source": "youtube",
+   "source_label": "YouTube · FaultX",
+   "created": "2026-12-20T08:46:02Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "1c9b255758e36bda",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4062,6 +4062,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "29c9b82840d5eb17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D9Kh0YglAfI",
+   "thumb": "https://i.ytimg.com/vi/D9Kh0YglAfI/hqdefault.jpg",
+   "embed": "D9Kh0YglAfI",
+   "source": "youtube",
+   "source_label": "YouTube · Glitch Dad",
+   "created": "2026-12-18T08:46:09Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "f5396388be8f19f8",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4150,7 +4161,7 @@
    "embed": "2gKfG8M4rZ4",
    "source": "youtube",
    "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-17T08:05:41Z",
+   "created": "2026-12-17T08:45:59Z",
    "credibility": "unverified"
   },
   {
@@ -4379,8 +4390,9 @@
  "weekly": [],
  "media": [
   "8462387ba023f539",
-  "7e95ba167260703c",
   "8c64dca0e84710bc",
+  "430cc8e5d4f4fd74",
+  "29c9b82840d5eb17",
   "81859ccb000afb49"
  ],
  "media_items": [
@@ -4392,20 +4404,7 @@
    "embed": "SWJIAVSl2tk",
    "source": "youtube",
    "source_label": "YouTube · ApTreX",
-   "created": "2026-12-22T07:05:31Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "7e95ba167260703c",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
-   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
-   "embed": "uznFbTbdGtE",
-   "source": "youtube",
-   "source_label": "YouTube · Crumble Paste",
-   "created": "2026-12-21T17:05:37Z",
+   "created": "2026-12-22T07:46:06Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4418,7 +4417,33 @@
    "embed": "QihDX_cNJKc",
    "source": "youtube",
    "source_label": "YouTube · ImmortaL SlayeR",
-   "created": "2026-12-21T16:05:43Z",
+   "created": "2026-12-21T15:46:06Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "430cc8e5d4f4fd74",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QNAVspQ8cdc",
+   "thumb": "https://i.ytimg.com/vi/QNAVspQ8cdc/hqdefault.jpg",
+   "embed": "QNAVspQ8cdc",
+   "source": "youtube",
+   "source_label": "YouTube · FaultX",
+   "created": "2026-12-20T08:46:02Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "29c9b82840d5eb17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D9Kh0YglAfI",
+   "thumb": "https://i.ytimg.com/vi/D9Kh0YglAfI/hqdefault.jpg",
+   "embed": "D9Kh0YglAfI",
+   "source": "youtube",
+   "source_label": "YouTube · Glitch Dad",
+   "created": "2026-12-18T08:46:09Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4431,7 +4456,7 @@
    "embed": "2gKfG8M4rZ4",
    "source": "youtube",
    "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-17T08:05:41Z",
+   "created": "2026-12-17T08:45:59Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5801,6 +5826,15 @@
   },
   {
    "code": "clone",
+   "repo": "Guernica4u/GTA6-PC-Port-Archive",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "ReVIvedMP/ReVIved-MP",
    "reasons": [
     {
@@ -5877,15 +5911,6 @@
   {
    "code": "clone",
    "repo": "Yeetbot159/Yeetshot",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "SammichVendor/sammich-tuner",
    "reasons": [
     {
      "code": "binaries"
