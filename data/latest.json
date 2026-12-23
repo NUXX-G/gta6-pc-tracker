@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:39:46Z",
+ "generated": "2026-12-23T23:04:29Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 549,
+     "h": 550,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 384,
+     "h": 386,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 502,
+     "h": 503,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 480,
+     "h": 481,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -641,28 +641,10 @@
     "archived": false,
     "contributors": 187,
     "last_commit": "2026-12-16T22:57:10Z",
-    "commits": [
-     {
-      "sha": "5676d13112",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/5676d131124ff0bbc676b9cd9bca645f5672bf7e",
-      "date": "2026-12-16T22:57:10Z",
-      "areas": [
-       "audio",
-       "docs"
-      ]
-     },
-     {
-      "sha": "57f1b31365",
-      "url": "https://github.com/caiocpl/victory-low-end/commit/57f1b313653990d139d0a3acdc206dd3d1bf70b5",
-      "date": "2026-12-16T22:47:50Z",
-      "areas": [
-       "docs"
-      ]
-     }
-    ],
+    "commits": [],
     "commits_24h": 0,
-    "commits_7d": 2,
-    "commits_sampled": 2,
+    "commits_7d": 0,
+    "commits_sampled": 0,
     "prs_open": 1,
     "prs_merged_24h": 0,
     "problem_issues": [
@@ -696,17 +678,14 @@
    },
    "score": 85.0,
    "areas_24h": {},
-   "areas_7d": {
-    "docs": 2,
-    "audio": 1
-   },
+   "areas_7d": {},
    "commits_24h": 0,
-   "commits_7d": 2,
+   "commits_7d": 0,
    "signals_good": [],
    "signals_bad": [
     {
      "code": "stale",
-     "h": 166,
+     "h": 168,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +794,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 439,
+     "h": 441,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 582,
+     "h": 583,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1275,7 +1254,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 142,
+     "h": 144,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1432,7 +1411,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 672,
+     "h": 674,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1560,7 +1539,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 716,
+     "h": 717,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1740,7 +1719,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 683,
+     "h": 685,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1920,7 +1899,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 612,
+     "h": 614,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2096,7 +2075,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 603,
+     "h": 605,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2222,7 +2201,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 669,
+     "h": 670,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2379,7 +2358,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 680,
+     "h": 681,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2550,7 +2529,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 469,
+     "h": 470,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3768,6 +3747,22 @@
  ],
  "items": [
   {
+   "id": "fab4c3cff1179c69",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/itslumboy.bsky.social/post/3n5enczn7vk23",
+   "created": "2026-12-23T22:43:31Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 2,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
    "id": "74eb88fbe6c86902",
    "source": "news",
    "source_label": "tomshardware.com",
@@ -3922,7 +3917,7 @@
    "embed": "s8JmVXUNmzY",
    "source": "youtube",
    "source_label": "YouTube · Gaming Optimized",
-   "created": "2026-12-22T21:42:21Z",
+   "created": "2026-12-22T23:07:07Z",
    "credibility": "unverified"
   },
   {
@@ -4087,6 +4082,28 @@
    "credibility": "unverified"
   },
   {
+   "id": "6397060ad1057aec",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
+   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
+   "embed": "Gf1qxKzxNHw",
+   "source": "youtube",
+   "source_label": "YouTube · Get Droid Tips",
+   "created": "2026-12-19T23:07:05Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "ef6ba57cf686b7ea",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
+   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
+   "embed": "b6TzVNWXntE",
+   "source": "youtube",
+   "source_label": "YouTube · Sh00ter Stu",
+   "created": "2026-12-19T23:07:00Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "3fcbcb449d6d633f",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4100,28 +4117,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "6397060ad1057aec",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
-   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
-   "embed": "Gf1qxKzxNHw",
-   "source": "youtube",
-   "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T21:42:19Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "ef6ba57cf686b7ea",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
-   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
-   "embed": "b6TzVNWXntE",
-   "source": "youtube",
-   "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T21:42:14Z",
    "credibility": "unverified"
   },
   {
@@ -4333,6 +4328,17 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
+  },
+  {
+   "id": "48809ac07f62d5d6",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xTCAzeeAxJk",
+   "thumb": "https://i.ytimg.com/vi/xTCAzeeAxJk/hqdefault.jpg",
+   "embed": "xTCAzeeAxJk",
+   "source": "youtube",
+   "source_label": "YouTube · YT GAMMER YT",
+   "created": "2026-12-16T23:07:09Z",
+   "credibility": "unverified"
   }
  ],
  "events": [
@@ -4378,27 +4384,14 @@
    "source": "github",
    "credibility": "confirmed",
    "id": "victory-low-end-readme-2026-12-16T23:36:20Z"
-  },
-  {
-   "kind": "commits",
-   "n": 2,
-   "areas": [
-    "docs",
-    "audio"
-   ],
-   "created": "2026-12-16T22:57:10Z",
-   "url": "https://github.com/caiocpl/victory-low-end/commits",
-   "project": "victory-low-end",
-   "source": "github",
-   "credibility": "confirmed",
-   "id": "victory-low-end-commits-2026-12-16T22:57:10Z"
   }
  ],
  "weekly": [],
  "media": [
   "a06e326d1f2f2510",
   "6397060ad1057aec",
-  "ef6ba57cf686b7ea"
+  "ef6ba57cf686b7ea",
+  "48809ac07f62d5d6"
  ],
  "media_items": [
   {
@@ -4409,7 +4402,7 @@
    "embed": "s8JmVXUNmzY",
    "source": "youtube",
    "source_label": "YouTube · Gaming Optimized",
-   "created": "2026-12-22T21:42:21Z",
+   "created": "2026-12-22T23:07:07Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4422,7 +4415,7 @@
    "embed": "Gf1qxKzxNHw",
    "source": "youtube",
    "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T21:42:19Z",
+   "created": "2026-12-19T23:07:05Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4435,7 +4428,20 @@
    "embed": "b6TzVNWXntE",
    "source": "youtube",
    "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T21:42:14Z",
+   "created": "2026-12-19T23:07:00Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "48809ac07f62d5d6",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xTCAzeeAxJk",
+   "thumb": "https://i.ytimg.com/vi/xTCAzeeAxJk/hqdefault.jpg",
+   "embed": "xTCAzeeAxJk",
+   "source": "youtube",
+   "source_label": "YouTube · YT GAMMER YT",
+   "created": "2026-12-16T23:07:09Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5754,6 +5760,15 @@
   },
   {
    "code": "clone",
+   "repo": "LuckyHead11/ViceLauncher",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "pixl27/ProjectReCity",
    "reasons": [
     {
@@ -5793,7 +5808,7 @@
   },
   {
    "code": "clone",
-   "repo": "APOTHEKKER/GrandTheftMenu",
+   "repo": "dliedke/gta6master-vodka",
    "reasons": [
     {
      "code": "binaries"
@@ -5802,7 +5817,7 @@
   },
   {
    "code": "clone",
-   "repo": "Guernica4u/GTA6-PC-Port-Archive",
+   "repo": "APOTHEKKER/GrandTheftMenu",
    "reasons": [
     {
      "code": "binaries"
@@ -5883,7 +5898,7 @@
   },
   {
    "code": "clone",
-   "repo": "viper-mods/mod-model-replacement",
+   "repo": "qub3d2/gta6-radio-wheel",
    "reasons": [
     {
      "code": "binaries"
@@ -5892,10 +5907,10 @@
   },
   {
    "code": "clone",
-   "repo": "JoseArranzSanchez/GTA6_PCPORT_INFO",
+   "repo": "viper-mods/mod-model-replacement",
    "reasons": [
     {
-     "code": "hosting"
+     "code": "binaries"
     }
    ]
   },
@@ -6022,7 +6037,7 @@
   },
   {
    "code": "dropped",
-   "n": 50
+   "n": 49
   }
  ],
  "trackers": [
@@ -6117,13 +6132,13 @@
     "date": "2026-12-01"
    }
   },
-  "scanned": 361
+  "scanned": 364
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 50,
+  "dropped_legal": 49,
   "dropped_spoiler": 6,
-  "http_calls": 455
+  "http_calls": 456
  },
  "phase_changes": [
   {

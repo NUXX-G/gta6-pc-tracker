@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T21:39:46Z",
+ "generated": "2026-12-23T23:04:29Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 9253,
+   "stars": 9254,
    "created_at": "2026-11-21T23:16:41Z",
    "pushed_at": "2026-12-11T19:53:09Z",
    "age_days": 31,
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3715,
+   "stars": 3716,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-23T18:23:45Z",
    "age_days": 28,
@@ -65,12 +65,12 @@
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "stars": 1344,
    "created_at": "2026-11-21T17:08:48Z",
-   "pushed_at": "2026-12-23T21:39:47Z",
+   "pushed_at": "2026-12-23T21:49:39Z",
    "age_days": 32,
    "language": "HTML",
-   "size_kb": 11507,
+   "size_kb": 11939,
    "has_code": true,
-   "commits": 92,
+   "commits": 94,
    "first_seen": "2026-11-24T13:01:19Z",
    "flagged": false,
    "inspected": true,
@@ -80,7 +80,7 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 605,
+   "stars": 607,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-23T08:56:50Z",
    "age_days": 50,
@@ -97,6 +97,27 @@
     }
    ],
    "similarity": 0.06
+  },
+  {
+   "full_name": "LuckyHead11/ViceLauncher",
+   "url": "https://github.com/LuckyHead11/ViceLauncher",
+   "stars": 404,
+   "created_at": "2026-11-28T17:12:27Z",
+   "pushed_at": "2026-12-23T22:05:24Z",
+   "age_days": 25,
+   "language": "Rust",
+   "size_kb": 42100,
+   "has_code": true,
+   "commits": 452,
+   "first_seen": "2026-12-23T23:05:57Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.053
   },
   {
    "full_name": "pixl27/ProjectReCity",
@@ -141,12 +162,12 @@
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
    "created_at": "2026-11-26T23:25:19Z",
-   "pushed_at": "2026-12-23T17:06:53Z",
+   "pushed_at": "2026-12-23T22:42:52Z",
    "age_days": 26,
    "language": "HTML",
    "size_kb": 980,
    "has_code": true,
-   "commits": 83,
+   "commits": 84,
    "first_seen": "2026-11-28T03:01:04Z",
    "flagged": true,
    "inspected": true,
@@ -160,7 +181,7 @@
   {
    "full_name": "Noamb15/gta6-save-to-anything",
    "url": "https://github.com/Noamb15/gta6-save-to-anything",
-   "stars": 155,
+   "stars": 159,
    "created_at": "2026-11-28T16:22:05Z",
    "pushed_at": "2026-12-23T20:30:23Z",
    "age_days": 25,
@@ -203,6 +224,27 @@
    "similarity": 0.047
   },
   {
+   "full_name": "dliedke/gta6master-vodka",
+   "url": "https://github.com/dliedke/gta6master-vodka",
+   "stars": 115,
+   "created_at": "2026-12-09T23:34:26Z",
+   "pushed_at": "2026-12-23T22:53:34Z",
+   "age_days": 13,
+   "language": "C++",
+   "size_kb": 4179,
+   "has_code": true,
+   "commits": 53,
+   "first_seen": "2026-12-23T23:05:57Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.045
+  },
+  {
    "full_name": "APOTHEKKER/GrandTheftMenu",
    "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
    "stars": 109,
@@ -224,52 +266,14 @@
    "similarity": 0.067
   },
   {
-   "full_name": "Guernica4u/GTA6-PC-Port-Archive",
-   "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 103,
-   "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-23T19:11:38Z",
-   "age_days": 29,
-   "language": "Rust",
-   "size_kb": 16337305,
-   "has_code": true,
-   "commits": 599,
-   "first_seen": "2026-12-22T08:44:54Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.031
-  },
-  {
-   "full_name": "heeeet111/gta2-seuko-vice-edition",
-   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
-   "stars": 57,
-   "created_at": "2026-09-21T21:27:16Z",
-   "pushed_at": "2026-12-23T20:30:50Z",
-   "age_days": 93,
-   "language": "HTML",
-   "size_kb": 1284,
-   "has_code": true,
-   "commits": 368,
-   "first_seen": "2026-12-23T08:44:04Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.039
-  },
-  {
    "full_name": "StuartVoid/dualsense-ps5-compatibility",
    "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility",
-   "stars": 55,
+   "stars": 56,
    "created_at": "2026-12-17T22:48:28Z",
    "pushed_at": "2026-12-23T21:12:45Z",
-   "age_days": 5,
+   "age_days": 6,
    "language": "Rust",
-   "size_kb": 1655,
+   "size_kb": 1680,
    "has_code": true,
    "commits": 49,
    "first_seen": "2026-12-23T21:41:11Z",
@@ -384,12 +388,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 11,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-23T21:38:52Z",
+   "pushed_at": "2026-12-23T23:05:05Z",
    "age_days": 29,
    "language": "HLSL",
-   "size_kb": 39137,
+   "size_kb": 40229,
    "has_code": true,
-   "commits": 1031,
+   "commits": 1037,
    "first_seen": "2026-12-15T12:18:45Z",
    "flagged": true,
    "inspected": true,
@@ -403,12 +407,12 @@
   {
    "full_name": "cipriansimion2584-cmyk/gta6-ro",
    "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
-   "stars": 8,
+   "stars": 9,
    "created_at": "2026-12-15T20:28:23Z",
-   "pushed_at": "2026-12-23T21:31:42Z",
+   "pushed_at": "2026-12-23T21:42:45Z",
    "age_days": 8,
    "language": "Rust",
-   "size_kb": 49107,
+   "size_kb": 39279,
    "has_code": true,
    "commits": 54,
    "first_seen": "2026-12-23T17:25:43Z",
@@ -424,7 +428,7 @@
   {
    "full_name": "ihateturtles41sigma/larp-rdna1",
    "url": "https://github.com/ihateturtles41sigma/larp-rdna1",
-   "stars": 7,
+   "stars": 8,
    "created_at": "2026-12-12T11:27:11Z",
    "pushed_at": "2026-12-22T16:47:57Z",
    "age_days": 11,
@@ -464,11 +468,32 @@
    "similarity": 0.05
   },
   {
+   "full_name": "qub3d2/gta6-radio-wheel",
+   "url": "https://github.com/qub3d2/gta6-radio-wheel",
+   "stars": 5,
+   "created_at": "2026-12-16T06:23:18Z",
+   "pushed_at": "2026-12-23T21:01:58Z",
+   "age_days": 7,
+   "language": "C++",
+   "size_kb": 10489,
+   "has_code": true,
+   "commits": 122,
+   "first_seen": "2026-12-23T23:05:57Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.044
+  },
+  {
    "full_name": "viper-mods/mod-model-replacement",
    "url": "https://github.com/viper-mods/mod-model-replacement",
    "stars": 5,
    "created_at": "2026-12-10T00:04:21Z",
-   "pushed_at": "2026-12-23T20:37:47Z",
+   "pushed_at": "2026-12-23T22:44:37Z",
    "age_days": 13,
    "language": "Rust",
    "size_kb": 6665,
@@ -483,27 +508,6 @@
     }
    ],
    "similarity": 0.051
-  },
-  {
-   "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "stars": 5,
-   "created_at": "2026-11-24T17:37:26Z",
-   "pushed_at": "2026-12-23T19:50:35Z",
-   "age_days": 29,
-   "language": "HTML",
-   "size_kb": 925,
-   "has_code": true,
-   "commits": 84,
-   "first_seen": "2026-12-23T21:41:11Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "hosting"
-    }
-   ],
-   "similarity": 0.034
   }
  ],
  "forks_flagged": [
