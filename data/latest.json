@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:42:48Z",
+ "generated": "2026-12-23T10:14:05Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 536,
+     "h": 537,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -195,7 +195,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "ToLIManl/VIctory-Hydra",
-    "stars": 202,
+    "stars": 203,
     "forks": 29,
     "open_issues": 11,
     "language": "Rust",
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 371,
+     "h": 373,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 489,
+     "h": 490,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 467,
+     "h": 469,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -706,7 +706,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 153,
+     "h": 155,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -815,7 +815,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 426,
+     "h": 428,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -1008,7 +1008,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 569,
+     "h": 570,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1275,7 +1275,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 129,
+     "h": 131,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1432,7 +1432,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 659,
+     "h": 661,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1560,7 +1560,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 703,
+     "h": 705,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1740,7 +1740,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 671,
+     "h": 672,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1920,7 +1920,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 599,
+     "h": 601,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -2096,7 +2096,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 590,
+     "h": 592,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2222,7 +2222,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 656,
+     "h": 658,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2379,7 +2379,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 667,
+     "h": 668,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2550,7 +2550,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 456,
+     "h": 457,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3768,6 +3768,22 @@
  ],
  "items": [
   {
+   "id": "72bf42a389487300",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/heistatlas.com/post/3n5dcf2k3ky2n",
+   "created": "2026-12-23T09:55:08Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
    "id": "d6218cbf9bec272c",
    "source": "news",
    "source_label": "dsogaming.com",
@@ -3848,17 +3864,6 @@
    "embed": null,
    "credibility": "community",
    "headline": "Take-Two DMCAs popular Vodka GTA 6 PC port and 2,441 GitHub repos in new takedown"
-  },
-  {
-   "id": "a06e326d1f2f2510",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=s8JmVXUNmzY",
-   "thumb": "https://i.ytimg.com/vi/s8JmVXUNmzY/hqdefault.jpg",
-   "embed": "s8JmVXUNmzY",
-   "source": "youtube",
-   "source_label": "YouTube · Gaming Optimized",
-   "created": "2026-12-22T21:44:58Z",
-   "credibility": "unverified"
   },
   {
    "id": "3cd05ab89c666e70",
@@ -4005,6 +4010,28 @@
    "credibility": "unverified"
   },
   {
+   "id": "7e95ba167260703c",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
+   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
+   "embed": "uznFbTbdGtE",
+   "source": "youtube",
+   "source_label": "YouTube · Crumble Paste",
+   "created": "2026-12-22T10:16:45Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "8c64dca0e84710bc",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QihDX_cNJKc",
+   "thumb": "https://i.ytimg.com/vi/QihDX_cNJKc/hqdefault.jpg",
+   "embed": "QihDX_cNJKc",
+   "source": "youtube",
+   "source_label": "YouTube · ImmortaL SlayeR",
+   "created": "2026-12-22T10:16:43Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "8d269140aede6d10",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -4017,33 +4044,6 @@
    "lang": null,
    "by_owner": false,
    "thumb": "https://files.mastodon.social/media_attachments/files/117/829/329/190/645/531/small/89fba0a9ecea429f.jpg",
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "7e95ba167260703c",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
-   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
-   "embed": "uznFbTbdGtE",
-   "source": "youtube",
-   "source_label": "YouTube · Crumble Paste",
-   "created": "2026-12-22T08:45:06Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "12699a03aa4f6486",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@9gta/117828564971974186",
-   "created": "2026-12-22T06:33:38Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/828/564/884/405/051/small/f8d56cbe9ee1f3ed.jpg",
    "embed": null,
    "credibility": "unverified"
   },
@@ -4062,23 +4062,6 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "3048b7bd0ebea90c",
-   "source": "news",
-   "source_label": "dsogaming.com",
-   "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
-   "created": "2026-12-21T11:48:10Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters"
   },
   {
    "id": "333d9a9330df0690",
@@ -4111,17 +4094,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "ef6ba57cf686b7ea",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
-   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
-   "embed": "b6TzVNWXntE",
-   "source": "youtube",
-   "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-20T08:45:06Z",
    "credibility": "unverified"
   },
   {
@@ -4170,6 +4142,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "ef6ba57cf686b7ea",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
+   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
+   "embed": "b6TzVNWXntE",
+   "source": "youtube",
+   "source_label": "YouTube · Sh00ter Stu",
+   "created": "2026-12-19T10:16:37Z",
    "credibility": "unverified"
   },
   {
@@ -4245,7 +4228,7 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T08:45:06Z",
+   "created": "2026-12-18T10:16:37Z",
    "credibility": "unverified"
   },
   {
@@ -4337,7 +4320,18 @@
    "embed": "xTCAzeeAxJk",
    "source": "youtube",
    "source_label": "YouTube · YT GAMMER YT",
-   "created": "2026-12-17T08:45:14Z",
+   "created": "2026-12-17T10:16:45Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "81859ccb000afb49",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2gKfG8M4rZ4",
+   "thumb": "https://i.ytimg.com/vi/2gKfG8M4rZ4/hqdefault.jpg",
+   "embed": "2gKfG8M4rZ4",
+   "source": "youtube",
+   "source_label": "YouTube · Karan Benchmarks",
+   "created": "2026-12-17T10:16:43Z",
    "credibility": "unverified"
   },
   {
@@ -4482,26 +4476,14 @@
  ],
  "weekly": [],
  "media": [
-  "a06e326d1f2f2510",
   "7e95ba167260703c",
+  "8c64dca0e84710bc",
   "ef6ba57cf686b7ea",
   "29c9b82840d5eb17",
-  "48809ac07f62d5d6"
+  "48809ac07f62d5d6",
+  "81859ccb000afb49"
  ],
  "media_items": [
-  {
-   "id": "a06e326d1f2f2510",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=s8JmVXUNmzY",
-   "thumb": "https://i.ytimg.com/vi/s8JmVXUNmzY/hqdefault.jpg",
-   "embed": "s8JmVXUNmzY",
-   "source": "youtube",
-   "source_label": "YouTube · Gaming Optimized",
-   "created": "2026-12-22T21:44:58Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
   {
    "id": "7e95ba167260703c",
    "kind": "video",
@@ -4510,7 +4492,20 @@
    "embed": "uznFbTbdGtE",
    "source": "youtube",
    "source_label": "YouTube · Crumble Paste",
-   "created": "2026-12-22T08:45:06Z",
+   "created": "2026-12-22T10:16:45Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "8c64dca0e84710bc",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QihDX_cNJKc",
+   "thumb": "https://i.ytimg.com/vi/QihDX_cNJKc/hqdefault.jpg",
+   "embed": "QihDX_cNJKc",
+   "source": "youtube",
+   "source_label": "YouTube · ImmortaL SlayeR",
+   "created": "2026-12-22T10:16:43Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4523,7 +4518,7 @@
    "embed": "b6TzVNWXntE",
    "source": "youtube",
    "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-20T08:45:06Z",
+   "created": "2026-12-19T10:16:37Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4536,7 +4531,7 @@
    "embed": "D9Kh0YglAfI",
    "source": "youtube",
    "source_label": "YouTube · Glitch Dad",
-   "created": "2026-12-18T08:45:06Z",
+   "created": "2026-12-18T10:16:37Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4549,7 +4544,20 @@
    "embed": "xTCAzeeAxJk",
    "source": "youtube",
    "source_label": "YouTube · YT GAMMER YT",
-   "created": "2026-12-17T08:45:14Z",
+   "created": "2026-12-17T10:16:45Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "81859ccb000afb49",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2gKfG8M4rZ4",
+   "thumb": "https://i.ytimg.com/vi/2gKfG8M4rZ4/hqdefault.jpg",
+   "embed": "2gKfG8M4rZ4",
+   "source": "youtube",
+   "source_label": "YouTube · Karan Benchmarks",
+   "created": "2026-12-17T10:16:43Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4558,7 +4566,6 @@
  "press": [
   "d6218cbf9bec272c",
   "f51329dece7fb702",
-  "3048b7bd0ebea90c",
   "333d9a9330df0690",
   "569a85c93d47c5ad",
   "f923f88121978eaa"
@@ -5722,7 +5729,7 @@
  ],
  "scam": {
   "networks": 8,
-  "copies": 309
+  "copies": 310
  },
  "milestones": {
   "console_launch": "2026-11-19T00:00:00Z",
@@ -5877,6 +5884,15 @@
   },
   {
    "code": "clone",
+   "repo": "0x000NULL/vicehook",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "reasons": [
     {
@@ -5980,15 +5996,6 @@
   {
    "code": "clone",
    "repo": "CrumbleCode/aVIary",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "ihateturtles41sigma/larp-rdna1",
    "reasons": [
     {
      "code": "binaries"
@@ -6149,7 +6156,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-23T06:17:25.693Z",
+   "updated": "2026-12-23T09:17:04.590Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -6218,7 +6225,7 @@
  "max_reached": 6,
  "stats": {
   "dropped_legal": 51,
-  "dropped_spoiler": 6,
+  "dropped_spoiler": 5,
   "http_calls": 455
  },
  "phase_changes": [
