@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-24T17:47:23Z",
+ "generated": "2026-12-24T19:13:10Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 9252,
+   "stars": 9251,
    "created_at": "2026-11-21T23:16:41Z",
    "pushed_at": "2026-12-11T19:53:09Z",
    "age_days": 32,
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3743,
+   "stars": 3750,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-24T16:05:36Z",
    "age_days": 29,
@@ -63,7 +63,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1357,
+   "stars": 1356,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-23T21:49:39Z",
    "age_days": 33,
@@ -76,23 +76,6 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.055
-  },
-  {
-   "full_name": "curveparakeetstudio/PC-PORT-GTA-VI",
-   "url": "https://github.com/curveparakeetstudio/PC-PORT-GTA-VI",
-   "stars": 773,
-   "created_at": "2026-06-10T17:54:05Z",
-   "pushed_at": "2026-12-24T16:20:44Z",
-   "age_days": 196,
-   "language": "HTML",
-   "size_kb": 40,
-   "has_code": true,
-   "commits": 6,
-   "first_seen": "2026-12-24T16:54:27Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.031
   },
   {
    "full_name": "crazyriddler/xbased",
@@ -181,16 +164,37 @@
    "similarity": 0.116
   },
   {
+   "full_name": "0x000NULL/vicehook",
+   "url": "https://github.com/0x000NULL/vicehook",
+   "stars": 194,
+   "created_at": "2026-11-30T21:45:36Z",
+   "pushed_at": "2026-12-24T19:11:35Z",
+   "age_days": 23,
+   "language": "C++",
+   "size_kb": 23401,
+   "has_code": true,
+   "commits": 1599,
+   "first_seen": "2026-12-24T19:14:22Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.047
+  },
+  {
    "full_name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
    "created_at": "2026-11-26T23:25:19Z",
-   "pushed_at": "2026-12-24T11:15:56Z",
+   "pushed_at": "2026-12-24T18:30:55Z",
    "age_days": 27,
    "language": "HTML",
    "size_kb": 987,
    "has_code": true,
-   "commits": 86,
+   "commits": 87,
    "first_seen": "2026-11-28T03:01:04Z",
    "flagged": true,
    "inspected": true,
@@ -248,12 +252,12 @@
    "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
    "stars": 104,
    "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-24T16:11:33Z",
+   "pushed_at": "2026-12-24T19:11:22Z",
    "age_days": 30,
    "language": "Rust",
    "size_kb": 16338537,
    "has_code": true,
-   "commits": 610,
+   "commits": 611,
    "first_seen": "2026-12-24T16:54:27Z",
    "flagged": true,
    "inspected": true,
@@ -265,6 +269,27 @@
    "similarity": 0.031
   },
   {
+   "full_name": "emretascii/gta6-tr-yama",
+   "url": "https://github.com/emretascii/gta6-tr-yama",
+   "stars": 80,
+   "created_at": "2026-11-28T11:23:06Z",
+   "pushed_at": "2026-12-24T17:27:38Z",
+   "age_days": 26,
+   "language": "Rust",
+   "size_kb": 14712,
+   "has_code": true,
+   "commits": 15,
+   "first_seen": "2026-12-24T19:14:22Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.037
+  },
+  {
    "full_name": "AntiDajjal/m0-mod-menu",
    "url": "https://github.com/AntiDajjal/m0-mod-menu",
    "stars": 63,
@@ -272,7 +297,7 @@
    "pushed_at": "2026-12-24T16:49:49Z",
    "age_days": 17,
    "language": "Rust",
-   "size_kb": 23461,
+   "size_kb": 23588,
    "has_code": true,
    "commits": 77,
    "first_seen": "2026-12-24T16:54:27Z",
@@ -284,23 +309,6 @@
     }
    ],
    "similarity": 0.07
-  },
-  {
-   "full_name": "heeeet111/gta2-seuko-vice-edition",
-   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
-   "stars": 57,
-   "created_at": "2026-09-21T21:27:16Z",
-   "pushed_at": "2026-12-24T16:16:43Z",
-   "age_days": 93,
-   "language": "HTML",
-   "size_kb": 1310,
-   "has_code": true,
-   "commits": 371,
-   "first_seen": "2026-12-24T17:48:43Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.039
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -324,12 +332,12 @@
    "url": "https://github.com/sunsetcomp/LarpX",
    "stars": 34,
    "created_at": "2026-12-10T11:28:32Z",
-   "pushed_at": "2026-12-23T18:45:12Z",
+   "pushed_at": "2026-12-24T17:49:41Z",
    "age_days": 14,
    "language": "CSS",
-   "size_kb": 62132,
+   "size_kb": 62273,
    "has_code": true,
-   "commits": 1152,
+   "commits": 1153,
    "first_seen": "2026-12-18T18:47:10Z",
    "flagged": true,
    "inspected": true,
@@ -390,7 +398,7 @@
    "pushed_at": "2026-12-24T17:24:22Z",
    "age_days": 12,
    "language": "Rust",
-   "size_kb": 7009,
+   "size_kb": 7012,
    "has_code": true,
    "commits": 78,
    "first_seen": "2026-12-24T16:54:27Z",
@@ -442,6 +450,27 @@
    "similarity": 0.065
   },
   {
+   "full_name": "cipriansimion2584-cmyk/gta6-ro",
+   "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
+   "stars": 9,
+   "created_at": "2026-12-15T20:28:23Z",
+   "pushed_at": "2026-12-24T18:53:54Z",
+   "age_days": 8,
+   "language": "Rust",
+   "size_kb": 49475,
+   "has_code": true,
+   "commits": 58,
+   "first_seen": "2026-12-24T19:14:22Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.03
+  },
+  {
    "full_name": "DracoZs/ViceX",
    "url": "https://github.com/DracoZs/ViceX",
    "stars": 8,
@@ -482,27 +511,6 @@
     }
    ],
    "similarity": 0.074
-  },
-  {
-   "full_name": "BattleOnTheRock/VINCO",
-   "url": "https://github.com/BattleOnTheRock/VINCO",
-   "stars": 7,
-   "created_at": "2026-12-14T00:16:39Z",
-   "pushed_at": "2026-12-24T17:31:34Z",
-   "age_days": 10,
-   "language": "C++",
-   "size_kb": 367654,
-   "has_code": true,
-   "commits": 34,
-   "first_seen": "2026-12-24T16:54:27Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.047
   }
  ],
  "forks_flagged": [
