@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-24T11:55:21Z",
+ "generated": "2026-12-24T16:52:56Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
    "url": "https://github.com/4lwayz/portwatch-vi",
-   "stars": 9250,
+   "stars": 9252,
    "created_at": "2026-11-21T23:16:41Z",
    "pushed_at": "2026-12-11T19:53:09Z",
    "age_days": 32,
@@ -21,14 +21,14 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3733,
+   "stars": 3742,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-24T02:23:46Z",
+   "pushed_at": "2026-12-24T16:05:36Z",
    "age_days": 29,
    "language": "C#",
-   "size_kb": 49538,
+   "size_kb": 44157,
    "has_code": true,
-   "commits": 1338,
+   "commits": 1347,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -45,7 +45,7 @@
    "stars": 1694,
    "created_at": "2026-11-23T12:57:17Z",
    "pushed_at": "2026-12-24T07:35:16Z",
-   "age_days": 30,
+   "age_days": 31,
    "language": "Rust",
    "size_kb": 41499,
    "has_code": true,
@@ -63,7 +63,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1353,
+   "stars": 1357,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-23T21:49:39Z",
    "age_days": 32,
@@ -80,7 +80,7 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 610,
+   "stars": 613,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-23T08:56:50Z",
    "age_days": 51,
@@ -99,16 +99,33 @@
    "similarity": 0.06
   },
   {
+   "full_name": "curveparakeetstudio/PC-PORT-GTA-VI",
+   "url": "https://github.com/curveparakeetstudio/PC-PORT-GTA-VI",
+   "stars": 437,
+   "created_at": "2026-06-10T17:54:05Z",
+   "pushed_at": "2026-12-24T16:20:44Z",
+   "age_days": 196,
+   "language": "HTML",
+   "size_kb": 0,
+   "has_code": false,
+   "commits": 6,
+   "first_seen": "2026-12-24T16:54:27Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.031
+  },
+  {
    "full_name": "pixl27/ProjectReCity",
    "url": "https://github.com/pixl27/ProjectReCity",
    "stars": 333,
    "created_at": "2026-11-22T04:40:06Z",
-   "pushed_at": "2026-12-20T17:22:39Z",
+   "pushed_at": "2026-12-24T16:03:23Z",
    "age_days": 32,
    "language": "Python",
-   "size_kb": 15891,
+   "size_kb": 15898,
    "has_code": true,
-   "commits": 1875,
+   "commits": 1878,
    "first_seen": "2026-11-24T13:01:19Z",
    "flagged": true,
    "inspected": true,
@@ -117,24 +134,34 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.067
+   "similarity": 0.06
   },
   {
-   "full_name": "urbanbeetlestuff/gta-6-density",
-   "url": "https://github.com/urbanbeetlestuff/gta-6-density",
-   "stars": 300,
-   "created_at": "2026-11-27T23:56:22Z",
-   "pushed_at": "2026-12-24T06:37:59Z",
-   "age_days": 26,
+   "full_name": "BronzeBoxerDuct/GTA-6-KytyPS5-GTA6-GTAVI",
+   "url": "https://github.com/BronzeBoxerDuct/GTA-6-KytyPS5-GTA6-GTAVI",
+   "stars": 260,
+   "created_at": "2026-10-03T03:50:55Z",
+   "pushed_at": "2026-12-24T16:43:51Z",
+   "age_days": 82,
    "language": null,
-   "size_kb": 3,
+   "size_kb": 0,
    "has_code": false,
-   "commits": 1,
-   "first_seen": "2026-12-24T02:01:01Z",
-   "flagged": false,
+   "commits": 49,
+   "first_seen": "2026-12-24T16:54:27Z",
+   "flagged": true,
    "inspected": true,
-   "reasons": [],
-   "similarity": 0.038
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.066
   },
   {
    "full_name": "ranveersoni98/Xenora",
@@ -161,7 +188,7 @@
    "pushed_at": "2026-12-24T11:15:56Z",
    "age_days": 27,
    "language": "HTML",
-   "size_kb": 984,
+   "size_kb": 987,
    "has_code": true,
    "commits": 86,
    "first_seen": "2026-11-28T03:01:04Z",
@@ -175,36 +202,12 @@
    "similarity": 0.041
   },
   {
-   "full_name": "Noamb15/gta6-save-to-anything",
-   "url": "https://github.com/Noamb15/gta6-save-to-anything",
-   "stars": 166,
-   "created_at": "2026-11-28T16:22:05Z",
-   "pushed_at": "2026-12-24T06:38:25Z",
-   "age_days": 25,
-   "language": "Rust",
-   "size_kb": 25542,
-   "has_code": true,
-   "commits": 95,
-   "first_seen": "2026-12-24T09:32:38Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.053
-  },
-  {
    "full_name": "VertexLand/FlamingoLauncher",
    "url": "https://github.com/VertexLand/FlamingoLauncher",
    "stars": 144,
    "created_at": "2026-12-18T16:36:23Z",
    "pushed_at": "2026-12-20T23:40:51Z",
-   "age_days": 5,
+   "age_days": 6,
    "language": "C#",
    "size_kb": 32625,
    "has_code": true,
@@ -222,14 +225,14 @@
   {
    "full_name": "APOTHEKKER/GrandTheftMenu",
    "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
-   "stars": 111,
+   "stars": 113,
    "created_at": "2026-12-10T15:43:36Z",
-   "pushed_at": "2026-12-24T08:13:47Z",
-   "age_days": 13,
+   "pushed_at": "2026-12-24T15:34:18Z",
+   "age_days": 14,
    "language": "JavaScript",
-   "size_kb": 71394,
+   "size_kb": 72813,
    "has_code": true,
-   "commits": 59,
+   "commits": 66,
    "first_seen": "2026-12-24T09:32:38Z",
    "flagged": true,
    "inspected": true,
@@ -239,6 +242,27 @@
     }
    ],
    "similarity": 0.067
+  },
+  {
+   "full_name": "Guernica4u/GTA6-PC-Port-Archive",
+   "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
+   "stars": 104,
+   "created_at": "2026-11-24T01:15:37Z",
+   "pushed_at": "2026-12-24T16:11:33Z",
+   "age_days": 30,
+   "language": "Rust",
+   "size_kb": 16338537,
+   "has_code": true,
+   "commits": 610,
+   "first_seen": "2026-12-24T16:54:27Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.031
   },
   {
    "full_name": "emretascii/gta6-tr-yama",
@@ -260,6 +284,27 @@
     }
    ],
    "similarity": 0.037
+  },
+  {
+   "full_name": "AntiDajjal/m0-mod-menu",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu",
+   "stars": 62,
+   "created_at": "2026-12-07T07:56:08Z",
+   "pushed_at": "2026-12-24T16:49:49Z",
+   "age_days": 17,
+   "language": "Rust",
+   "size_kb": 23461,
+   "has_code": true,
+   "commits": 77,
+   "first_seen": "2026-12-24T16:54:27Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.07
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -305,7 +350,7 @@
    "stars": 20,
    "created_at": "2026-11-26T15:15:24Z",
    "pushed_at": "2026-12-20T22:33:07Z",
-   "age_days": 27,
+   "age_days": 28,
    "language": "Rust",
    "size_kb": 48455,
    "has_code": true,
@@ -342,14 +387,35 @@
    "similarity": 0.039
   },
   {
+   "full_name": "CrumbleCode/aVIary",
+   "url": "https://github.com/CrumbleCode/aVIary",
+   "stars": 14,
+   "created_at": "2026-12-12T10:20:23Z",
+   "pushed_at": "2026-12-24T13:55:08Z",
+   "age_days": 12,
+   "language": "Rust",
+   "size_kb": 7009,
+   "has_code": true,
+   "commits": 77,
+   "first_seen": "2026-12-24T16:54:27Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.043
+  },
+  {
    "full_name": "Yeetbot159/Yeetshot",
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 14,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-24T11:29:01Z",
-   "age_days": 38,
+   "pushed_at": "2026-12-24T16:31:55Z",
+   "age_days": 39,
    "language": "Rust",
-   "size_kb": 71814,
+   "size_kb": 71918,
    "has_code": true,
    "commits": 3423,
    "first_seen": "2026-12-13T17:26:20Z",
@@ -363,12 +429,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 11,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-24T11:47:04Z",
-   "age_days": 29,
+   "pushed_at": "2026-12-24T14:43:36Z",
+   "age_days": 30,
    "language": "HLSL",
-   "size_kb": 44886,
+   "size_kb": 46857,
    "has_code": true,
-   "commits": 1053,
+   "commits": 1057,
    "first_seen": "2026-12-15T12:18:45Z",
    "flagged": true,
    "inspected": true,
@@ -380,17 +446,17 @@
    "similarity": 0.065
   },
   {
-   "full_name": "signup098ezxs/Palm",
-   "url": "https://github.com/signup098ezxs/Palm",
+   "full_name": "DracoZs/ViceX",
+   "url": "https://github.com/DracoZs/ViceX",
    "stars": 8,
-   "created_at": "2026-12-16T13:05:20Z",
-   "pushed_at": "2026-12-24T10:31:10Z",
-   "age_days": 7,
-   "language": "Rust",
-   "size_kb": 7026,
+   "created_at": "2026-12-08T16:42:09Z",
+   "pushed_at": "2026-12-24T16:13:55Z",
+   "age_days": 16,
+   "language": "C++",
+   "size_kb": 3883,
    "has_code": true,
-   "commits": 187,
-   "first_seen": "2026-12-24T10:43:47Z",
+   "commits": 16,
+   "first_seen": "2026-12-24T16:54:27Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
@@ -398,7 +464,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.072
+   "similarity": 0.039
   },
   {
    "full_name": "ihateturtles41sigma/larp-rdna1",
@@ -422,55 +488,17 @@
    "similarity": 0.074
   },
   {
-   "full_name": "darkxex/SwanStationUWP",
-   "url": "https://github.com/darkxex/SwanStationUWP",
-   "stars": 6,
-   "created_at": "2026-10-29T01:46:45Z",
-   "pushed_at": "2026-12-23T03:47:14Z",
-   "age_days": 56,
-   "language": "C",
-   "size_kb": 74841,
-   "has_code": true,
-   "commits": 389,
-   "first_seen": "2026-12-23T16:04:27Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.05
-  },
-  {
-   "full_name": "edupode/anyxboxseries",
-   "url": "https://github.com/edupode/anyxboxseries",
-   "stars": 5,
-   "created_at": "2026-11-20T22:59:15Z",
-   "pushed_at": "2026-12-24T10:53:17Z",
-   "age_days": 33,
-   "language": "Rust",
-   "size_kb": 21162,
-   "has_code": true,
-   "commits": 89,
-   "first_seen": "2026-12-24T11:56:39Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.062
-  },
-  {
-   "full_name": "iiMBdr/Islamic-GTA",
-   "url": "https://github.com/iiMBdr/Islamic-GTA",
-   "stars": 5,
-   "created_at": "2026-12-18T07:06:44Z",
-   "pushed_at": "2026-12-24T09:15:14Z",
-   "age_days": 6,
+   "full_name": "BattleOnTheRock/VINCO",
+   "url": "https://github.com/BattleOnTheRock/VINCO",
+   "stars": 7,
+   "created_at": "2026-12-14T00:16:39Z",
+   "pushed_at": "2026-12-24T16:35:12Z",
+   "age_days": 10,
    "language": "C++",
-   "size_kb": 3390,
+   "size_kb": 345880,
    "has_code": true,
-   "commits": 5,
-   "first_seen": "2026-12-24T10:43:47Z",
+   "commits": 33,
+   "first_seen": "2026-12-24T16:54:27Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
@@ -478,28 +506,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.054
-  },
-  {
-   "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "stars": 5,
-   "created_at": "2026-11-24T17:37:26Z",
-   "pushed_at": "2026-12-24T07:11:07Z",
-   "age_days": 29,
-   "language": "HTML",
-   "size_kb": 981,
-   "has_code": true,
-   "commits": 86,
-   "first_seen": "2026-12-24T11:56:39Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "hosting"
-    }
-   ],
-   "similarity": 0.034
+   "similarity": 0.043
   }
  ],
  "forks_flagged": [
