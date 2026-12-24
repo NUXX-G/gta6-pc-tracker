@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:31:12Z",
+ "generated": "2026-12-24T10:42:31Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3727,
+   "stars": 3729,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-24T02:23:46Z",
    "age_days": 28,
@@ -63,7 +63,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1351,
+   "stars": 1353,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-23T21:49:39Z",
    "age_days": 32,
@@ -99,21 +99,25 @@
    "similarity": 0.06
   },
   {
-   "full_name": "depthlobsterduct/GTA-VI-PC-PORT",
-   "url": "https://github.com/depthlobsterduct/GTA-VI-PC-PORT",
-   "stars": 543,
-   "created_at": "2026-06-10T17:38:55Z",
-   "pushed_at": "2026-12-24T07:10:06Z",
-   "age_days": 196,
-   "language": "HTML",
-   "size_kb": 48,
+   "full_name": "LuckyHead11/ViceLauncher",
+   "url": "https://github.com/LuckyHead11/ViceLauncher",
+   "stars": 409,
+   "created_at": "2026-11-28T17:12:27Z",
+   "pushed_at": "2026-12-24T08:56:44Z",
+   "age_days": 25,
+   "language": "Rust",
+   "size_kb": 42160,
    "has_code": true,
-   "commits": 8,
-   "first_seen": "2026-12-24T09:32:38Z",
-   "flagged": false,
+   "commits": 453,
+   "first_seen": "2026-12-24T10:43:47Z",
+   "flagged": true,
    "inspected": true,
-   "reasons": [],
-   "similarity": 0.035
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.053
   },
   {
    "full_name": "pixl27/ProjectReCity",
@@ -171,27 +175,6 @@
    "similarity": 0.116
   },
   {
-   "full_name": "0x000NULL/vicehook",
-   "url": "https://github.com/0x000NULL/vicehook",
-   "stars": 191,
-   "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-24T03:55:15Z",
-   "age_days": 23,
-   "language": "C++",
-   "size_kb": 23400,
-   "has_code": true,
-   "commits": 1582,
-   "first_seen": "2026-12-24T09:32:38Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.047
-  },
-  {
    "full_name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
@@ -215,7 +198,7 @@
   {
    "full_name": "Noamb15/gta6-save-to-anything",
    "url": "https://github.com/Noamb15/gta6-save-to-anything",
-   "stars": 162,
+   "stars": 163,
    "created_at": "2026-11-28T16:22:05Z",
    "pushed_at": "2026-12-24T06:38:25Z",
    "age_days": 25,
@@ -279,46 +262,21 @@
    "similarity": 0.067
   },
   {
-   "full_name": "Guernica4u/GTA6-PC-Port-Archive",
-   "url": "https://github.com/Guernica4u/GTA6-PC-Port-Archive",
-   "stars": 103,
-   "created_at": "2026-11-24T01:15:37Z",
-   "pushed_at": "2026-12-24T04:11:23Z",
-   "age_days": 30,
-   "language": "Rust",
-   "size_kb": 16338045,
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-24T08:36:10Z",
+   "age_days": 93,
+   "language": "HTML",
+   "size_kb": 1301,
    "has_code": true,
-   "commits": 606,
-   "first_seen": "2026-12-24T02:01:01Z",
-   "flagged": true,
+   "commits": 370,
+   "first_seen": "2026-12-24T10:43:47Z",
+   "flagged": false,
    "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.031
-  },
-  {
-   "full_name": "emretascii/gta6-tr-yama",
-   "url": "https://github.com/emretascii/gta6-tr-yama",
-   "stars": 78,
-   "created_at": "2026-11-28T11:23:06Z",
-   "pushed_at": "2026-12-24T03:15:43Z",
-   "age_days": 25,
-   "language": "Rust",
-   "size_kb": 14712,
-   "has_code": true,
-   "commits": 15,
-   "first_seen": "2026-12-24T09:32:38Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.037
+   "reasons": [],
+   "similarity": 0.039
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -408,7 +366,7 @@
    "pushed_at": "2026-12-24T08:50:34Z",
    "age_days": 38,
    "language": "Rust",
-   "size_kb": 71775,
+   "size_kb": 71814,
    "has_code": true,
    "commits": 3423,
    "first_seen": "2026-12-13T17:26:20Z",
@@ -422,12 +380,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 11,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-24T02:34:32Z",
+   "pushed_at": "2026-12-24T10:36:42Z",
    "age_days": 29,
    "language": "HLSL",
    "size_kb": 44832,
    "has_code": true,
-   "commits": 1048,
+   "commits": 1050,
    "first_seen": "2026-12-15T12:18:45Z",
    "flagged": true,
    "inspected": true,
@@ -444,7 +402,7 @@
    "stars": 10,
    "created_at": "2026-12-12T10:20:23Z",
    "pushed_at": "2026-12-24T06:10:56Z",
-   "age_days": 11,
+   "age_days": 12,
    "language": "Rust",
    "size_kb": 6686,
    "has_code": true,
@@ -458,6 +416,27 @@
     }
    ],
    "similarity": 0.043
+  },
+  {
+   "full_name": "signup098ezxs/Palm",
+   "url": "https://github.com/signup098ezxs/Palm",
+   "stars": 8,
+   "created_at": "2026-12-16T13:05:20Z",
+   "pushed_at": "2026-12-24T10:31:10Z",
+   "age_days": 7,
+   "language": "Rust",
+   "size_kb": 7026,
+   "has_code": true,
+   "commits": 187,
+   "first_seen": "2026-12-24T10:43:47Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.072
   },
   {
    "full_name": "ihateturtles41sigma/larp-rdna1",
@@ -500,6 +479,27 @@
     }
    ],
    "similarity": 0.05
+  },
+  {
+   "full_name": "iiMBdr/Islamic-GTA",
+   "url": "https://github.com/iiMBdr/Islamic-GTA",
+   "stars": 5,
+   "created_at": "2026-12-18T07:06:44Z",
+   "pushed_at": "2026-12-24T09:15:14Z",
+   "age_days": 6,
+   "language": "C++",
+   "size_kb": 3390,
+   "has_code": true,
+   "commits": 5,
+   "first_seen": "2026-12-24T10:43:47Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.054
   }
  ],
  "forks_flagged": [
