@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:52:56Z",
+ "generated": "2026-12-24T17:47:23Z",
  "candidates": [
   {
    "full_name": "4lwayz/portwatch-vi",
@@ -21,7 +21,7 @@
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3742,
+   "stars": 3743,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-24T16:05:36Z",
    "age_days": 29,
@@ -66,7 +66,7 @@
    "stars": 1357,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-23T21:49:39Z",
-   "age_days": 32,
+   "age_days": 33,
    "language": "HTML",
    "size_kb": 11939,
    "has_code": true,
@@ -76,6 +76,23 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.055
+  },
+  {
+   "full_name": "curveparakeetstudio/PC-PORT-GTA-VI",
+   "url": "https://github.com/curveparakeetstudio/PC-PORT-GTA-VI",
+   "stars": 773,
+   "created_at": "2026-06-10T17:54:05Z",
+   "pushed_at": "2026-12-24T16:20:44Z",
+   "age_days": 196,
+   "language": "HTML",
+   "size_kb": 40,
+   "has_code": true,
+   "commits": 6,
+   "first_seen": "2026-12-24T16:54:27Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.031
   },
   {
    "full_name": "crazyriddler/xbased",
@@ -99,21 +116,31 @@
    "similarity": 0.06
   },
   {
-   "full_name": "curveparakeetstudio/PC-PORT-GTA-VI",
-   "url": "https://github.com/curveparakeetstudio/PC-PORT-GTA-VI",
-   "stars": 437,
-   "created_at": "2026-06-10T17:54:05Z",
-   "pushed_at": "2026-12-24T16:20:44Z",
-   "age_days": 196,
-   "language": "HTML",
-   "size_kb": 0,
+   "full_name": "BronzeBoxerDuct/GTA-6-KytyPS5-GTA6-GTAVI",
+   "url": "https://github.com/BronzeBoxerDuct/GTA-6-KytyPS5-GTA6-GTAVI",
+   "stars": 460,
+   "created_at": "2026-10-03T03:50:55Z",
+   "pushed_at": "2026-12-24T16:43:51Z",
+   "age_days": 82,
+   "language": null,
+   "size_kb": 34,
    "has_code": false,
-   "commits": 6,
+   "commits": 49,
    "first_seen": "2026-12-24T16:54:27Z",
-   "flagged": false,
+   "flagged": true,
    "inspected": true,
-   "reasons": [],
-   "similarity": 0.031
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.066
   },
   {
    "full_name": "pixl27/ProjectReCity",
@@ -135,33 +162,6 @@
     }
    ],
    "similarity": 0.06
-  },
-  {
-   "full_name": "BronzeBoxerDuct/GTA-6-KytyPS5-GTA6-GTAVI",
-   "url": "https://github.com/BronzeBoxerDuct/GTA-6-KytyPS5-GTA6-GTAVI",
-   "stars": 260,
-   "created_at": "2026-10-03T03:50:55Z",
-   "pushed_at": "2026-12-24T16:43:51Z",
-   "age_days": 82,
-   "language": null,
-   "size_kb": 0,
-   "has_code": false,
-   "commits": 49,
-   "first_seen": "2026-12-24T16:54:27Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ],
-   "similarity": 0.066
   },
   {
    "full_name": "ranveersoni98/Xenora",
@@ -265,30 +265,9 @@
    "similarity": 0.031
   },
   {
-   "full_name": "emretascii/gta6-tr-yama",
-   "url": "https://github.com/emretascii/gta6-tr-yama",
-   "stars": 79,
-   "created_at": "2026-11-28T11:23:06Z",
-   "pushed_at": "2026-12-24T10:32:11Z",
-   "age_days": 26,
-   "language": "Rust",
-   "size_kb": 14712,
-   "has_code": true,
-   "commits": 15,
-   "first_seen": "2026-12-24T11:56:39Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.037
-  },
-  {
    "full_name": "AntiDajjal/m0-mod-menu",
    "url": "https://github.com/AntiDajjal/m0-mod-menu",
-   "stars": 62,
+   "stars": 63,
    "created_at": "2026-12-07T07:56:08Z",
    "pushed_at": "2026-12-24T16:49:49Z",
    "age_days": 17,
@@ -307,12 +286,29 @@
    "similarity": 0.07
   },
   {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-24T16:16:43Z",
+   "age_days": 93,
+   "language": "HTML",
+   "size_kb": 1310,
+   "has_code": true,
+   "commits": 371,
+   "first_seen": "2026-12-24T17:48:43Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.039
+  },
+  {
    "full_name": "HyperExtendedReality/strata",
    "url": "https://github.com/HyperExtendedReality/strata",
    "stars": 47,
    "created_at": "2026-11-26T17:36:59Z",
    "pushed_at": "2026-12-20T06:46:43Z",
-   "age_days": 27,
+   "age_days": 28,
    "language": "Rust",
    "size_kb": 8898,
    "has_code": true,
@@ -391,12 +387,12 @@
    "url": "https://github.com/CrumbleCode/aVIary",
    "stars": 14,
    "created_at": "2026-12-12T10:20:23Z",
-   "pushed_at": "2026-12-24T13:55:08Z",
+   "pushed_at": "2026-12-24T17:24:22Z",
    "age_days": 12,
    "language": "Rust",
    "size_kb": 7009,
    "has_code": true,
-   "commits": 77,
+   "commits": 78,
    "first_seen": "2026-12-24T16:54:27Z",
    "flagged": true,
    "inspected": true,
@@ -415,7 +411,7 @@
    "pushed_at": "2026-12-24T16:31:55Z",
    "age_days": 39,
    "language": "Rust",
-   "size_kb": 71918,
+   "size_kb": 71919,
    "has_code": true,
    "commits": 3423,
    "first_seen": "2026-12-13T17:26:20Z",
@@ -427,7 +423,7 @@
   {
    "full_name": "NitricAcidDev/Omega-VI",
    "url": "https://github.com/NitricAcidDev/Omega-VI",
-   "stars": 11,
+   "stars": 12,
    "created_at": "2026-11-24T16:48:14Z",
    "pushed_at": "2026-12-24T14:43:36Z",
    "age_days": 30,
@@ -453,7 +449,7 @@
    "pushed_at": "2026-12-24T16:13:55Z",
    "age_days": 16,
    "language": "C++",
-   "size_kb": 3883,
+   "size_kb": 7309,
    "has_code": true,
    "commits": 16,
    "first_seen": "2026-12-24T16:54:27Z",
@@ -492,12 +488,12 @@
    "url": "https://github.com/BattleOnTheRock/VINCO",
    "stars": 7,
    "created_at": "2026-12-14T00:16:39Z",
-   "pushed_at": "2026-12-24T16:35:12Z",
+   "pushed_at": "2026-12-24T17:31:34Z",
    "age_days": 10,
    "language": "C++",
-   "size_kb": 345880,
+   "size_kb": 367654,
    "has_code": true,
-   "commits": 33,
+   "commits": 34,
    "first_seen": "2026-12-24T16:54:27Z",
    "flagged": true,
    "inspected": true,
@@ -506,7 +502,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.043
+   "similarity": 0.047
   }
  ],
  "forks_flagged": [
