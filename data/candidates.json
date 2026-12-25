@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-25T16:53:40Z",
+ "generated": "2026-12-25T17:37:23Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3800,
+   "stars": 3803,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-25T16:44:49Z",
+   "pushed_at": "2026-12-25T17:14:18Z",
    "age_days": 30,
    "language": "C#",
-   "size_kb": 46027,
+   "size_kb": 46153,
    "has_code": true,
-   "commits": 1405,
+   "commits": 1408,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -49,7 +49,7 @@
    "stars": 1365,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-23T21:49:39Z",
-   "age_days": 33,
+   "age_days": 34,
    "language": "HTML",
    "size_kb": 11939,
    "has_code": true,
@@ -103,14 +103,35 @@
    "similarity": 0.06
   },
   {
+   "full_name": "truezardfadilah/gta6-vodka-port",
+   "url": "https://github.com/truezardfadilah/gta6-vodka-port",
+   "stars": 303,
+   "created_at": "2026-12-25T16:54:58Z",
+   "pushed_at": "2026-12-25T17:25:44Z",
+   "age_days": 0,
+   "language": null,
+   "size_kb": 0,
+   "has_code": false,
+   "commits": 4,
+   "first_seen": "2026-12-25T17:38:32Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.049
+  },
+  {
    "full_name": "0x000NULL/vicehook",
    "url": "https://github.com/0x000NULL/vicehook",
    "stars": 210,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-25T16:15:06Z",
+   "pushed_at": "2026-12-25T17:00:21Z",
    "age_days": 24,
    "language": "C++",
-   "size_kb": 23743,
+   "size_kb": 23752,
    "has_code": true,
    "commits": 1670,
    "first_seen": "2026-12-24T19:14:22Z",
@@ -247,7 +268,7 @@
    "stars": 47,
    "created_at": "2026-11-26T17:36:59Z",
    "pushed_at": "2026-12-25T01:14:24Z",
-   "age_days": 28,
+   "age_days": 29,
    "language": "Rust",
    "size_kb": 11323,
    "has_code": true,
@@ -280,33 +301,16 @@
    "similarity": 0.039
   },
   {
-   "full_name": "sainsaji/VI-VehicleMods",
-   "url": "https://github.com/sainsaji/VI-VehicleMods",
-   "stars": 24,
-   "created_at": "2026-12-15T04:18:11Z",
-   "pushed_at": "2026-12-25T12:17:30Z",
-   "age_days": 10,
-   "language": "Python",
-   "size_kb": 17022,
-   "has_code": true,
-   "commits": 142,
-   "first_seen": "2026-12-25T15:10:05Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.036
-  },
-  {
    "full_name": "Kindeeer/Local-Interactive",
    "url": "https://github.com/Kindeeer/Local-Interactive",
    "stars": 21,
    "created_at": "2026-12-11T19:50:59Z",
-   "pushed_at": "2026-12-25T16:42:29Z",
+   "pushed_at": "2026-12-25T16:59:07Z",
    "age_days": 13,
    "language": "Rust",
    "size_kb": 913725,
    "has_code": true,
-   "commits": 36,
+   "commits": 37,
    "first_seen": "2026-12-25T16:54:46Z",
    "flagged": true,
    "inspected": true,
@@ -358,6 +362,27 @@
     }
    ],
    "similarity": 0.039
+  },
+  {
+   "full_name": "signup098ezxs/Palm",
+   "url": "https://github.com/signup098ezxs/Palm",
+   "stars": 17,
+   "created_at": "2026-12-16T13:05:20Z",
+   "pushed_at": "2026-12-25T17:29:02Z",
+   "age_days": 9,
+   "language": "Rust",
+   "size_kb": 8794,
+   "has_code": true,
+   "commits": 211,
+   "first_seen": "2026-12-25T17:38:32Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.073
   },
   {
    "full_name": "CrumbleCode/aVIary",
@@ -476,27 +501,6 @@
     }
    ],
    "similarity": 0.074
-  },
-  {
-   "full_name": "darkxex/SwanStationUWP",
-   "url": "https://github.com/darkxex/SwanStationUWP",
-   "stars": 7,
-   "created_at": "2026-10-29T01:46:45Z",
-   "pushed_at": "2026-12-23T03:47:14Z",
-   "age_days": 57,
-   "language": "C",
-   "size_kb": 74841,
-   "has_code": true,
-   "commits": 389,
-   "first_seen": "2026-12-24T22:15:43Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.05
   }
  ],
  "forks_flagged": [

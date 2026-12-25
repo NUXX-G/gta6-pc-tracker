@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:53:40Z",
+ "generated": "2026-12-25T17:37:23Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 592,
+     "h": 593,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 545,
+     "h": 546,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 523,
+     "h": 524,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -685,7 +685,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 209,
+     "h": 210,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -987,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 625,
+     "h": 626,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1441,7 +1441,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 759,
+     "h": 760,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -2103,7 +2103,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 712,
+     "h": 713,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2260,7 +2260,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 723,
+     "h": 724,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2431,7 +2431,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 512,
+     "h": 513,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3858,6 +3858,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "9a05796a1aefd874",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2xRGzA9i84c",
+   "thumb": "https://i.ytimg.com/vi/2xRGzA9i84c/hqdefault.jpg",
+   "embed": "2xRGzA9i84c",
+   "source": "youtube",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-24T17:39:35Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "615a3aa755688e84",
    "source": "news",
    "source_label": "windowscentral.com",
@@ -3873,17 +3884,6 @@
    "embed": null,
    "credibility": "community",
    "headline": "The best Xbox and PC games we played in 2026 (that weren't GTA 6)"
-  },
-  {
-   "id": "9a05796a1aefd874",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=2xRGzA9i84c",
-   "thumb": "https://i.ytimg.com/vi/2xRGzA9i84c/hqdefault.jpg",
-   "embed": "2xRGzA9i84c",
-   "source": "youtube",
-   "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-24T16:55:46Z",
-   "credibility": "unverified"
   },
   {
    "id": "2397a93778c75e5d",
@@ -4308,17 +4308,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "ef6ba57cf686b7ea",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
-   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
-   "embed": "b6TzVNWXntE",
-   "source": "youtube",
-   "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T16:55:46Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "82e97afd2611ddf9",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4387,8 +4376,7 @@
  "events": [],
  "weekly": [],
  "media": [
-  "9a05796a1aefd874",
-  "ef6ba57cf686b7ea"
+  "9a05796a1aefd874"
  ],
  "media_items": [
   {
@@ -4399,20 +4387,7 @@
    "embed": "2xRGzA9i84c",
    "source": "youtube",
    "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-24T16:55:46Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "ef6ba57cf686b7ea",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
-   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
-   "embed": "b6TzVNWXntE",
-   "source": "youtube",
-   "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T16:55:46Z",
+   "created": "2026-12-24T17:39:35Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5743,6 +5718,15 @@
   },
   {
    "code": "clone",
+   "repo": "truezardfadilah/gta6-vodka-port",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "0x000NULL/vicehook",
    "reasons": [
     {
@@ -5824,6 +5808,15 @@
   },
   {
    "code": "clone",
+   "repo": "signup098ezxs/Palm",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "CrumbleCode/aVIary",
    "reasons": [
     {
@@ -5855,15 +5848,6 @@
    "reasons": [
     {
      "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "darkxex/SwanStationUWP",
-   "reasons": [
-    {
-     "code": "password"
     }
    ]
   },
@@ -5990,7 +5974,7 @@
   },
   {
    "code": "dropped",
-   "n": 58
+   "n": 59
   }
  ],
  "trackers": [
@@ -6089,7 +6073,7 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 58,
+  "dropped_legal": 59,
   "dropped_spoiler": 4,
   "http_calls": 457
  },
