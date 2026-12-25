@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-25T20:50:51Z",
+ "generated": "2026-12-25T22:13:28Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3814,
+   "stars": 3816,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-25T18:41:24Z",
+   "pushed_at": "2026-12-25T22:01:19Z",
    "age_days": 30,
    "language": "C#",
-   "size_kb": 46026,
+   "size_kb": 46063,
    "has_code": true,
-   "commits": 1416,
+   "commits": 1426,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -63,12 +63,12 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 614,
+   "stars": 615,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-25T20:47:12Z",
    "age_days": 52,
    "language": "C",
-   "size_kb": 16976,
+   "size_kb": 16965,
    "has_code": true,
    "commits": 206,
    "first_seen": "2026-12-21T18:18:34Z",
@@ -84,7 +84,7 @@
   {
    "full_name": "truezardfadilah/gta6-vodka-port",
    "url": "https://github.com/truezardfadilah/gta6-vodka-port",
-   "stars": 491,
+   "stars": 490,
    "created_at": "2026-12-25T16:54:58Z",
    "pushed_at": "2026-12-25T17:25:44Z",
    "age_days": 0,
@@ -126,10 +126,10 @@
   {
    "full_name": "0x000NULL/vicehook",
    "url": "https://github.com/0x000NULL/vicehook",
-   "stars": 211,
+   "stars": 212,
    "created_at": "2026-11-30T21:45:36Z",
    "pushed_at": "2026-12-25T19:28:40Z",
-   "age_days": 24,
+   "age_days": 25,
    "language": "C++",
    "size_kb": 24800,
    "has_code": true,
@@ -169,7 +169,7 @@
    "pushed_at": "2026-12-25T20:39:15Z",
    "age_days": 27,
    "language": "Rust",
-   "size_kb": 25542,
+   "size_kb": 25573,
    "has_code": true,
    "commits": 98,
    "first_seen": "2026-12-25T20:52:03Z",
@@ -426,26 +426,9 @@
    "similarity": 0.065
   },
   {
-   "full_name": "psyrax/child-of-eden-recomp",
-   "url": "https://github.com/psyrax/child-of-eden-recomp",
-   "stars": 11,
-   "created_at": "2026-11-25T20:53:08Z",
-   "pushed_at": "2026-12-25T20:18:07Z",
-   "age_days": 29,
-   "language": "C++",
-   "size_kb": 721,
-   "has_code": true,
-   "commits": 23,
-   "first_seen": "2026-12-25T09:36:57Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.051
-  },
-  {
    "full_name": "hech765/GTA6-Local-Radio-Mod",
    "url": "https://github.com/hech765/GTA6-Local-Radio-Mod",
-   "stars": 10,
+   "stars": 11,
    "created_at": "2026-12-23T20:02:20Z",
    "pushed_at": "2026-12-25T17:51:19Z",
    "age_days": 2,
@@ -462,6 +445,44 @@
     }
    ],
    "similarity": 0.032
+  },
+  {
+   "full_name": "psyrax/child-of-eden-recomp",
+   "url": "https://github.com/psyrax/child-of-eden-recomp",
+   "stars": 11,
+   "created_at": "2026-11-25T20:53:08Z",
+   "pushed_at": "2026-12-25T21:31:12Z",
+   "age_days": 30,
+   "language": "C++",
+   "size_kb": 800,
+   "has_code": true,
+   "commits": 28,
+   "first_seen": "2026-12-25T09:36:57Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.051
+  },
+  {
+   "full_name": "cipriansimion2584-cmyk/gta6-ro",
+   "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
+   "stars": 9,
+   "created_at": "2026-12-15T20:28:23Z",
+   "pushed_at": "2026-12-25T20:53:36Z",
+   "age_days": 10,
+   "language": "Rust",
+   "size_kb": 50803,
+   "has_code": true,
+   "commits": 60,
+   "first_seen": "2026-12-25T22:14:54Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.029
   },
   {
    "full_name": "codyrainy1/LarpCeption",
@@ -483,27 +504,6 @@
     }
    ],
    "similarity": 0.049
-  },
-  {
-   "full_name": "ihateturtles41sigma/larp-rdna1",
-   "url": "https://github.com/ihateturtles41sigma/larp-rdna1",
-   "stars": 8,
-   "created_at": "2026-12-12T11:27:11Z",
-   "pushed_at": "2026-12-22T16:47:57Z",
-   "age_days": 13,
-   "language": "HLSL",
-   "size_kb": 13920,
-   "has_code": true,
-   "commits": 192,
-   "first_seen": "2026-12-23T16:04:27Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.074
   }
  ],
  "forks_flagged": [
