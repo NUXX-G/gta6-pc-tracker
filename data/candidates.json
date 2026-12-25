@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-25T06:55:37Z",
+ "generated": "2026-12-25T09:35:36Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3776,
+   "stars": 3781,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-25T06:15:12Z",
    "age_days": 29,
@@ -25,14 +25,14 @@
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1694,
+   "stars": 1695,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-25T06:43:11Z",
+   "pushed_at": "2026-12-25T07:47:25Z",
    "age_days": 31,
    "language": "Rust",
-   "size_kb": 41499,
+   "size_kb": 41606,
    "has_code": true,
-   "commits": 3915,
+   "commits": 3916,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -124,12 +124,12 @@
    "url": "https://github.com/0x000NULL/vicehook",
    "stars": 200,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-25T06:46:42Z",
+   "pushed_at": "2026-12-25T09:32:35Z",
    "age_days": 24,
    "language": "C++",
-   "size_kb": 25063,
+   "size_kb": 24575,
    "has_code": true,
-   "commits": 1646,
+   "commits": 1649,
    "first_seen": "2026-12-24T19:14:22Z",
    "flagged": true,
    "inspected": true,
@@ -145,12 +145,12 @@
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
    "created_at": "2026-11-26T23:25:19Z",
-   "pushed_at": "2026-12-25T05:19:20Z",
+   "pushed_at": "2026-12-25T08:29:12Z",
    "age_days": 28,
    "language": "HTML",
-   "size_kb": 994,
+   "size_kb": 1034,
    "has_code": true,
-   "commits": 89,
+   "commits": 90,
    "first_seen": "2026-11-28T03:01:04Z",
    "flagged": true,
    "inspected": true,
@@ -183,21 +183,21 @@
    "similarity": 0.047
   },
   {
-   "full_name": "heeeet111/gta2-seuko-vice-edition",
-   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
-   "stars": 57,
-   "created_at": "2026-09-21T21:27:16Z",
-   "pushed_at": "2026-12-25T02:19:18Z",
-   "age_days": 94,
-   "language": "HTML",
-   "size_kb": 1327,
-   "has_code": true,
-   "commits": 373,
-   "first_seen": "2026-12-25T06:56:58Z",
+   "full_name": "RogueJouninTower/gta-6-density",
+   "url": "https://github.com/RogueJouninTower/gta-6-density",
+   "stars": 137,
+   "created_at": "2026-06-10T17:54:47Z",
+   "pushed_at": "2026-12-25T03:50:27Z",
+   "age_days": 197,
+   "language": null,
+   "size_kb": 3,
+   "has_code": false,
+   "commits": 1,
+   "first_seen": "2026-12-24T22:15:43Z",
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.039
+   "similarity": 0.038
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -238,21 +238,21 @@
    "similarity": 0.039
   },
   {
-   "full_name": "RogueJouninTower/gta-6-density",
-   "url": "https://github.com/RogueJouninTower/gta-6-density",
-   "stars": 27,
-   "created_at": "2026-06-10T17:54:47Z",
-   "pushed_at": "2026-12-25T03:50:27Z",
-   "age_days": 197,
-   "language": null,
-   "size_kb": 3,
-   "has_code": false,
-   "commits": 1,
-   "first_seen": "2026-12-24T22:15:43Z",
+   "full_name": "sainsaji/VI-VehicleMods",
+   "url": "https://github.com/sainsaji/VI-VehicleMods",
+   "stars": 20,
+   "created_at": "2026-12-15T04:18:11Z",
+   "pushed_at": "2026-12-25T09:30:53Z",
+   "age_days": 10,
+   "language": "Python",
+   "size_kb": 16317,
+   "has_code": true,
+   "commits": 142,
+   "first_seen": "2026-12-25T09:36:57Z",
    "flagged": false,
    "inspected": true,
    "reasons": [],
-   "similarity": 0.038
+   "similarity": 0.036
   },
   {
    "full_name": "Dathinel/victory-4gb",
@@ -297,14 +297,35 @@
    "similarity": 0.039
   },
   {
+   "full_name": "CrumbleCode/aVIary",
+   "url": "https://github.com/CrumbleCode/aVIary",
+   "stars": 16,
+   "created_at": "2026-12-12T10:20:23Z",
+   "pushed_at": "2026-12-25T08:16:12Z",
+   "age_days": 12,
+   "language": "Rust",
+   "size_kb": 7116,
+   "has_code": true,
+   "commits": 80,
+   "first_seen": "2026-12-25T09:36:57Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.043
+  },
+  {
    "full_name": "signup098ezxs/Palm",
    "url": "https://github.com/signup098ezxs/Palm",
-   "stars": 14,
+   "stars": 15,
    "created_at": "2026-12-16T13:05:20Z",
    "pushed_at": "2026-12-25T06:32:23Z",
    "age_days": 8,
    "language": "Rust",
-   "size_kb": 8347,
+   "size_kb": 8794,
    "has_code": true,
    "commits": 209,
    "first_seen": "2026-12-24T23:01:28Z",
@@ -356,25 +377,21 @@
    "similarity": 0.065
   },
   {
-   "full_name": "DracoZs/ViceX",
-   "url": "https://github.com/DracoZs/ViceX",
-   "stars": 8,
-   "created_at": "2026-12-08T16:42:09Z",
-   "pushed_at": "2026-12-25T01:04:49Z",
-   "age_days": 16,
+   "full_name": "psyrax/child-of-eden-recomp",
+   "url": "https://github.com/psyrax/child-of-eden-recomp",
+   "stars": 11,
+   "created_at": "2026-11-25T20:53:08Z",
+   "pushed_at": "2026-12-25T08:25:37Z",
+   "age_days": 29,
    "language": "C++",
-   "size_kb": 9083,
+   "size_kb": 721,
    "has_code": true,
-   "commits": 17,
-   "first_seen": "2026-12-25T02:49:51Z",
-   "flagged": true,
+   "commits": 22,
+   "first_seen": "2026-12-25T09:36:57Z",
+   "flagged": false,
    "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.076
+   "reasons": [],
+   "similarity": 0.051
   },
   {
    "full_name": "ihateturtles41sigma/larp-rdna1",
@@ -419,48 +436,6 @@
    "similarity": 0.05
   },
   {
-   "full_name": "viper-mods/mod-model-replacement",
-   "url": "https://github.com/viper-mods/mod-model-replacement",
-   "stars": 5,
-   "created_at": "2026-12-10T00:04:21Z",
-   "pushed_at": "2026-12-25T02:42:41Z",
-   "age_days": 15,
-   "language": "Rust",
-   "size_kb": 3571,
-   "has_code": true,
-   "commits": 203,
-   "first_seen": "2026-12-25T02:49:51Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.051
-  },
-  {
-   "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "stars": 5,
-   "created_at": "2026-11-24T17:37:26Z",
-   "pushed_at": "2026-12-25T02:16:13Z",
-   "age_days": 30,
-   "language": "HTML",
-   "size_kb": 1065,
-   "has_code": true,
-   "commits": 89,
-   "first_seen": "2026-12-25T02:49:51Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "hosting"
-    }
-   ],
-   "similarity": 0.034
-  },
-  {
    "full_name": "ProjectReCity/ProjectReCity",
    "url": "https://github.com/ProjectReCity/ProjectReCity",
    "stars": 5,
@@ -497,6 +472,27 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.057
+  },
+  {
+   "full_name": "Wallsy19/scorpion-emu",
+   "url": "https://github.com/Wallsy19/scorpion-emu",
+   "stars": 5,
+   "created_at": "2026-11-29T04:07:29Z",
+   "pushed_at": "2026-12-19T06:33:47Z",
+   "age_days": 26,
+   "language": "Rust",
+   "size_kb": 7034,
+   "has_code": true,
+   "commits": 56,
+   "first_seen": "2026-12-25T09:36:57Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.037
   }
  ],
  "forks_flagged": [
