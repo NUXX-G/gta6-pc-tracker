@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:13:28Z",
+ "generated": "2026-12-25T22:59:30Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 597,
+     "h": 598,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 433,
+     "h": 434,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 550,
+     "h": 551,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -685,7 +685,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 215,
+     "h": 216,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -794,7 +794,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 488,
+     "h": 489,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -987,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 630,
+     "h": 631,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1156,7 +1156,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 191,
+     "h": 192,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1313,7 +1313,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 721,
+     "h": 722,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1621,7 +1621,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 732,
+     "h": 733,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1801,7 +1801,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 661,
+     "h": 662,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -1977,7 +1977,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 652,
+     "h": 653,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2260,7 +2260,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 728,
+     "h": 729,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2431,7 +2431,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 517,
+     "h": 518,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3649,6 +3649,23 @@
  ],
  "items": [
   {
+   "id": "f24af0e471f1ccc5",
+   "source": "news",
+   "source_label": "dsogaming.com",
+   "url": "https://www.dsogaming.com/mods/grand-theft-auto-6-just-got-a-real-time-path-tracing-on-pc/",
+   "created": "2026-12-25T22:38:45Z",
+   "kind": "news",
+   "project": null,
+   "score": null,
+   "comments": null,
+   "lang": "en",
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "community",
+   "headline": "Grand Theft Auto 6 Just Got a Real-Time Path Tracing on PC"
+  },
+  {
    "id": "10a2308bf4404a50",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -3850,7 +3867,7 @@
    "embed": "2xRGzA9i84c",
    "source": "youtube",
    "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-24T22:15:58Z",
+   "created": "2026-12-24T23:02:36Z",
    "credibility": "unverified"
   },
   {
@@ -3869,23 +3886,6 @@
    "embed": null,
    "credibility": "community",
    "headline": "The best Xbox and PC games we played in 2026 (that weren't GTA 6)"
-  },
-  {
-   "id": "fa2cff87891a83ab",
-   "source": "news",
-   "source_label": "dsogaming.com",
-   "url": "https://www.dsogaming.com/news/gta-6-pc-port-tequila-v0-6-0-released-with-improved-ray-tracing-fewer-stutters-and-better-performance/",
-   "created": "2026-12-24T07:11:09Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "GTA 6 PC Port Tequila V0.6.0 Released With Improved Ray Tracing, Fewer Stutters, and Better Performance"
   },
   {
    "id": "ef383f075bd265e7",
@@ -4067,17 +4067,6 @@
    "headline": "Take-Two DMCAs popular Vodka GTA 6 PC port and 2,441 GitHub repos in new takedown"
   },
   {
-   "id": "98eff71e508bfc30",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=IgmWm74wLmQ",
-   "thumb": "https://i.ytimg.com/vi/IgmWm74wLmQ/hqdefault.jpg",
-   "embed": "IgmWm74wLmQ",
-   "source": "youtube",
-   "source_label": "YouTube · NikkoCity",
-   "created": "2026-12-22T22:15:58Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "fc3049f02eb8f1f4",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4239,14 +4228,14 @@
    "credibility": "unverified"
   },
   {
-   "id": "6397060ad1057aec",
+   "id": "ef6ba57cf686b7ea",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
-   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
-   "embed": "Gf1qxKzxNHw",
+   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
+   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
+   "embed": "b6TzVNWXntE",
    "source": "youtube",
-   "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T22:16:02Z",
+   "source_label": "YouTube · Sh00ter Stu",
+   "created": "2026-12-19T23:02:36Z",
    "credibility": "unverified"
   },
   {
@@ -4351,8 +4340,7 @@
  "weekly": [],
  "media": [
   "9a05796a1aefd874",
-  "98eff71e508bfc30",
-  "6397060ad1057aec"
+  "ef6ba57cf686b7ea"
  ],
  "media_items": [
   {
@@ -4363,43 +4351,30 @@
    "embed": "2xRGzA9i84c",
    "source": "youtube",
    "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-24T22:15:58Z",
+   "created": "2026-12-24T23:02:36Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "98eff71e508bfc30",
+   "id": "ef6ba57cf686b7ea",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=IgmWm74wLmQ",
-   "thumb": "https://i.ytimg.com/vi/IgmWm74wLmQ/hqdefault.jpg",
-   "embed": "IgmWm74wLmQ",
+   "url": "https://www.youtube.com/watch?v=b6TzVNWXntE",
+   "thumb": "https://i.ytimg.com/vi/b6TzVNWXntE/hqdefault.jpg",
+   "embed": "b6TzVNWXntE",
    "source": "youtube",
-   "source_label": "YouTube · NikkoCity",
-   "created": "2026-12-22T22:15:58Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "6397060ad1057aec",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=Gf1qxKzxNHw",
-   "thumb": "https://i.ytimg.com/vi/Gf1qxKzxNHw/hqdefault.jpg",
-   "embed": "Gf1qxKzxNHw",
-   "source": "youtube",
-   "source_label": "YouTube · Get Droid Tips",
-   "created": "2026-12-19T22:16:02Z",
+   "source_label": "YouTube · Sh00ter Stu",
+   "created": "2026-12-19T23:02:36Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   }
  ],
  "press": [
+  "f24af0e471f1ccc5",
   "5df59079f251db16",
   "ecf2e0163a03a026",
   "615a3aa755688e84",
-  "fa2cff87891a83ab",
   "2db5da88329dc7de",
   "74eb88fbe6c86902",
   "f51329dece7fb702",
@@ -5778,15 +5753,6 @@
   {
    "code": "clone",
    "repo": "sunsetcomp/LarpX",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "Kindeeer/Local-Interactive",
    "reasons": [
     {
      "code": "binaries"
