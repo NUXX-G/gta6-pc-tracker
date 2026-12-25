@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:08:54Z",
+ "generated": "2026-12-25T16:53:40Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 590,
+     "h": 592,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 426,
+     "h": 428,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 543,
+     "h": 545,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 521,
+     "h": 523,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -685,7 +685,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 208,
+     "h": 209,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -794,7 +794,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 481,
+     "h": 483,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -987,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 623,
+     "h": 625,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1156,7 +1156,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 184,
+     "h": 186,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1313,7 +1313,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 714,
+     "h": 716,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1441,7 +1441,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 758,
+     "h": 759,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1621,7 +1621,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 725,
+     "h": 727,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1801,7 +1801,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 654,
+     "h": 656,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -1977,7 +1977,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 645,
+     "h": 647,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2103,7 +2103,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 711,
+     "h": 712,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2260,7 +2260,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 721,
+     "h": 723,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2431,7 +2431,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 510,
+     "h": 512,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3649,6 +3649,70 @@
  ],
  "items": [
   {
+   "id": "edf02e190041851f",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@6060764/117847961645911153",
+   "created": "2026-12-25T16:46:28Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/847/961/519/588/938/small/615956b401dc8970.jpg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "aa77c90e64224fc1",
+   "source": "bluesky",
+   "source_label": "Bluesky",
+   "url": "https://bsky.app/profile/startupnews.bsky.social/post/3n5ixq4aupm2s",
+   "created": "2026-12-25T16:00:26Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "794abfeea6c2e431",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@disu1950/117847708729671255",
+   "created": "2026-12-25T15:42:09Z",
+   "kind": "image",
+   "project": null,
+   "score": 1,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/847/705/443/231/876/small/0d9ac777d58cf0b3.png",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "bd23a6e123363980",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@gta6glitches/117847614828224841",
+   "created": "2026-12-25T15:18:16Z",
+   "kind": "discussion",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": null,
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
    "id": "fc29ce724c596f1d",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -3794,17 +3858,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "9a05796a1aefd874",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=2xRGzA9i84c",
-   "thumb": "https://i.ytimg.com/vi/2xRGzA9i84c/hqdefault.jpg",
-   "embed": "2xRGzA9i84c",
-   "source": "youtube",
-   "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-24T17:11:07Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "615a3aa755688e84",
    "source": "news",
    "source_label": "windowscentral.com",
@@ -3820,6 +3873,17 @@
    "embed": null,
    "credibility": "community",
    "headline": "The best Xbox and PC games we played in 2026 (that weren't GTA 6)"
+  },
+  {
+   "id": "9a05796a1aefd874",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2xRGzA9i84c",
+   "thumb": "https://i.ytimg.com/vi/2xRGzA9i84c/hqdefault.jpg",
+   "embed": "2xRGzA9i84c",
+   "source": "youtube",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-24T16:55:46Z",
+   "credibility": "unverified"
   },
   {
    "id": "2397a93778c75e5d",
@@ -3944,7 +4008,7 @@
    "created": "2026-12-23T22:43:31Z",
    "kind": "discussion",
    "project": null,
-   "score": 3,
+   "score": 5,
    "comments": 1,
    "lang": null,
    "by_owner": false,
@@ -4251,7 +4315,7 @@
    "embed": "b6TzVNWXntE",
    "source": "youtube",
    "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T15:11:07Z",
+   "created": "2026-12-19T16:55:46Z",
    "credibility": "unverified"
   },
   {
@@ -4335,7 +4399,7 @@
    "embed": "2xRGzA9i84c",
    "source": "youtube",
    "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-24T17:11:07Z",
+   "created": "2026-12-24T16:55:46Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4348,7 +4412,7 @@
    "embed": "b6TzVNWXntE",
    "source": "youtube",
    "source_label": "YouTube · Sh00ter Stu",
-   "created": "2026-12-19T15:11:07Z",
+   "created": "2026-12-19T16:55:46Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5733,6 +5797,15 @@
   },
   {
    "code": "clone",
+   "repo": "Kindeeer/Local-Interactive",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "Dathinel/victory-4gb",
    "reasons": [
     {
@@ -5917,7 +5990,7 @@
   },
   {
    "code": "dropped",
-   "n": 56
+   "n": 58
   }
  ],
  "trackers": [
@@ -5948,7 +6021,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-25T12:17:29.851Z",
+   "updated": "2026-12-25T15:17:03.562Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -6016,8 +6089,8 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 56,
-  "dropped_spoiler": 5,
+  "dropped_legal": 58,
+  "dropped_spoiler": 4,
   "http_calls": 457
  },
  "phase_changes": [
