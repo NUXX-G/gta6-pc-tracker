@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T02:40:25Z",
+ "generated": "2026-12-26T09:00:21Z",
  "sources": {
   "github": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
    "items": 29,
    "error": null,
@@ -12,7 +12,7 @@
    "lag_h": null
   },
   "dmca": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
    "items": 364,
    "error": null,
@@ -22,7 +22,7 @@
    "lag_h": null
   },
   "trackers": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
    "items": 3,
    "error": null,
@@ -32,7 +32,7 @@
    "lag_h": null
   },
   "discovery": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
    "items": 25,
    "error": null,
@@ -42,7 +42,7 @@
    "lag_h": null
   },
   "hn": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
    "items": 0,
    "error": null,
@@ -52,7 +52,7 @@
    "lag_h": null
   },
   "bluesky": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": "2026-11-24T16:38:16Z",
    "items": 77,
    "error": null,
@@ -62,9 +62,9 @@
    "lag_h": null
   },
   "mastodon": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
-   "items": 6,
+   "items": 17,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
@@ -72,9 +72,9 @@
    "lag_h": null
   },
   "lemmy": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
-   "items": 45,
+   "items": 44,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
@@ -82,19 +82,19 @@
    "lag_h": null
   },
   "news": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
    "items": 11,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
-   "note": 192,
+   "note": 188,
    "lag_h": null
   },
   "youtube": {
-   "last_ok": "2026-12-26T02:40:25Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": null,
-   "items": 6,
+   "items": 5,
    "error": null,
    "ok_this_run": true,
    "failing_since": null,
@@ -113,12 +113,12 @@
    "lag_h": null
   },
   "arcticshift": {
-   "last_ok": "2026-12-25T22:59:30Z",
+   "last_ok": "2026-12-26T09:00:21Z",
    "last_fail": "2026-12-26T02:40:25Z",
    "items": 0,
-   "error": "HTTP 0 for arcticshift (no successful query: HTTP 0 for https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=GTA&after=48hour&limit=100&sort=desc (TooManyRedirects))",
-   "ok_this_run": false,
-   "failing_since": "2026-12-26T01:43:46Z",
+   "error": null,
+   "ok_this_run": true,
+   "failing_since": null,
    "note": "1 ok / 4 failed requests",
    "lag_h": null
   },
