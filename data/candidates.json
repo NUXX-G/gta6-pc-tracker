@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-27T00:53:29Z",
+ "generated": "2026-12-27T06:29:16Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3855,
+   "stars": 3864,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-27T00:48:28Z",
    "age_days": 31,
    "language": "C#",
-   "size_kb": 46406,
+   "size_kb": 46472,
    "has_code": true,
    "commits": 1451,
    "first_seen": "2026-11-26T19:20:59Z",
@@ -25,9 +25,9 @@
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1699,
+   "stars": 1697,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-26T06:49:44Z",
+   "pushed_at": "2026-12-27T06:14:12Z",
    "age_days": 33,
    "language": "Rust",
    "size_kb": 41792,
@@ -67,10 +67,10 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 625,
+   "stars": 628,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-25T20:47:12Z",
-   "age_days": 53,
+   "age_days": 54,
    "language": "C",
    "size_kb": 16965,
    "has_code": true,
@@ -86,16 +86,33 @@
    "similarity": 0.06
   },
   {
+   "full_name": "RogueJouninTower/gta-6-density",
+   "url": "https://github.com/RogueJouninTower/gta-6-density",
+   "stars": 515,
+   "created_at": "2026-06-10T17:54:47Z",
+   "pushed_at": "2026-12-27T03:23:25Z",
+   "age_days": 199,
+   "language": null,
+   "size_kb": 3,
+   "has_code": false,
+   "commits": 1,
+   "first_seen": "2026-12-27T00:00:59Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.038
+  },
+  {
    "full_name": "LuckyHead11/ViceLauncher",
    "url": "https://github.com/LuckyHead11/ViceLauncher",
-   "stars": 425,
+   "stars": 472,
    "created_at": "2026-11-28T17:12:27Z",
-   "pushed_at": "2026-12-26T23:22:04Z",
+   "pushed_at": "2026-12-27T06:28:04Z",
    "age_days": 28,
    "language": "Rust",
-   "size_kb": 44767,
+   "size_kb": 44921,
    "has_code": true,
-   "commits": 454,
+   "commits": 461,
    "first_seen": "2026-12-27T00:00:59Z",
    "flagged": true,
    "inspected": true,
@@ -115,7 +132,7 @@
    "stars": 332,
    "created_at": "2026-11-22T04:40:06Z",
    "pushed_at": "2026-12-25T10:41:30Z",
-   "age_days": 34,
+   "age_days": 35,
    "language": "Python",
    "size_kb": 15907,
    "has_code": true,
@@ -133,14 +150,14 @@
   {
    "full_name": "0x000NULL/vicehook",
    "url": "https://github.com/0x000NULL/vicehook",
-   "stars": 227,
+   "stars": 232,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-27T00:47:18Z",
+   "pushed_at": "2026-12-27T06:20:24Z",
    "age_days": 26,
    "language": "C++",
-   "size_kb": 30128,
+   "size_kb": 32086,
    "has_code": true,
-   "commits": 1774,
+   "commits": 1794,
    "first_seen": "2026-12-26T20:25:48Z",
    "flagged": true,
    "inspected": true,
@@ -156,10 +173,10 @@
    "url": "https://github.com/ranveersoni98/Xenora",
    "stars": 203,
    "created_at": "2026-11-22T03:52:19Z",
-   "pushed_at": "2026-12-26T07:53:17Z",
-   "age_days": 34,
+   "pushed_at": "2026-12-27T04:39:34Z",
+   "age_days": 35,
    "language": "Rust",
-   "size_kb": 62653,
+   "size_kb": 64044,
    "has_code": true,
    "commits": 8217,
    "first_seen": "2026-11-25T16:12:59Z",
@@ -169,33 +186,40 @@
    "similarity": 0.116
   },
   {
-   "full_name": "RogueJouninTower/gta-6-density",
-   "url": "https://github.com/RogueJouninTower/gta-6-density",
-   "stars": 168,
-   "created_at": "2026-06-10T17:54:47Z",
-   "pushed_at": "2026-12-26T21:13:19Z",
-   "age_days": 199,
-   "language": null,
-   "size_kb": 3,
-   "has_code": false,
-   "commits": 1,
-   "first_seen": "2026-12-27T00:00:59Z",
-   "flagged": false,
+   "full_name": "Noamb15/gta6-save-to-anything",
+   "url": "https://github.com/Noamb15/gta6-save-to-anything",
+   "stars": 188,
+   "created_at": "2026-11-28T16:22:05Z",
+   "pushed_at": "2026-12-27T06:00:40Z",
+   "age_days": 28,
+   "language": "Rust",
+   "size_kb": 25573,
+   "has_code": true,
+   "commits": 99,
+   "first_seen": "2026-12-27T06:30:29Z",
+   "flagged": true,
    "inspected": true,
-   "reasons": [],
-   "similarity": 0.039
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.05
   },
   {
    "full_name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
    "created_at": "2026-11-26T23:25:19Z",
-   "pushed_at": "2026-12-26T21:39:08Z",
+   "pushed_at": "2026-12-27T01:17:28Z",
    "age_days": 30,
    "language": "HTML",
-   "size_kb": 1092,
+   "size_kb": 1094,
    "has_code": true,
-   "commits": 98,
+   "commits": 99,
    "first_seen": "2026-11-28T03:01:04Z",
    "flagged": true,
    "inspected": true,
@@ -230,12 +254,12 @@
   {
    "full_name": "APOTHEKKER/GrandTheftMenu",
    "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
-   "stars": 136,
+   "stars": 138,
    "created_at": "2026-12-10T15:43:36Z",
    "pushed_at": "2026-12-27T00:27:30Z",
    "age_days": 16,
    "language": "JavaScript",
-   "size_kb": 72967,
+   "size_kb": 73015,
    "has_code": true,
    "commits": 73,
    "first_seen": "2026-12-26T15:53:36Z",
@@ -253,10 +277,10 @@
    "url": "https://github.com/emretascii/gta6-tr-yama",
    "stars": 88,
    "created_at": "2026-11-28T11:23:06Z",
-   "pushed_at": "2026-12-27T00:45:09Z",
+   "pushed_at": "2026-12-27T02:34:30Z",
    "age_days": 28,
    "language": "Rust",
-   "size_kb": 13472,
+   "size_kb": 13484,
    "has_code": true,
    "commits": 17,
    "first_seen": "2026-12-26T20:25:48Z",
@@ -270,6 +294,27 @@
    "similarity": 0.037
   },
   {
+   "full_name": "portwatch-6/portwatch",
+   "url": "https://github.com/portwatch-6/portwatch",
+   "stars": 53,
+   "created_at": "2026-12-20T09:51:08Z",
+   "pushed_at": "2026-12-20T10:19:41Z",
+   "age_days": 6,
+   "language": "Python",
+   "size_kb": 235,
+   "has_code": true,
+   "commits": 3,
+   "first_seen": "2026-12-27T06:30:29Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.067
+  },
+  {
    "full_name": "HyperExtendedReality/strata",
    "url": "https://github.com/HyperExtendedReality/strata",
    "stars": 47,
@@ -277,7 +322,7 @@
    "pushed_at": "2026-12-27T00:30:31Z",
    "age_days": 30,
    "language": "Rust",
-   "size_kb": 14796,
+   "size_kb": 14553,
    "has_code": true,
    "commits": 59,
    "first_seen": "2026-12-06T01:14:23Z",
@@ -306,27 +351,6 @@
     }
    ],
    "similarity": 0.039
-  },
-  {
-   "full_name": "signup098ezxs/Palm",
-   "url": "https://github.com/signup098ezxs/Palm",
-   "stars": 23,
-   "created_at": "2026-12-16T13:05:20Z",
-   "pushed_at": "2026-12-26T19:55:42Z",
-   "age_days": 10,
-   "language": "Rust",
-   "size_kb": 6449,
-   "has_code": true,
-   "commits": 224,
-   "first_seen": "2026-12-26T20:25:48Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.073
   },
   {
    "full_name": "Dathinel/victory-4gb",
@@ -412,16 +436,37 @@
    "similarity": 0.041
   },
   {
+   "full_name": "hech765/GTA6-Local-Radio-Mod",
+   "url": "https://github.com/hech765/GTA6-Local-Radio-Mod",
+   "stars": 13,
+   "created_at": "2026-12-23T20:02:20Z",
+   "pushed_at": "2026-12-27T05:19:22Z",
+   "age_days": 3,
+   "language": "C++",
+   "size_kb": 1375,
+   "has_code": true,
+   "commits": 25,
+   "first_seen": "2026-12-27T06:30:29Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.032
+  },
+  {
    "full_name": "NitricAcidDev/Omega-VI",
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 12,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-27T00:35:23Z",
+   "pushed_at": "2026-12-27T03:19:28Z",
    "age_days": 32,
    "language": "HLSL",
-   "size_kb": 47219,
+   "size_kb": 47255,
    "has_code": true,
-   "commits": 1116,
+   "commits": 1118,
    "first_seen": "2026-12-15T12:18:45Z",
    "flagged": true,
    "inspected": true,
@@ -431,6 +476,27 @@
     }
    ],
    "similarity": 0.065
+  },
+  {
+   "full_name": "BattleOnTheRock/VINCO",
+   "url": "https://github.com/BattleOnTheRock/VINCO",
+   "stars": 11,
+   "created_at": "2026-12-14T00:16:39Z",
+   "pushed_at": "2026-12-27T00:09:27Z",
+   "age_days": 13,
+   "language": "C++",
+   "size_kb": 374101,
+   "has_code": true,
+   "commits": 36,
+   "first_seen": "2026-12-27T00:54:43Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.047
   },
   {
    "full_name": "psyrax/child-of-eden-recomp",
@@ -448,69 +514,6 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.051
-  },
-  {
-   "full_name": "BattleOnTheRock/VINCO",
-   "url": "https://github.com/BattleOnTheRock/VINCO",
-   "stars": 9,
-   "created_at": "2026-12-14T00:16:39Z",
-   "pushed_at": "2026-12-27T00:09:27Z",
-   "age_days": 13,
-   "language": "C++",
-   "size_kb": 367654,
-   "has_code": true,
-   "commits": 36,
-   "first_seen": "2026-12-27T00:54:43Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.047
-  },
-  {
-   "full_name": "codyrainy1/LarpCeption",
-   "url": "https://github.com/codyrainy1/LarpCeption",
-   "stars": 9,
-   "created_at": "2026-12-12T01:20:53Z",
-   "pushed_at": "2026-12-14T12:27:34Z",
-   "age_days": 14,
-   "language": "Rust",
-   "size_kb": 13718,
-   "has_code": true,
-   "commits": 35,
-   "first_seen": "2026-12-25T20:52:03Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.049
-  },
-  {
-   "full_name": "ihateturtles41sigma/larp-rdna1",
-   "url": "https://github.com/ihateturtles41sigma/larp-rdna1",
-   "stars": 8,
-   "created_at": "2026-12-12T11:27:11Z",
-   "pushed_at": "2026-12-22T16:47:57Z",
-   "age_days": 14,
-   "language": "HLSL",
-   "size_kb": 13920,
-   "has_code": true,
-   "commits": 192,
-   "first_seen": "2026-12-27T00:00:59Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.074
   }
  ],
  "forks_flagged": [
