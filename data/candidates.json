@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-27T06:29:16Z",
+ "generated": "2026-12-27T07:19:32Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3864,
+   "stars": 3865,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-27T00:48:28Z",
+   "pushed_at": "2026-12-27T07:14:57Z",
    "age_days": 31,
    "language": "C#",
    "size_kb": 46472,
    "has_code": true,
-   "commits": 1451,
+   "commits": 1452,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -30,7 +30,7 @@
    "pushed_at": "2026-12-27T06:14:12Z",
    "age_days": 33,
    "language": "Rust",
-   "size_kb": 41792,
+   "size_kb": 41794,
    "has_code": true,
    "commits": 3921,
    "first_seen": "2026-11-26T19:20:59Z",
@@ -105,14 +105,14 @@
   {
    "full_name": "LuckyHead11/ViceLauncher",
    "url": "https://github.com/LuckyHead11/ViceLauncher",
-   "stars": 472,
+   "stars": 484,
    "created_at": "2026-11-28T17:12:27Z",
-   "pushed_at": "2026-12-27T06:28:04Z",
+   "pushed_at": "2026-12-27T06:41:16Z",
    "age_days": 28,
    "language": "Rust",
-   "size_kb": 44921,
+   "size_kb": 45610,
    "has_code": true,
-   "commits": 461,
+   "commits": 463,
    "first_seen": "2026-12-27T00:00:59Z",
    "flagged": true,
    "inspected": true,
@@ -152,12 +152,12 @@
    "url": "https://github.com/0x000NULL/vicehook",
    "stars": 232,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-27T06:20:24Z",
+   "pushed_at": "2026-12-27T07:19:08Z",
    "age_days": 26,
    "language": "C++",
    "size_kb": 32086,
    "has_code": true,
-   "commits": 1794,
+   "commits": 1795,
    "first_seen": "2026-12-26T20:25:48Z",
    "flagged": true,
    "inspected": true,
@@ -193,7 +193,7 @@
    "pushed_at": "2026-12-27T06:00:40Z",
    "age_days": 28,
    "language": "Rust",
-   "size_kb": 25573,
+   "size_kb": 30176,
    "has_code": true,
    "commits": 99,
    "first_seen": "2026-12-27T06:30:29Z",
@@ -250,27 +250,6 @@
     }
    ],
    "similarity": 0.047
-  },
-  {
-   "full_name": "APOTHEKKER/GrandTheftMenu",
-   "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
-   "stars": 138,
-   "created_at": "2026-12-10T15:43:36Z",
-   "pushed_at": "2026-12-27T00:27:30Z",
-   "age_days": 16,
-   "language": "JavaScript",
-   "size_kb": 73015,
-   "has_code": true,
-   "commits": 73,
-   "first_seen": "2026-12-26T15:53:36Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.049
   },
   {
    "full_name": "emretascii/gta6-tr-yama",
@@ -351,6 +330,27 @@
     }
    ],
    "similarity": 0.039
+  },
+  {
+   "full_name": "CrumbleCode/aVIary",
+   "url": "https://github.com/CrumbleCode/aVIary",
+   "stars": 21,
+   "created_at": "2026-12-12T10:20:23Z",
+   "pushed_at": "2026-12-27T06:18:15Z",
+   "age_days": 14,
+   "language": "Rust",
+   "size_kb": 6912,
+   "has_code": true,
+   "commits": 93,
+   "first_seen": "2026-12-27T07:20:47Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.043
   },
   {
    "full_name": "Dathinel/victory-4gb",
@@ -478,27 +478,6 @@
    "similarity": 0.065
   },
   {
-   "full_name": "BattleOnTheRock/VINCO",
-   "url": "https://github.com/BattleOnTheRock/VINCO",
-   "stars": 11,
-   "created_at": "2026-12-14T00:16:39Z",
-   "pushed_at": "2026-12-27T00:09:27Z",
-   "age_days": 13,
-   "language": "C++",
-   "size_kb": 374101,
-   "has_code": true,
-   "commits": 36,
-   "first_seen": "2026-12-27T00:54:43Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.047
-  },
-  {
    "full_name": "psyrax/child-of-eden-recomp",
    "url": "https://github.com/psyrax/child-of-eden-recomp",
    "stars": 11,
@@ -514,6 +493,27 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.051
+  },
+  {
+   "full_name": "codyrainy1/LarpCeption",
+   "url": "https://github.com/codyrainy1/LarpCeption",
+   "stars": 9,
+   "created_at": "2026-12-12T01:20:53Z",
+   "pushed_at": "2026-12-14T12:27:34Z",
+   "age_days": 15,
+   "language": "Rust",
+   "size_kb": 13718,
+   "has_code": true,
+   "commits": 35,
+   "first_seen": "2026-12-27T07:20:47Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.049
   }
  ],
  "forks_flagged": [
