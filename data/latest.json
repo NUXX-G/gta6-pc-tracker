@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:50:37Z",
+ "generated": "2026-12-27T23:14:05Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 643,
+     "h": 646,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 479,
+     "h": 482,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 596,
+     "h": 599,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 574,
+     "h": 578,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -685,7 +685,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 260,
+     "h": 264,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -794,7 +794,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 533,
+     "h": 537,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -987,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 676,
+     "h": 679,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1156,7 +1156,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 237,
+     "h": 240,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1313,7 +1313,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 767,
+     "h": 770,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1441,7 +1441,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 810,
+     "h": 814,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1621,7 +1621,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 778,
+     "h": 781,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1801,7 +1801,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 707,
+     "h": 710,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -1977,7 +1977,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 698,
+     "h": 701,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2103,7 +2103,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 763,
+     "h": 767,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2260,7 +2260,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 774,
+     "h": 777,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2431,7 +2431,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 563,
+     "h": 566,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3649,6 +3649,17 @@
  ],
  "items": [
   {
+   "id": "47ae3b9e43e690ba",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=87RJHdoTGGw",
+   "thumb": "https://i.ytimg.com/vi/87RJHdoTGGw/hqdefault.jpg",
+   "embed": "87RJHdoTGGw",
+   "source": "youtube",
+   "source_label": "YouTube · Ash Pd",
+   "created": "2026-12-27T19:16:41Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "d13aa0fc69613cc2",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -3665,17 +3676,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "3fcc2d2b1773ac1d",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=CmvdZQVJ9Lo",
-   "thumb": "https://i.ytimg.com/vi/CmvdZQVJ9Lo/hqdefault.jpg",
-   "embed": "CmvdZQVJ9Lo",
-   "source": "youtube",
-   "source_label": "YouTube · BUGGY",
-   "created": "2026-12-27T11:52:53Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "41d8d0296314d561",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=JipGTHF094M",
@@ -3683,40 +3683,7 @@
    "embed": "JipGTHF094M",
    "source": "youtube",
    "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-26T19:52:53Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "2764a46bb50ae235",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=xjeRLqjvW_c",
-   "thumb": "https://i.ytimg.com/vi/xjeRLqjvW_c/hqdefault.jpg",
-   "embed": "xjeRLqjvW_c",
-   "source": "youtube",
-   "source_label": "YouTube · ImmortaL SlayeR",
-   "created": "2026-12-26T19:52:53Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "b0d8cd7eead190e2",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=HNkGT_DBBew",
-   "thumb": "https://i.ytimg.com/vi/HNkGT_DBBew/hqdefault.jpg",
-   "embed": "HNkGT_DBBew",
-   "source": "youtube",
-   "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-26T19:52:47Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "c7d7eaa4c1e24f7e",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=WHHOJGxsXtQ",
-   "thumb": "https://i.ytimg.com/vi/WHHOJGxsXtQ/hqdefault.jpg",
-   "embed": "WHHOJGxsXtQ",
-   "source": "youtube",
-   "source_label": "YouTube · Leonida Files ",
-   "created": "2026-12-26T19:52:47Z",
+   "created": "2026-12-26T23:16:41Z",
    "credibility": "unverified"
   },
   {
@@ -3782,6 +3749,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "c7d7eaa4c1e24f7e",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WHHOJGxsXtQ",
+   "thumb": "https://i.ytimg.com/vi/WHHOJGxsXtQ/hqdefault.jpg",
+   "embed": "WHHOJGxsXtQ",
+   "source": "youtube",
+   "source_label": "YouTube · Leonida Files ",
+   "created": "2026-12-25T23:16:34Z",
    "credibility": "unverified"
   },
   {
@@ -4204,44 +4182,25 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "333d9a9330df0690",
-   "source": "news",
-   "source_label": "notebookcheck.net",
-   "url": "https://www.notebookcheck.net/Unofficial-GTA-VI-PC-layer-Vodka-0-8-adds-PS5-Pro-profile-and-fixes.1484637.0.html",
-   "created": "2026-12-20T20:07:00Z",
-   "kind": "news",
-   "project": null,
-   "score": null,
-   "comments": null,
-   "lang": "en",
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "community",
-   "headline": "Unofficial GTA VI PC layer Vodka 0.8 adds PS5 Pro profile and fixes"
   }
  ],
  "events": [],
  "weekly": [],
  "media": [
-  "3fcc2d2b1773ac1d",
+  "47ae3b9e43e690ba",
   "41d8d0296314d561",
-  "2764a46bb50ae235",
-  "b0d8cd7eead190e2",
   "c7d7eaa4c1e24f7e"
  ],
  "media_items": [
   {
-   "id": "3fcc2d2b1773ac1d",
+   "id": "47ae3b9e43e690ba",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=CmvdZQVJ9Lo",
-   "thumb": "https://i.ytimg.com/vi/CmvdZQVJ9Lo/hqdefault.jpg",
-   "embed": "CmvdZQVJ9Lo",
+   "url": "https://www.youtube.com/watch?v=87RJHdoTGGw",
+   "thumb": "https://i.ytimg.com/vi/87RJHdoTGGw/hqdefault.jpg",
+   "embed": "87RJHdoTGGw",
    "source": "youtube",
-   "source_label": "YouTube · BUGGY",
-   "created": "2026-12-27T11:52:53Z",
+   "source_label": "YouTube · Ash Pd",
+   "created": "2026-12-27T19:16:41Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4254,33 +4213,7 @@
    "embed": "JipGTHF094M",
    "source": "youtube",
    "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-26T19:52:53Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "2764a46bb50ae235",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=xjeRLqjvW_c",
-   "thumb": "https://i.ytimg.com/vi/xjeRLqjvW_c/hqdefault.jpg",
-   "embed": "xjeRLqjvW_c",
-   "source": "youtube",
-   "source_label": "YouTube · ImmortaL SlayeR",
-   "created": "2026-12-26T19:52:53Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "b0d8cd7eead190e2",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=HNkGT_DBBew",
-   "thumb": "https://i.ytimg.com/vi/HNkGT_DBBew/hqdefault.jpg",
-   "embed": "HNkGT_DBBew",
-   "source": "youtube",
-   "source_label": "YouTube · Tech Flantic",
-   "created": "2026-12-26T19:52:47Z",
+   "created": "2026-12-26T23:16:41Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4293,7 +4226,7 @@
    "embed": "WHHOJGxsXtQ",
    "source": "youtube",
    "source_label": "YouTube · Leonida Files ",
-   "created": "2026-12-26T19:52:47Z",
+   "created": "2026-12-25T23:16:34Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4305,8 +4238,7 @@
   "5df59079f251db16",
   "615a3aa755688e84",
   "2db5da88329dc7de",
-  "f51329dece7fb702",
-  "333d9a9330df0690"
+  "f51329dece7fb702"
  ],
  "external": [
   {
@@ -5670,15 +5602,6 @@
   },
   {
    "code": "clone",
-   "repo": "emretascii/gta6-tr-yama",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "portwatch-6/portwatch",
    "reasons": [
     {
@@ -5688,7 +5611,7 @@
   },
   {
    "code": "clone",
-   "repo": "sunsetcomp/LarpX",
+   "repo": "michaelpopi1/GTA-VI-Rich-Presence",
    "reasons": [
     {
      "code": "binaries"
@@ -5697,7 +5620,7 @@
   },
   {
    "code": "clone",
-   "repo": "CrumbleCode/aVIary",
+   "repo": "sunsetcomp/LarpX",
    "reasons": [
     {
      "code": "binaries"
@@ -5754,28 +5677,31 @@
   },
   {
    "code": "clone",
-   "repo": "codyrainy1/LarpCeption",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "DracoZs/ViceX",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "ihateturtles41sigma/larp-rdna1",
    "reasons": [
     {
      "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "PyromancerFlange/gta-6-mod-menu",
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "darkxex/SwanStationUWP",
+   "reasons": [
+    {
+     "code": "password"
     }
    ]
   },
@@ -5938,7 +5864,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-27T18:17:08.023Z",
+   "updated": "2026-12-27T21:17:09.780Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
