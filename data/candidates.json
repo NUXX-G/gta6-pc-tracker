@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:55:51Z",
+ "generated": "2026-12-27T14:40:21Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
@@ -105,14 +105,14 @@
   {
    "full_name": "LuckyHead11/ViceLauncher",
    "url": "https://github.com/LuckyHead11/ViceLauncher",
-   "stars": 541,
+   "stars": 543,
    "created_at": "2026-11-28T17:12:27Z",
-   "pushed_at": "2026-12-27T13:55:20Z",
+   "pushed_at": "2026-12-27T14:28:31Z",
    "age_days": 28,
    "language": "Rust",
    "size_kb": 45572,
    "has_code": true,
-   "commits": 467,
+   "commits": 469,
    "first_seen": "2026-12-27T00:00:59Z",
    "flagged": true,
    "inspected": true,
@@ -186,6 +186,30 @@
    "similarity": 0.116
   },
   {
+   "full_name": "Noamb15/gta6-save-to-anything",
+   "url": "https://github.com/Noamb15/gta6-save-to-anything",
+   "stars": 191,
+   "created_at": "2026-11-28T16:22:05Z",
+   "pushed_at": "2026-12-27T13:02:14Z",
+   "age_days": 28,
+   "language": "Rust",
+   "size_kb": 30179,
+   "has_code": true,
+   "commits": 100,
+   "first_seen": "2026-12-27T14:41:31Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.05
+  },
+  {
    "full_name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
@@ -207,6 +231,27 @@
    "similarity": 0.041
   },
   {
+   "full_name": "APOTHEKKER/GrandTheftMenu",
+   "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
+   "stars": 145,
+   "created_at": "2026-12-10T15:43:36Z",
+   "pushed_at": "2026-12-27T13:04:51Z",
+   "age_days": 16,
+   "language": "JavaScript",
+   "size_kb": 73018,
+   "has_code": true,
+   "commits": 74,
+   "first_seen": "2026-12-27T13:57:07Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.051
+  },
+  {
    "full_name": "VertexLand/FlamingoLauncher",
    "url": "https://github.com/VertexLand/FlamingoLauncher",
    "stars": 144,
@@ -226,27 +271,6 @@
     }
    ],
    "similarity": 0.047
-  },
-  {
-   "full_name": "APOTHEKKER/GrandTheftMenu",
-   "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
-   "stars": 142,
-   "created_at": "2026-12-10T15:43:36Z",
-   "pushed_at": "2026-12-27T13:04:51Z",
-   "age_days": 16,
-   "language": "JavaScript",
-   "size_kb": 73018,
-   "has_code": true,
-   "commits": 74,
-   "first_seen": "2026-12-27T13:57:07Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.051
   },
   {
    "full_name": "portwatch-6/portwatch",
@@ -308,37 +332,16 @@
    "similarity": 0.039
   },
   {
-   "full_name": "signup098ezxs/Palm",
-   "url": "https://github.com/signup098ezxs/Palm",
-   "stars": 25,
-   "created_at": "2026-12-16T13:05:20Z",
-   "pushed_at": "2026-12-27T09:31:58Z",
-   "age_days": 11,
-   "language": "Rust",
-   "size_kb": 7432,
-   "has_code": true,
-   "commits": 234,
-   "first_seen": "2026-12-27T13:57:07Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.073
-  },
-  {
    "full_name": "CrumbleCode/aVIary",
    "url": "https://github.com/CrumbleCode/aVIary",
    "stars": 21,
    "created_at": "2026-12-12T10:20:23Z",
-   "pushed_at": "2026-12-27T10:59:14Z",
+   "pushed_at": "2026-12-27T14:38:29Z",
    "age_days": 15,
    "language": "Rust",
    "size_kb": 6998,
    "has_code": true,
-   "commits": 96,
+   "commits": 97,
    "first_seen": "2026-12-27T07:20:47Z",
    "flagged": true,
    "inspected": true,
@@ -347,7 +350,31 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.043
+   "similarity": 0.042
+  },
+  {
+   "full_name": "nirally/Vitox",
+   "url": "https://github.com/nirally/Vitox",
+   "stars": 20,
+   "created_at": "2026-11-05T10:04:11Z",
+   "pushed_at": "2026-12-26T14:13:16Z",
+   "age_days": 52,
+   "language": "C++",
+   "size_kb": 4759,
+   "has_code": true,
+   "commits": 20,
+   "first_seen": "2026-12-26T15:53:36Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.032
   },
   {
    "full_name": "Dathinel/victory-4gb",
@@ -369,30 +396,6 @@
     }
    ],
    "similarity": 0.027
-  },
-  {
-   "full_name": "nirally/Vitox",
-   "url": "https://github.com/nirally/Vitox",
-   "stars": 19,
-   "created_at": "2026-11-05T10:04:11Z",
-   "pushed_at": "2026-12-26T14:13:16Z",
-   "age_days": 52,
-   "language": "C++",
-   "size_kb": 4759,
-   "has_code": true,
-   "commits": 20,
-   "first_seen": "2026-12-26T15:53:36Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.032
   },
   {
    "full_name": "lennix1337/butucas-build",
