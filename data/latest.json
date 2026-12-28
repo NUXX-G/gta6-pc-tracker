@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:53:29Z",
+ "generated": "2026-12-28T22:56:52Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 665,
+     "h": 670,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 501,
+     "h": 506,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 618,
+     "h": 623,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 596,
+     "h": 601,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -685,7 +685,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 282,
+     "h": 288,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -794,7 +794,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 556,
+     "h": 561,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -987,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 698,
+     "h": 703,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1156,7 +1156,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 259,
+     "h": 264,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1313,7 +1313,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 789,
+     "h": 794,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1441,7 +1441,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 832,
+     "h": 837,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1621,7 +1621,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 800,
+     "h": 805,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1801,7 +1801,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 729,
+     "h": 734,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -1977,7 +1977,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 720,
+     "h": 725,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2103,7 +2103,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 785,
+     "h": 790,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2174,7 +2174,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "omonkeyz/xbox-emulator",
-    "stars": 1799,
+    "stars": 1798,
     "forks": 114,
     "open_issues": 55,
     "language": "Rust",
@@ -2260,7 +2260,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 796,
+     "h": 801,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2431,7 +2431,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 585,
+     "h": 590,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3649,6 +3649,22 @@
  ],
  "items": [
   {
+   "id": "3aed5fef8976aada",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@codorco/117865769762771159",
+   "created": "2026-12-28T20:15:18Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/865/769/675/960/979/small/16937bccc59a43cd.jpeg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
    "id": "4135053bfaac5334",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -3698,17 +3714,6 @@
    "credibility": "unverified"
   },
   {
-   "id": "ecd12ec8b47119cc",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=4tib9qHWfh8",
-   "thumb": "https://i.ytimg.com/vi/4tib9qHWfh8/hqdefault.jpg",
-   "embed": "4tib9qHWfh8",
-   "source": "youtube",
-   "source_label": "YouTube · RSGT Extra",
-   "created": "2026-12-28T11:56:06Z",
-   "credibility": "unverified"
-  },
-  {
    "id": "c6a3336d3da61e7a",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=nOoEA7mvT8M",
@@ -3716,7 +3721,7 @@
    "embed": "nOoEA7mvT8M",
    "source": "youtube",
    "source_label": "YouTube · NikkoCity",
-   "created": "2026-12-28T11:56:06Z",
+   "created": "2026-12-28T11:59:21Z",
    "credibility": "unverified"
   },
   {
@@ -3743,7 +3748,7 @@
    "embed": "cUyN1xBIY1c",
    "source": "youtube",
    "source_label": "YouTube · Mr. GenX+",
-   "created": "2026-12-28T05:55:58Z",
+   "created": "2026-12-28T05:59:28Z",
    "credibility": "unverified"
   },
   {
@@ -3819,7 +3824,7 @@
    "embed": "x6IIDo2s0fo",
    "source": "youtube",
    "source_label": "YouTube · Styx",
-   "created": "2026-12-27T23:56:00Z",
+   "created": "2026-12-27T23:59:28Z",
    "credibility": "unverified"
   },
   {
@@ -3830,7 +3835,18 @@
    "embed": "87RJHdoTGGw",
    "source": "youtube",
    "source_label": "YouTube · Ash Pd",
-   "created": "2026-12-27T18:56:13Z",
+   "created": "2026-12-27T22:59:28Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "e32ef3120f7bcf85",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JE4L8mykupg",
+   "thumb": "https://i.ytimg.com/vi/JE4L8mykupg/hqdefault.jpg",
+   "embed": "JE4L8mykupg",
+   "source": "youtube",
+   "source_label": "YouTube · DarkViperAU Clips",
+   "created": "2026-12-27T22:59:15Z",
    "credibility": "unverified"
   },
   {
@@ -4284,46 +4300,35 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "2b6a658e9e04cee2",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/asura.dev/post/3n574aijr2s26",
-   "created": "2026-12-21T17:54:34Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 2,
-   "comments": 1,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
   }
  ],
  "events": [],
  "weekly": [],
  "media": [
-  "ecd12ec8b47119cc",
+  "3aed5fef8976aada",
   "c6a3336d3da61e7a",
   "6024fa2ff274bf30",
   "58983c73f133be8c",
-  "47ae3b9e43e690ba"
+  "47ae3b9e43e690ba",
+  "e32ef3120f7bcf85"
  ],
  "media_items": [
   {
-   "id": "ecd12ec8b47119cc",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=4tib9qHWfh8",
-   "thumb": "https://i.ytimg.com/vi/4tib9qHWfh8/hqdefault.jpg",
-   "embed": "4tib9qHWfh8",
-   "source": "youtube",
-   "source_label": "YouTube · RSGT Extra",
-   "created": "2026-12-28T11:56:06Z",
+   "id": "3aed5fef8976aada",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@codorco/117865769762771159",
+   "created": "2026-12-28T20:15:18Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/865/769/675/960/979/small/16937bccc59a43cd.jpeg",
+   "embed": null,
    "credibility": "unverified",
-   "origin": "video",
-   "project": null
+   "origin": "community"
   },
   {
    "id": "c6a3336d3da61e7a",
@@ -4333,7 +4338,7 @@
    "embed": "nOoEA7mvT8M",
    "source": "youtube",
    "source_label": "YouTube · NikkoCity",
-   "created": "2026-12-28T11:56:06Z",
+   "created": "2026-12-28T11:59:21Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4346,7 +4351,7 @@
    "embed": "cUyN1xBIY1c",
    "source": "youtube",
    "source_label": "YouTube · Mr. GenX+",
-   "created": "2026-12-28T05:55:58Z",
+   "created": "2026-12-28T05:59:28Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4359,7 +4364,7 @@
    "embed": "x6IIDo2s0fo",
    "source": "youtube",
    "source_label": "YouTube · Styx",
-   "created": "2026-12-27T23:56:00Z",
+   "created": "2026-12-27T23:59:28Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4372,7 +4377,20 @@
    "embed": "87RJHdoTGGw",
    "source": "youtube",
    "source_label": "YouTube · Ash Pd",
-   "created": "2026-12-27T18:56:13Z",
+   "created": "2026-12-27T22:59:28Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "e32ef3120f7bcf85",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JE4L8mykupg",
+   "thumb": "https://i.ytimg.com/vi/JE4L8mykupg/hqdefault.jpg",
+   "embed": "JE4L8mykupg",
+   "source": "youtube",
+   "source_label": "YouTube · DarkViperAU Clips",
+   "created": "2026-12-27T22:59:15Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5691,21 +5709,6 @@
   },
   {
    "code": "clone",
-   "repo": "Binarypomultiply/GTA-6-KytyPS5-GTA6-GTAVI",
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ]
-  },
-  {
-   "code": "clone",
    "repo": "crazyriddler/xbased",
    "reasons": [
     {
@@ -5769,6 +5772,24 @@
   },
   {
    "code": "clone",
+   "repo": "emretascii/gta6-tr-yama",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "michaelpopi1/GTA-VI-Rich-Presence",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "sunsetcomp/LarpX",
    "reasons": [
     {
@@ -5817,10 +5838,22 @@
   },
   {
    "code": "clone",
-   "repo": "hech765/GTA6-Local-Radio-Mod",
+   "repo": "Fritix8477/leonida-dispatch",
    "reasons": [
     {
      "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "MenfaMAN/auxvi",
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
     }
    ]
   },
@@ -5838,13 +5871,10 @@
   },
   {
    "code": "clone",
-   "repo": "MenfaMAN/auxvi",
+   "repo": "NitricAcidDev/Omega-VI",
    "reasons": [
     {
      "code": "binaries"
-    },
-    {
-     "code": "password"
     }
    ]
   },
@@ -5976,7 +6006,7 @@
   },
   {
    "code": "dropped",
-   "n": 62
+   "n": 63
   }
  ],
  "trackers": [
@@ -6007,7 +6037,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-28T15:17:03.818Z",
+   "updated": "2026-12-28T21:17:04.077Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -6071,11 +6101,11 @@
     "date": "2026-12-01"
    }
   },
-  "scanned": 364
+  "scanned": 378
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 62,
+  "dropped_legal": 63,
   "dropped_spoiler": 4,
   "http_calls": 457
  },
