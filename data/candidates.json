@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-28T16:16:53Z",
+ "generated": "2026-12-28T17:53:29Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3931,
+   "stars": 3936,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-28T16:04:53Z",
+   "pushed_at": "2026-12-28T17:35:45Z",
    "age_days": 33,
    "language": "C#",
-   "size_kb": 47781,
+   "size_kb": 49799,
    "has_code": true,
-   "commits": 1504,
+   "commits": 1519,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -49,7 +49,7 @@
    "stars": 1398,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-26T23:57:41Z",
-   "age_days": 36,
+   "age_days": 37,
    "language": "HTML",
    "size_kb": 12359,
    "has_code": true,
@@ -67,7 +67,7 @@
   {
    "full_name": "Binarypomultiply/GTA-6-KytyPS5-GTA6-GTAVI",
    "url": "https://github.com/Binarypomultiply/GTA-6-KytyPS5-GTA6-GTAVI",
-   "stars": 928,
+   "stars": 929,
    "created_at": "2026-10-03T07:56:16Z",
    "pushed_at": "2026-12-28T13:52:17Z",
    "age_days": 86,
@@ -97,7 +97,7 @@
    "stars": 905,
    "created_at": "2026-06-10T17:54:47Z",
    "pushed_at": "2026-12-28T15:05:17Z",
-   "age_days": 200,
+   "age_days": 201,
    "language": null,
    "size_kb": 3,
    "has_code": false,
@@ -111,7 +111,7 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 644,
+   "stars": 645,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-28T02:09:28Z",
    "age_days": 55,
@@ -149,6 +149,27 @@
     }
    ],
    "similarity": 0.06
+  },
+  {
+   "full_name": "0x000NULL/vicehook",
+   "url": "https://github.com/0x000NULL/vicehook",
+   "stars": 247,
+   "created_at": "2026-11-30T21:45:36Z",
+   "pushed_at": "2026-12-28T17:12:51Z",
+   "age_days": 27,
+   "language": "C++",
+   "size_kb": 29217,
+   "has_code": true,
+   "commits": 1870,
+   "first_seen": "2026-12-28T17:55:02Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.047
   },
   {
    "full_name": "ranveersoni98/Xenora",
@@ -189,12 +210,33 @@
    "similarity": 0.041
   },
   {
+   "full_name": "APOTHEKKER/GrandTheftMenu",
+   "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
+   "stars": 154,
+   "created_at": "2026-12-10T15:43:36Z",
+   "pushed_at": "2026-12-28T17:49:36Z",
+   "age_days": 18,
+   "language": "JavaScript",
+   "size_kb": 73018,
+   "has_code": true,
+   "commits": 75,
+   "first_seen": "2026-12-28T17:55:02Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.051
+  },
+  {
    "full_name": "VertexLand/FlamingoLauncher",
    "url": "https://github.com/VertexLand/FlamingoLauncher",
    "stars": 143,
    "created_at": "2026-12-18T16:36:23Z",
    "pushed_at": "2026-12-20T23:40:51Z",
-   "age_days": 9,
+   "age_days": 10,
    "language": "C#",
    "size_kb": 32625,
    "has_code": true,
@@ -231,12 +273,29 @@
    "similarity": 0.067
   },
   {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-28T16:06:03Z",
+   "age_days": 97,
+   "language": "HTML",
+   "size_kb": 1514,
+   "has_code": true,
+   "commits": 388,
+   "first_seen": "2026-12-28T17:55:02Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.039
+  },
+  {
    "full_name": "HyperExtendedReality/strata",
    "url": "https://github.com/HyperExtendedReality/strata",
    "stars": 47,
    "created_at": "2026-11-26T17:36:59Z",
    "pushed_at": "2026-12-27T20:20:09Z",
-   "age_days": 31,
+   "age_days": 32,
    "language": "Rust",
    "size_kb": 14923,
    "has_code": true,
@@ -246,27 +305,6 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.049
-  },
-  {
-   "full_name": "michaelpopi1/GTA-VI-Rich-Presence",
-   "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
-   "stars": 35,
-   "created_at": "2026-12-14T01:41:00Z",
-   "pushed_at": "2026-12-28T09:53:03Z",
-   "age_days": 14,
-   "language": "Python",
-   "size_kb": 53683,
-   "has_code": true,
-   "commits": 112,
-   "first_seen": "2026-12-27T23:15:27Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.048
   },
   {
    "full_name": "sunsetcomp/LarpX",
@@ -290,30 +328,9 @@
    "similarity": 0.039
   },
   {
-   "full_name": "signup098ezxs/Palm",
-   "url": "https://github.com/signup098ezxs/Palm",
-   "stars": 27,
-   "created_at": "2026-12-16T13:05:20Z",
-   "pushed_at": "2026-12-28T10:16:06Z",
-   "age_days": 12,
-   "language": "Rust",
-   "size_kb": 8000,
-   "has_code": true,
-   "commits": 249,
-   "first_seen": "2026-12-28T12:24:05Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.073
-  },
-  {
    "full_name": "flashierpeak/VIModLoader",
    "url": "https://github.com/flashierpeak/VIModLoader",
-   "stars": 22,
+   "stars": 29,
    "created_at": "2026-12-28T12:46:13Z",
    "pushed_at": "2026-12-28T14:32:24Z",
    "age_days": 0,
@@ -440,12 +457,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-28T10:23:53Z",
+   "pushed_at": "2026-12-28T17:53:30Z",
    "age_days": 43,
    "language": "Rust",
    "size_kb": 74033,
    "has_code": true,
-   "commits": 3597,
+   "commits": 3623,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -453,35 +470,14 @@
    "similarity": 0.041
   },
   {
-   "full_name": "ReSo72/leonida-map",
-   "url": "https://github.com/ReSo72/leonida-map",
-   "stars": 13,
-   "created_at": "2026-12-27T10:20:55Z",
-   "pushed_at": "2026-12-28T15:58:40Z",
-   "age_days": 1,
-   "language": "JavaScript",
-   "size_kb": 50062,
-   "has_code": true,
-   "commits": 14,
-   "first_seen": "2026-12-28T16:18:20Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.062
-  },
-  {
    "full_name": "PyromancerFlange/gta-6-mod-menu",
    "url": "https://github.com/PyromancerFlange/gta-6-mod-menu",
-   "stars": 12,
+   "stars": 13,
    "created_at": "2026-12-27T09:50:01Z",
    "pushed_at": "2026-12-28T15:41:37Z",
    "age_days": 1,
    "language": null,
-   "size_kb": 1628,
+   "size_kb": 1619,
    "has_code": false,
    "commits": 1,
    "first_seen": "2026-12-27T23:15:27Z",
