@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T23:14:05Z",
+ "generated": "2026-12-27T23:58:43Z",
  "offline": false,
  "projects": [
   {
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 646,
+     "h": 647,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 482,
+     "h": 483,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 599,
+     "h": 600,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -685,7 +685,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 264,
+     "h": 265,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -794,7 +794,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 537,
+     "h": 538,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -987,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 679,
+     "h": 680,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1156,7 +1156,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 240,
+     "h": 241,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1313,7 +1313,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 770,
+     "h": 771,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1621,7 +1621,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 781,
+     "h": 782,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1801,7 +1801,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 710,
+     "h": 711,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -1977,7 +1977,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 701,
+     "h": 702,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2260,7 +2260,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 777,
+     "h": 778,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2431,7 +2431,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 566,
+     "h": 567,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3656,7 +3656,7 @@
    "embed": "87RJHdoTGGw",
    "source": "youtube",
    "source_label": "YouTube · Ash Pd",
-   "created": "2026-12-27T19:16:41Z",
+   "created": "2026-12-27T19:03:48Z",
    "credibility": "unverified"
   },
   {
@@ -3676,6 +3676,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "3fcc2d2b1773ac1d",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=CmvdZQVJ9Lo",
+   "thumb": "https://i.ytimg.com/vi/CmvdZQVJ9Lo/hqdefault.jpg",
+   "embed": "CmvdZQVJ9Lo",
+   "source": "youtube",
+   "source_label": "YouTube · BUGGY",
+   "created": "2026-12-27T12:03:48Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "41d8d0296314d561",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=JipGTHF094M",
@@ -3683,7 +3694,18 @@
    "embed": "JipGTHF094M",
    "source": "youtube",
    "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-26T23:16:41Z",
+   "created": "2026-12-27T00:03:48Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "b0d8cd7eead190e2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HNkGT_DBBew",
+   "thumb": "https://i.ytimg.com/vi/HNkGT_DBBew/hqdefault.jpg",
+   "embed": "HNkGT_DBBew",
+   "source": "youtube",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-27T00:03:44Z",
    "credibility": "unverified"
   },
   {
@@ -3749,17 +3771,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "c7d7eaa4c1e24f7e",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=WHHOJGxsXtQ",
-   "thumb": "https://i.ytimg.com/vi/WHHOJGxsXtQ/hqdefault.jpg",
-   "embed": "WHHOJGxsXtQ",
-   "source": "youtube",
-   "source_label": "YouTube · Leonida Files ",
-   "created": "2026-12-25T23:16:34Z",
    "credibility": "unverified"
   },
   {
@@ -3874,6 +3885,17 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "9a05796a1aefd874",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2xRGzA9i84c",
+   "thumb": "https://i.ytimg.com/vi/2xRGzA9i84c/hqdefault.jpg",
+   "embed": "2xRGzA9i84c",
+   "source": "youtube",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-25T00:03:42Z",
    "credibility": "unverified"
   },
   {
@@ -4168,6 +4190,17 @@
    "credibility": "unverified"
   },
   {
+   "id": "7e95ba167260703c",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
+   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
+   "embed": "uznFbTbdGtE",
+   "source": "youtube",
+   "source_label": "YouTube · Crumble Paste",
+   "created": "2026-12-22T00:03:50Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "2b6a658e9e04cee2",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4188,8 +4221,11 @@
  "weekly": [],
  "media": [
   "47ae3b9e43e690ba",
+  "3fcc2d2b1773ac1d",
   "41d8d0296314d561",
-  "c7d7eaa4c1e24f7e"
+  "b0d8cd7eead190e2",
+  "9a05796a1aefd874",
+  "7e95ba167260703c"
  ],
  "media_items": [
   {
@@ -4200,7 +4236,20 @@
    "embed": "87RJHdoTGGw",
    "source": "youtube",
    "source_label": "YouTube · Ash Pd",
-   "created": "2026-12-27T19:16:41Z",
+   "created": "2026-12-27T19:03:48Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "3fcc2d2b1773ac1d",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=CmvdZQVJ9Lo",
+   "thumb": "https://i.ytimg.com/vi/CmvdZQVJ9Lo/hqdefault.jpg",
+   "embed": "CmvdZQVJ9Lo",
+   "source": "youtube",
+   "source_label": "YouTube · BUGGY",
+   "created": "2026-12-27T12:03:48Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -4213,20 +4262,46 @@
    "embed": "JipGTHF094M",
    "source": "youtube",
    "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-26T23:16:41Z",
+   "created": "2026-12-27T00:03:48Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "c7d7eaa4c1e24f7e",
+   "id": "b0d8cd7eead190e2",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=WHHOJGxsXtQ",
-   "thumb": "https://i.ytimg.com/vi/WHHOJGxsXtQ/hqdefault.jpg",
-   "embed": "WHHOJGxsXtQ",
+   "url": "https://www.youtube.com/watch?v=HNkGT_DBBew",
+   "thumb": "https://i.ytimg.com/vi/HNkGT_DBBew/hqdefault.jpg",
+   "embed": "HNkGT_DBBew",
    "source": "youtube",
-   "source_label": "YouTube · Leonida Files ",
-   "created": "2026-12-25T23:16:34Z",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-27T00:03:44Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "9a05796a1aefd874",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2xRGzA9i84c",
+   "thumb": "https://i.ytimg.com/vi/2xRGzA9i84c/hqdefault.jpg",
+   "embed": "2xRGzA9i84c",
+   "source": "youtube",
+   "source_label": "YouTube · Tech Flantic",
+   "created": "2026-12-25T00:03:42Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "7e95ba167260703c",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uznFbTbdGtE",
+   "thumb": "https://i.ytimg.com/vi/uznFbTbdGtE/hqdefault.jpg",
+   "embed": "uznFbTbdGtE",
+   "source": "youtube",
+   "source_label": "YouTube · Crumble Paste",
+   "created": "2026-12-22T00:03:50Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5677,6 +5752,15 @@
   },
   {
    "code": "clone",
+   "repo": "codyrainy1/LarpCeption",
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
    "repo": "ihateturtles41sigma/larp-rdna1",
    "reasons": [
     {
@@ -5691,15 +5775,6 @@
     {
      "code": "binaries"
     },
-    {
-     "code": "password"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "darkxex/SwanStationUWP",
-   "reasons": [
     {
      "code": "password"
     }
@@ -5833,7 +5908,7 @@
   },
   {
    "code": "dropped",
-   "n": 65
+   "n": 66
   }
  ],
  "trackers": [
@@ -5932,7 +6007,7 @@
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 65,
+  "dropped_legal": 66,
   "dropped_spoiler": 4,
   "http_calls": 457
  },
