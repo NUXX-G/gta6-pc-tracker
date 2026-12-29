@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T21:30:39Z",
+ "generated": "2026-12-29T22:40:15Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3970,
+   "stars": 3973,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-29T21:30:03Z",
+   "pushed_at": "2026-12-29T21:32:49Z",
    "age_days": 34,
    "language": "C#",
-   "size_kb": 49099,
+   "size_kb": 49464,
    "has_code": true,
-   "commits": 1608,
+   "commits": 1609,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -27,12 +27,12 @@
    "url": "https://github.com/zortos293/XSEmu",
    "stars": 1696,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-29T21:11:10Z",
+   "pushed_at": "2026-12-29T22:38:29Z",
    "age_days": 36,
    "language": "Rust",
-   "size_kb": 43071,
+   "size_kb": 43868,
    "has_code": true,
-   "commits": 3928,
+   "commits": 3930,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -46,7 +46,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1411,
+   "stars": 1412,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-29T11:24:21Z",
    "age_days": 38,
@@ -67,7 +67,7 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 659,
+   "stars": 661,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-28T02:09:28Z",
    "age_days": 56,
@@ -84,23 +84,6 @@
     }
    ],
    "similarity": 0.06
-  },
-  {
-   "full_name": "emberlightningabide/GTA-VI-PC-PORT",
-   "url": "https://github.com/emberlightningabide/GTA-VI-PC-PORT",
-   "stars": 551,
-   "created_at": "2026-06-10T18:09:05Z",
-   "pushed_at": "2026-12-29T21:23:57Z",
-   "age_days": 202,
-   "language": "HTML",
-   "size_kb": 0,
-   "has_code": false,
-   "commits": 6,
-   "first_seen": "2026-12-29T21:32:12Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.043
   },
   {
    "full_name": "pixl27/ProjectReCity",
@@ -200,6 +183,30 @@
    "similarity": 0.039
   },
   {
+   "full_name": "PyromancerFlange/gta-6-mod-menu",
+   "url": "https://github.com/PyromancerFlange/gta-6-mod-menu",
+   "stars": 25,
+   "created_at": "2026-12-27T09:50:01Z",
+   "pushed_at": "2026-12-29T22:39:22Z",
+   "age_days": 2,
+   "language": null,
+   "size_kb": 5148,
+   "has_code": false,
+   "commits": 2,
+   "first_seen": "2026-12-29T22:41:22Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.064
+  },
+  {
    "full_name": "portwatch-6/portwatch",
    "url": "https://github.com/portwatch-6/portwatch",
    "stars": 24,
@@ -291,12 +298,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-29T21:30:47Z",
+   "pushed_at": "2026-12-29T22:30:55Z",
    "age_days": 44,
    "language": "Rust",
-   "size_kb": 76444,
+   "size_kb": 76765,
    "has_code": true,
-   "commits": 3742,
+   "commits": 3744,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -426,6 +433,27 @@
    "similarity": 0.081
   },
   {
+   "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
+   "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
+   "stars": 5,
+   "created_at": "2026-11-24T17:37:26Z",
+   "pushed_at": "2026-12-29T22:37:46Z",
+   "age_days": 35,
+   "language": "HTML",
+   "size_kb": 198,
+   "has_code": true,
+   "commits": 107,
+   "first_seen": "2026-12-29T22:41:22Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "hosting"
+    }
+   ],
+   "similarity": 0.034
+  },
+  {
    "full_name": "ProjectReCity/ProjectReCity",
    "url": "https://github.com/ProjectReCity/ProjectReCity",
    "stars": 5,
@@ -468,10 +496,10 @@
    "url": "https://github.com/1ilence/lasvegas-launcher",
    "stars": 5,
    "created_at": "2026-12-09T23:04:02Z",
-   "pushed_at": "2026-12-29T20:59:17Z",
+   "pushed_at": "2026-12-29T22:15:33Z",
    "age_days": 19,
    "language": "PowerShell",
-   "size_kb": 15585,
+   "size_kb": 15623,
    "has_code": true,
    "commits": 105,
    "first_seen": "2026-12-29T21:32:12Z",
@@ -486,27 +514,6 @@
     }
    ],
    "similarity": 0.053
-  },
-  {
-   "full_name": "lucasmulte/FAVELA",
-   "url": "https://github.com/lucasmulte/FAVELA",
-   "stars": 4,
-   "created_at": "2026-12-09T06:36:35Z",
-   "pushed_at": "2026-12-27T22:36:28Z",
-   "age_days": 20,
-   "language": "Rust",
-   "size_kb": 45590,
-   "has_code": true,
-   "commits": 65,
-   "first_seen": "2026-12-29T21:32:12Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.067
   }
  ],
  "forks_flagged": [
