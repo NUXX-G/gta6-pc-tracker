@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:55:52Z",
+ "generated": "2026-12-29T16:29:11Z",
  "offline": false,
  "projects": [
   {
@@ -22,7 +22,7 @@
     "exists": true,
     "http_status": 200,
     "full_name": "bonemeld/El1xr",
-    "stars": 43,
+    "stars": 44,
     "forks": 13,
     "open_issues": 216,
     "language": "Python",
@@ -135,7 +135,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 685,
+     "h": 688,
      "evidence": "https://github.com/kylepelham/El1xr/commits"
     },
     {
@@ -306,7 +306,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 521,
+     "h": 523,
      "evidence": "https://github.com/ToLIManl/VIctory-Hydra/commits"
     },
     {
@@ -453,7 +453,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 638,
+     "h": 641,
      "evidence": "https://github.com/n-romanovich/NVIctory/commits"
     }
    ],
@@ -576,7 +576,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 616,
+     "h": 619,
      "evidence": "https://github.com/Lkxex/LucVIa/commits"
     }
    ],
@@ -685,7 +685,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 303,
+     "h": 305,
      "evidence": "https://github.com/caiocpl/victory-low-end/commits"
     }
    ],
@@ -794,7 +794,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 576,
+     "h": 578,
      "evidence": "https://github.com/TeoAra/ArcLab/commits"
     }
    ],
@@ -987,7 +987,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 718,
+     "h": 721,
      "evidence": "https://github.com/rpatty-dev/PercyScarlett/commits"
     },
     {
@@ -1156,7 +1156,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 279,
+     "h": 281,
      "evidence": "https://github.com/fabionfsc/sixseven/commits"
     },
     {
@@ -1313,7 +1313,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 809,
+     "h": 811,
      "evidence": "https://github.com/IAmNotSiob/leonida-ce/commits"
     }
    ],
@@ -1441,7 +1441,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 852,
+     "h": 855,
      "evidence": "https://github.com/OnlyMoisties/GTA6-BootTest/commits"
     },
     {
@@ -1621,7 +1621,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 820,
+     "h": 822,
      "evidence": "https://github.com/OpenCommunityEdition/OpenScarlett/commits"
     }
    ],
@@ -1801,7 +1801,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 749,
+     "h": 751,
      "evidence": "https://github.com/mewiof/Holy-Interoperability/commits"
     }
    ],
@@ -1977,7 +1977,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 740,
+     "h": 742,
      "evidence": "https://github.com/luizwidmer/palmetto/commits"
     }
    ],
@@ -2103,7 +2103,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 805,
+     "h": 808,
      "evidence": "https://github.com/gookie-dev/g6shim/commits"
     }
    ],
@@ -2260,7 +2260,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 816,
+     "h": 819,
      "evidence": "https://github.com/omonkeyz/xbox-emulator/commits"
     },
     {
@@ -2431,7 +2431,7 @@
    "signals_bad": [
     {
      "code": "stale",
-     "h": 605,
+     "h": 607,
      "evidence": "https://github.com/sammwyy/xvalkyrie/commits"
     },
     {
@@ -3649,6 +3649,33 @@
  ],
  "items": [
   {
+   "id": "f215170ccca39ea7",
+   "source": "mastodon",
+   "source_label": "Mastodon",
+   "url": "https://mastodon.social/@dhanish/117870131340055852",
+   "created": "2026-12-29T14:44:30Z",
+   "kind": "image",
+   "project": null,
+   "score": 0,
+   "comments": 0,
+   "lang": null,
+   "by_owner": false,
+   "thumb": "https://files.mastodon.social/media_attachments/files/117/870/130/857/324/073/small/75b94c962d811ca6.jpg",
+   "embed": null,
+   "credibility": "unverified"
+  },
+  {
+   "id": "a6d49c1df3087e6d",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xV90pAiPT3E",
+   "thumb": "https://i.ytimg.com/vi/xV90pAiPT3E/hqdefault.jpg",
+   "embed": "xV90pAiPT3E",
+   "source": "youtube",
+   "source_label": "YouTube · Sezwit",
+   "created": "2026-12-29T14:32:11Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "4245dcf234c9b675",
    "source": "mastodon",
    "source_label": "Mastodon",
@@ -3714,6 +3741,39 @@
    "credibility": "unverified"
   },
   {
+   "id": "0baa4617d708cc6f",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xDrioFyP_GQ",
+   "thumb": "https://i.ytimg.com/vi/xDrioFyP_GQ/hqdefault.jpg",
+   "embed": "xDrioFyP_GQ",
+   "source": "youtube",
+   "source_label": "YouTube · Stargames Benchmark",
+   "created": "2026-12-28T17:32:13Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "c6a3336d3da61e7a",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=nOoEA7mvT8M",
+   "thumb": "https://i.ytimg.com/vi/nOoEA7mvT8M/hqdefault.jpg",
+   "embed": "nOoEA7mvT8M",
+   "source": "youtube",
+   "source_label": "YouTube · NikkoCity",
+   "created": "2026-12-28T16:32:04Z",
+   "credibility": "unverified"
+  },
+  {
+   "id": "58983c73f133be8c",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=x6IIDo2s0fo",
+   "thumb": "https://i.ytimg.com/vi/x6IIDo2s0fo/hqdefault.jpg",
+   "embed": "x6IIDo2s0fo",
+   "source": "youtube",
+   "source_label": "YouTube · Styx",
+   "created": "2026-12-28T16:31:58Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "ef111e02b48ff275",
    "source": "news",
    "source_label": "notebookcheck.net",
@@ -3729,44 +3789,6 @@
    "embed": null,
    "credibility": "community",
    "headline": "GTA 6 PC mods like Kerosene and Homestead now run on a jailbroken PS5 with VIModLoader"
-  },
-  {
-   "id": "58983c73f133be8c",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=x6IIDo2s0fo",
-   "thumb": "https://i.ytimg.com/vi/x6IIDo2s0fo/hqdefault.jpg",
-   "embed": "x6IIDo2s0fo",
-   "source": "youtube",
-   "source_label": "YouTube · Styx",
-   "created": "2026-12-28T13:58:39Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "6024fa2ff274bf30",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=cUyN1xBIY1c",
-   "thumb": "https://i.ytimg.com/vi/cUyN1xBIY1c/hqdefault.jpg",
-   "embed": "cUyN1xBIY1c",
-   "source": "youtube",
-   "source_label": "YouTube · Mr. GenX+",
-   "created": "2026-12-28T13:58:39Z",
-   "credibility": "unverified"
-  },
-  {
-   "id": "f828d01c3878ba1c",
-   "source": "mastodon",
-   "source_label": "Mastodon",
-   "url": "https://mastodon.social/@dhanish/117863710323930534",
-   "created": "2026-12-28T11:31:33Z",
-   "kind": "image",
-   "project": null,
-   "score": 0,
-   "comments": 0,
-   "lang": null,
-   "by_owner": false,
-   "thumb": "https://files.mastodon.social/media_attachments/files/117/863/709/837/962/016/small/3e4cb97408ea77ab.jpg",
-   "embed": null,
-   "credibility": "unverified"
   },
   {
    "id": "8fec8761f5a78f40",
@@ -3847,17 +3869,6 @@
    "by_owner": false,
    "thumb": null,
    "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "41d8d0296314d561",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=JipGTHF094M",
-   "thumb": "https://i.ytimg.com/vi/JipGTHF094M/hqdefault.jpg",
-   "embed": "JipGTHF094M",
-   "source": "youtube",
-   "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-26T13:58:39Z",
    "credibility": "unverified"
   },
   {
@@ -4169,6 +4180,17 @@
    "headline": "Take-Two DMCAs popular Vodka GTA 6 PC port and 2,441 GitHub repos in new takedown"
   },
   {
+   "id": "73d49d01f4f4afa4",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iCVfuLzwkOA",
+   "thumb": "https://i.ytimg.com/vi/iCVfuLzwkOA/hqdefault.jpg",
+   "embed": "iCVfuLzwkOA",
+   "source": "youtube",
+   "source_label": "YouTube · GameVolt9554",
+   "created": "2026-12-22T16:32:00Z",
+   "credibility": "unverified"
+  },
+  {
    "id": "fc3049f02eb8f1f4",
    "source": "bluesky",
    "source_label": "Bluesky",
@@ -4183,48 +4205,57 @@
    "thumb": null,
    "embed": null,
    "credibility": "unverified"
-  },
-  {
-   "id": "544c45980013b584",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/supremotech.bsky.social/post/3n5bbmvnbtc2w",
-   "created": "2026-12-22T14:36:18Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 0,
-   "comments": 16,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
-  },
-  {
-   "id": "e7a16b7b2f5d35fc",
-   "source": "bluesky",
-   "source_label": "Bluesky",
-   "url": "https://bsky.app/profile/galaxykate.bsky.social/post/3n5baocc5c22b",
-   "created": "2026-12-22T14:19:11Z",
-   "kind": "discussion",
-   "project": null,
-   "score": 84,
-   "comments": 4,
-   "lang": null,
-   "by_owner": false,
-   "thumb": null,
-   "embed": null,
-   "credibility": "unverified"
   }
  ],
  "events": [],
  "weekly": [],
  "media": [
+  "a6d49c1df3087e6d",
+  "0baa4617d708cc6f",
+  "c6a3336d3da61e7a",
   "58983c73f133be8c",
-  "6024fa2ff274bf30",
-  "41d8d0296314d561"
+  "73d49d01f4f4afa4"
  ],
  "media_items": [
+  {
+   "id": "a6d49c1df3087e6d",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xV90pAiPT3E",
+   "thumb": "https://i.ytimg.com/vi/xV90pAiPT3E/hqdefault.jpg",
+   "embed": "xV90pAiPT3E",
+   "source": "youtube",
+   "source_label": "YouTube · Sezwit",
+   "created": "2026-12-29T14:32:11Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "0baa4617d708cc6f",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xDrioFyP_GQ",
+   "thumb": "https://i.ytimg.com/vi/xDrioFyP_GQ/hqdefault.jpg",
+   "embed": "xDrioFyP_GQ",
+   "source": "youtube",
+   "source_label": "YouTube · Stargames Benchmark",
+   "created": "2026-12-28T17:32:13Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
+  {
+   "id": "c6a3336d3da61e7a",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=nOoEA7mvT8M",
+   "thumb": "https://i.ytimg.com/vi/nOoEA7mvT8M/hqdefault.jpg",
+   "embed": "nOoEA7mvT8M",
+   "source": "youtube",
+   "source_label": "YouTube · NikkoCity",
+   "created": "2026-12-28T16:32:04Z",
+   "credibility": "unverified",
+   "origin": "video",
+   "project": null
+  },
   {
    "id": "58983c73f133be8c",
    "kind": "video",
@@ -4233,33 +4264,20 @@
    "embed": "x6IIDo2s0fo",
    "source": "youtube",
    "source_label": "YouTube · Styx",
-   "created": "2026-12-28T13:58:39Z",
+   "created": "2026-12-28T16:31:58Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
   },
   {
-   "id": "6024fa2ff274bf30",
+   "id": "73d49d01f4f4afa4",
    "kind": "video",
-   "url": "https://www.youtube.com/watch?v=cUyN1xBIY1c",
-   "thumb": "https://i.ytimg.com/vi/cUyN1xBIY1c/hqdefault.jpg",
-   "embed": "cUyN1xBIY1c",
+   "url": "https://www.youtube.com/watch?v=iCVfuLzwkOA",
+   "thumb": "https://i.ytimg.com/vi/iCVfuLzwkOA/hqdefault.jpg",
+   "embed": "iCVfuLzwkOA",
    "source": "youtube",
-   "source_label": "YouTube · Mr. GenX+",
-   "created": "2026-12-28T13:58:39Z",
-   "credibility": "unverified",
-   "origin": "video",
-   "project": null
-  },
-  {
-   "id": "41d8d0296314d561",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=JipGTHF094M",
-   "thumb": "https://i.ytimg.com/vi/JipGTHF094M/hqdefault.jpg",
-   "embed": "JipGTHF094M",
-   "source": "youtube",
-   "source_label": "YouTube · Karan Benchmarks",
-   "created": "2026-12-26T13:58:39Z",
+   "source_label": "YouTube · GameVolt9554",
+   "created": "2026-12-22T16:32:00Z",
    "credibility": "unverified",
    "origin": "video",
    "project": null
@@ -5624,7 +5642,7 @@
   },
   {
    "code": "clone",
-   "repo": "signup098ezxs/Palm",
+   "repo": "portwatch-6/portwatch",
    "reasons": [
     {
      "code": "binaries"
@@ -5633,7 +5651,7 @@
   },
   {
    "code": "clone",
-   "repo": "portwatch-6/portwatch",
+   "repo": "CrumbleCode/aVIary",
    "reasons": [
     {
      "code": "binaries"
@@ -5655,15 +5673,6 @@
   {
    "code": "clone",
    "repo": "Dathinel/victory-4gb",
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ]
-  },
-  {
-   "code": "clone",
-   "repo": "jazzbuzz/astraxo-modkit",
    "reasons": [
     {
      "code": "binaries"
@@ -5709,6 +5718,21 @@
    "reasons": [
     {
      "code": "binaries"
+    }
+   ]
+  },
+  {
+   "code": "clone",
+   "repo": "Miniooattract/GTA-6-KytyPS5-GTA6-GTAVI",
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
     }
    ]
   },
@@ -5867,7 +5891,7 @@
   },
   {
    "code": "dropped",
-   "n": 57
+   "n": 58
   }
  ],
  "trackers": [
@@ -5898,7 +5922,7 @@
    "name": "PortWatch VI",
    "url": "https://portwatch-vi.xyz/",
    "ok": true,
-   "updated": "2026-12-29T12:17:06.456Z",
+   "updated": "2026-12-29T15:17:30.111Z",
    "phases": {
     "victory": 4,
     "xcl": 4,
@@ -5962,11 +5986,11 @@
     "date": "2026-12-01"
    }
   },
-  "scanned": 378
+  "scanned": 380
  },
  "max_reached": 6,
  "stats": {
-  "dropped_legal": 57,
+  "dropped_legal": 58,
   "dropped_spoiler": 5,
   "http_calls": 457
  },

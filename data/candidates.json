@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T13:55:52Z",
+ "generated": "2026-12-29T16:29:11Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3961,
+   "stars": 3963,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-29T08:48:10Z",
+   "pushed_at": "2026-12-29T16:26:40Z",
    "age_days": 34,
    "language": "C#",
-   "size_kb": 49254,
+   "size_kb": 49026,
    "has_code": true,
-   "commits": 1575,
+   "commits": 1590,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -46,7 +46,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1405,
+   "stars": 1408,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-29T11:24:21Z",
    "age_days": 37,
@@ -67,7 +67,7 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 655,
+   "stars": 657,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-28T02:09:28Z",
    "age_days": 56,
@@ -128,12 +128,12 @@
    "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
    "stars": 157,
    "created_at": "2026-12-10T15:43:36Z",
-   "pushed_at": "2026-12-29T13:37:41Z",
-   "age_days": 18,
+   "pushed_at": "2026-12-29T15:14:22Z",
+   "age_days": 19,
    "language": "JavaScript",
-   "size_kb": 74303,
+   "size_kb": 89247,
    "has_code": true,
-   "commits": 89,
+   "commits": 92,
    "first_seen": "2026-12-29T04:56:28Z",
    "flagged": true,
    "inspected": true,
@@ -204,27 +204,6 @@
    "similarity": 0.039
   },
   {
-   "full_name": "signup098ezxs/Palm",
-   "url": "https://github.com/signup098ezxs/Palm",
-   "stars": 29,
-   "created_at": "2026-12-16T13:05:20Z",
-   "pushed_at": "2026-12-29T09:54:03Z",
-   "age_days": 13,
-   "language": "Rust",
-   "size_kb": 10367,
-   "has_code": true,
-   "commits": 260,
-   "first_seen": "2026-12-29T00:58:46Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.073
-  },
-  {
    "full_name": "portwatch-6/portwatch",
    "url": "https://github.com/portwatch-6/portwatch",
    "stars": 24,
@@ -244,6 +223,27 @@
     }
    ],
    "similarity": 0.067
+  },
+  {
+   "full_name": "CrumbleCode/aVIary",
+   "url": "https://github.com/CrumbleCode/aVIary",
+   "stars": 22,
+   "created_at": "2026-12-12T10:20:23Z",
+   "pushed_at": "2026-12-29T14:31:18Z",
+   "age_days": 17,
+   "language": "Rust",
+   "size_kb": 7027,
+   "has_code": true,
+   "commits": 106,
+   "first_seen": "2026-12-29T16:30:49Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.04
   },
   {
    "full_name": "nirally/Vitox",
@@ -275,7 +275,7 @@
    "stars": 19,
    "created_at": "2026-11-26T15:15:24Z",
    "pushed_at": "2026-12-20T22:33:07Z",
-   "age_days": 32,
+   "age_days": 33,
    "language": "Rust",
    "size_kb": 48455,
    "has_code": true,
@@ -291,35 +291,14 @@
    "similarity": 0.027
   },
   {
-   "full_name": "jazzbuzz/astraxo-modkit",
-   "url": "https://github.com/jazzbuzz/astraxo-modkit",
-   "stars": 18,
-   "created_at": "2026-12-26T10:10:41Z",
-   "pushed_at": "2026-12-29T09:52:18Z",
-   "age_days": 3,
-   "language": "Python",
-   "size_kb": 11789,
-   "has_code": true,
-   "commits": 43,
-   "first_seen": "2026-12-29T09:42:51Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.069
-  },
-  {
    "full_name": "lennix1337/butucas-build",
    "url": "https://github.com/lennix1337/butucas-build",
    "stars": 18,
    "created_at": "2026-12-01T19:47:38Z",
-   "pushed_at": "2026-12-26T18:09:49Z",
+   "pushed_at": "2026-12-29T14:52:39Z",
    "age_days": 27,
    "language": "Rust",
-   "size_kb": 11159,
+   "size_kb": 11160,
    "has_code": true,
    "commits": 49,
    "first_seen": "2026-12-17T02:14:39Z",
@@ -337,12 +316,12 @@
    "url": "https://github.com/PyromancerFlange/gta-6-mod-menu",
    "stars": 17,
    "created_at": "2026-12-27T09:50:01Z",
-   "pushed_at": "2026-12-29T10:01:33Z",
+   "pushed_at": "2026-12-29T15:11:03Z",
    "age_days": 2,
    "language": null,
-   "size_kb": 5152,
+   "size_kb": 5148,
    "has_code": false,
-   "commits": 3,
+   "commits": 2,
    "first_seen": "2026-12-29T13:57:27Z",
    "flagged": true,
    "inspected": true,
@@ -361,12 +340,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-29T13:51:02Z",
+   "pushed_at": "2026-12-29T15:46:21Z",
    "age_days": 44,
    "language": "Rust",
-   "size_kb": 75439,
+   "size_kb": 76905,
    "has_code": true,
-   "commits": 3697,
+   "commits": 3707,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -422,7 +401,7 @@
    "pushed_at": "2026-12-29T13:36:08Z",
    "age_days": 34,
    "language": "HLSL",
-   "size_kb": 48904,
+   "size_kb": 48974,
    "has_code": true,
    "commits": 1180,
    "first_seen": "2026-12-28T22:58:15Z",
@@ -434,6 +413,33 @@
     }
    ],
    "similarity": 0.065
+  },
+  {
+   "full_name": "Miniooattract/GTA-6-KytyPS5-GTA6-GTAVI",
+   "url": "https://github.com/Miniooattract/GTA-6-KytyPS5-GTA6-GTAVI",
+   "stars": 10,
+   "created_at": "2026-10-16T12:25:52Z",
+   "pushed_at": "2026-12-29T16:29:41Z",
+   "age_days": 74,
+   "language": null,
+   "size_kb": 107,
+   "has_code": false,
+   "commits": 36,
+   "first_seen": "2026-12-29T16:30:49Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.066
   },
   {
    "full_name": "darkxex/SwanStationUWP",
