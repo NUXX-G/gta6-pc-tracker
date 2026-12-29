@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T22:40:15Z",
+ "generated": "2026-12-29T23:43:35Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3973,
+   "stars": 3975,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-29T21:32:49Z",
+   "pushed_at": "2026-12-29T23:43:45Z",
    "age_days": 34,
    "language": "C#",
    "size_kb": 49464,
    "has_code": true,
-   "commits": 1609,
+   "commits": 1610,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -27,12 +27,12 @@
    "url": "https://github.com/zortos293/XSEmu",
    "stars": 1696,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-29T22:38:29Z",
+   "pushed_at": "2026-12-29T23:39:53Z",
    "age_days": 36,
    "language": "Rust",
-   "size_kb": 43868,
+   "size_kb": 43877,
    "has_code": true,
-   "commits": 3930,
+   "commits": 3931,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -46,7 +46,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1412,
+   "stars": 1413,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-29T11:24:21Z",
    "age_days": 38,
@@ -67,7 +67,7 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 661,
+   "stars": 663,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-28T02:09:28Z",
    "age_days": 56,
@@ -145,16 +145,37 @@
    "similarity": 0.047
   },
   {
+   "full_name": "emretascii/gta6-tr-yama",
+   "url": "https://github.com/emretascii/gta6-tr-yama",
+   "stars": 92,
+   "created_at": "2026-11-28T11:23:06Z",
+   "pushed_at": "2026-12-29T23:38:42Z",
+   "age_days": 31,
+   "language": "Rust",
+   "size_kb": 15228,
+   "has_code": true,
+   "commits": 21,
+   "first_seen": "2026-12-29T23:44:53Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.067
+  },
+  {
    "full_name": "HyperExtendedReality/strata",
    "url": "https://github.com/HyperExtendedReality/strata",
    "stars": 46,
    "created_at": "2026-11-26T17:36:59Z",
-   "pushed_at": "2026-12-27T20:20:09Z",
+   "pushed_at": "2026-12-29T22:59:54Z",
    "age_days": 33,
    "language": "Rust",
    "size_kb": 14923,
    "has_code": true,
-   "commits": 61,
+   "commits": 62,
    "first_seen": "2026-12-06T01:14:23Z",
    "flagged": false,
    "inspected": true,
@@ -181,30 +202,6 @@
     }
    ],
    "similarity": 0.039
-  },
-  {
-   "full_name": "PyromancerFlange/gta-6-mod-menu",
-   "url": "https://github.com/PyromancerFlange/gta-6-mod-menu",
-   "stars": 25,
-   "created_at": "2026-12-27T09:50:01Z",
-   "pushed_at": "2026-12-29T22:39:22Z",
-   "age_days": 2,
-   "language": null,
-   "size_kb": 5148,
-   "has_code": false,
-   "commits": 2,
-   "first_seen": "2026-12-29T22:41:22Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.064
   },
   {
    "full_name": "portwatch-6/portwatch",
@@ -250,6 +247,27 @@
     }
    ],
    "similarity": 0.032
+  },
+  {
+   "full_name": "jazzbuzz/astraxo-modkit",
+   "url": "https://github.com/jazzbuzz/astraxo-modkit",
+   "stars": 19,
+   "created_at": "2026-12-26T10:10:41Z",
+   "pushed_at": "2026-12-29T23:27:21Z",
+   "age_days": 3,
+   "language": "Python",
+   "size_kb": 11789,
+   "has_code": true,
+   "commits": 46,
+   "first_seen": "2026-12-29T23:44:53Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.069
   },
   {
    "full_name": "Dathinel/victory-4gb",
@@ -298,12 +316,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-29T22:30:55Z",
+   "pushed_at": "2026-12-29T23:36:32Z",
    "age_days": 44,
    "language": "Rust",
-   "size_kb": 76765,
+   "size_kb": 76713,
    "has_code": true,
-   "commits": 3744,
+   "commits": 3748,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -391,6 +409,27 @@
    "similarity": 0.074
   },
   {
+   "full_name": "epsilon-a/LMB-Smoove",
+   "url": "https://github.com/epsilon-a/LMB-Smoove",
+   "stars": 7,
+   "created_at": "2026-12-28T13:15:51Z",
+   "pushed_at": "2026-12-29T17:11:45Z",
+   "age_days": 1,
+   "language": "HLSL",
+   "size_kb": 18214,
+   "has_code": true,
+   "commits": 5,
+   "first_seen": "2026-12-29T18:08:00Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.081
+  },
+  {
    "full_name": "Wallsy19/scorpion-emu",
    "url": "https://github.com/Wallsy19/scorpion-emu",
    "stars": 6,
@@ -410,48 +449,6 @@
     }
    ],
    "similarity": 0.048
-  },
-  {
-   "full_name": "epsilon-a/LMB-Smoove",
-   "url": "https://github.com/epsilon-a/LMB-Smoove",
-   "stars": 6,
-   "created_at": "2026-12-28T13:15:51Z",
-   "pushed_at": "2026-12-29T17:11:45Z",
-   "age_days": 1,
-   "language": "HLSL",
-   "size_kb": 18214,
-   "has_code": true,
-   "commits": 5,
-   "first_seen": "2026-12-29T18:08:00Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.081
-  },
-  {
-   "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "stars": 5,
-   "created_at": "2026-11-24T17:37:26Z",
-   "pushed_at": "2026-12-29T22:37:46Z",
-   "age_days": 35,
-   "language": "HTML",
-   "size_kb": 198,
-   "has_code": true,
-   "commits": 107,
-   "first_seen": "2026-12-29T22:41:22Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "hosting"
-    }
-   ],
-   "similarity": 0.034
   },
   {
    "full_name": "ProjectReCity/ProjectReCity",
@@ -496,10 +493,10 @@
    "url": "https://github.com/1ilence/lasvegas-launcher",
    "stars": 5,
    "created_at": "2026-12-09T23:04:02Z",
-   "pushed_at": "2026-12-29T22:15:33Z",
-   "age_days": 19,
+   "pushed_at": "2026-12-29T23:26:23Z",
+   "age_days": 20,
    "language": "PowerShell",
-   "size_kb": 15623,
+   "size_kb": 15633,
    "has_code": true,
    "commits": 105,
    "first_seen": "2026-12-29T21:32:12Z",
