@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T01:58:00Z",
+ "generated": "2026-12-29T04:55:15Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3948,
+   "stars": 3952,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-29T01:23:56Z",
+   "pushed_at": "2026-12-29T02:27:39Z",
    "age_days": 33,
    "language": "C#",
-   "size_kb": 49037,
+   "size_kb": 49185,
    "has_code": true,
-   "commits": 1569,
+   "commits": 1571,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -27,12 +27,12 @@
    "url": "https://github.com/zortos293/XSEmu",
    "stars": 1696,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-28T11:30:06Z",
+   "pushed_at": "2026-12-29T04:38:37Z",
    "age_days": 35,
    "language": "Rust",
    "size_kb": 41968,
    "has_code": true,
-   "commits": 3925,
+   "commits": 3926,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -46,7 +46,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1399,
+   "stars": 1401,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-26T23:57:41Z",
    "age_days": 37,
@@ -67,7 +67,7 @@
   {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 648,
+   "stars": 650,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-28T02:09:28Z",
    "age_days": 56,
@@ -88,10 +88,10 @@
   {
    "full_name": "pixl27/ProjectReCity",
    "url": "https://github.com/pixl27/ProjectReCity",
-   "stars": 331,
+   "stars": 332,
    "created_at": "2026-11-22T04:40:06Z",
    "pushed_at": "2026-12-27T17:22:46Z",
-   "age_days": 36,
+   "age_days": 37,
    "language": "Python",
    "size_kb": 15907,
    "has_code": true,
@@ -109,9 +109,9 @@
   {
    "full_name": "0x000NULL/vicehook",
    "url": "https://github.com/0x000NULL/vicehook",
-   "stars": 249,
+   "stars": 251,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-29T00:28:06Z",
+   "pushed_at": "2026-12-29T04:08:35Z",
    "age_days": 28,
    "language": "C++",
    "size_kb": 32736,
@@ -133,7 +133,7 @@
    "stars": 204,
    "created_at": "2026-11-22T03:52:19Z",
    "pushed_at": "2026-12-27T09:10:49Z",
-   "age_days": 36,
+   "age_days": 37,
    "language": "Rust",
    "size_kb": 64893,
    "has_code": true,
@@ -149,12 +149,12 @@
    "url": "https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
    "created_at": "2026-11-26T23:25:19Z",
-   "pushed_at": "2026-12-28T18:46:46Z",
+   "pushed_at": "2026-12-29T02:15:15Z",
    "age_days": 32,
    "language": "HTML",
-   "size_kb": 1110,
+   "size_kb": 1112,
    "has_code": true,
-   "commits": 105,
+   "commits": 106,
    "first_seen": "2026-11-28T03:01:04Z",
    "flagged": true,
    "inspected": true,
@@ -164,6 +164,27 @@
     }
    ],
    "similarity": 0.041
+  },
+  {
+   "full_name": "APOTHEKKER/GrandTheftMenu",
+   "url": "https://github.com/APOTHEKKER/GrandTheftMenu",
+   "stars": 158,
+   "created_at": "2026-12-10T15:43:36Z",
+   "pushed_at": "2026-12-29T04:47:05Z",
+   "age_days": 18,
+   "language": "JavaScript",
+   "size_kb": 72733,
+   "has_code": true,
+   "commits": 83,
+   "first_seen": "2026-12-29T04:56:28Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.051
   },
   {
    "full_name": "VertexLand/FlamingoLauncher",
@@ -187,9 +208,30 @@
    "similarity": 0.047
   },
   {
+   "full_name": "emretascii/gta6-tr-yama",
+   "url": "https://github.com/emretascii/gta6-tr-yama",
+   "stars": 92,
+   "created_at": "2026-11-28T11:23:06Z",
+   "pushed_at": "2026-12-29T02:24:21Z",
+   "age_days": 30,
+   "language": "Rust",
+   "size_kb": 14300,
+   "has_code": true,
+   "commits": 19,
+   "first_seen": "2026-12-29T04:56:28Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.067
+  },
+  {
    "full_name": "portwatch-6/portwatch",
    "url": "https://github.com/portwatch-6/portwatch",
-   "stars": 118,
+   "stars": 69,
    "created_at": "2026-12-20T09:51:08Z",
    "pushed_at": "2026-12-20T10:19:41Z",
    "age_days": 8,
@@ -206,23 +248,6 @@
     }
    ],
    "similarity": 0.067
-  },
-  {
-   "full_name": "heeeet111/gta2-seuko-vice-edition",
-   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
-   "stars": 57,
-   "created_at": "2026-09-21T21:27:16Z",
-   "pushed_at": "2026-12-29T00:54:28Z",
-   "age_days": 98,
-   "language": "HTML",
-   "size_kb": 1552,
-   "has_code": true,
-   "commits": 390,
-   "first_seen": "2026-12-29T01:59:13Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.039
   },
   {
    "full_name": "HyperExtendedReality/strata",
@@ -246,12 +271,12 @@
    "url": "https://github.com/michaelpopi1/GTA-VI-Rich-Presence",
    "stars": 37,
    "created_at": "2026-12-14T01:41:00Z",
-   "pushed_at": "2026-12-29T01:56:13Z",
+   "pushed_at": "2026-12-29T04:47:14Z",
    "age_days": 15,
    "language": "Python",
-   "size_kb": 58184,
+   "size_kb": 54793,
    "has_code": true,
-   "commits": 137,
+   "commits": 138,
    "first_seen": "2026-12-28T22:58:15Z",
    "flagged": true,
    "inspected": true,
@@ -286,14 +311,14 @@
   {
    "full_name": "signup098ezxs/Palm",
    "url": "https://github.com/signup098ezxs/Palm",
-   "stars": 27,
+   "stars": 28,
    "created_at": "2026-12-16T13:05:20Z",
-   "pushed_at": "2026-12-29T00:36:10Z",
+   "pushed_at": "2026-12-29T03:49:27Z",
    "age_days": 12,
    "language": "Rust",
-   "size_kb": 8385,
+   "size_kb": 9490,
    "has_code": true,
-   "commits": 251,
+   "commits": 255,
    "first_seen": "2026-12-29T00:58:46Z",
    "flagged": true,
    "inspected": true,
@@ -350,6 +375,30 @@
    "similarity": 0.027
   },
   {
+   "full_name": "PyromancerFlange/gta-6-mod-menu",
+   "url": "https://github.com/PyromancerFlange/gta-6-mod-menu",
+   "stars": 18,
+   "created_at": "2026-12-27T09:50:01Z",
+   "pushed_at": "2026-12-29T01:45:20Z",
+   "age_days": 1,
+   "language": null,
+   "size_kb": 5093,
+   "has_code": false,
+   "commits": 2,
+   "first_seen": "2026-12-27T23:15:27Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.055
+  },
+  {
    "full_name": "lennix1337/butucas-build",
    "url": "https://github.com/lennix1337/butucas-build",
    "stars": 18,
@@ -388,59 +437,14 @@
    "similarity": 0.062
   },
   {
-   "full_name": "Fritix8477/leonida-dispatch",
-   "url": "https://github.com/Fritix8477/leonida-dispatch",
-   "stars": 15,
-   "created_at": "2026-12-16T19:34:02Z",
-   "pushed_at": "2026-12-28T22:26:26Z",
-   "age_days": 12,
-   "language": "Luau",
-   "size_kb": 53265,
-   "has_code": true,
-   "commits": 104,
-   "first_seen": "2026-12-28T22:58:15Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.033
-  },
-  {
-   "full_name": "PyromancerFlange/gta-6-mod-menu",
-   "url": "https://github.com/PyromancerFlange/gta-6-mod-menu",
-   "stars": 12,
-   "created_at": "2026-12-27T09:50:01Z",
-   "pushed_at": "2026-12-29T01:45:20Z",
-   "age_days": 1,
-   "language": null,
-   "size_kb": 5095,
-   "has_code": false,
-   "commits": 2,
-   "first_seen": "2026-12-27T23:15:27Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.055
-  },
-  {
    "full_name": "NitricAcidDev/Omega-VI",
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 12,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-28T22:45:36Z",
+   "pushed_at": "2026-12-29T03:12:21Z",
    "age_days": 34,
    "language": "HLSL",
-   "size_kb": 48613,
+   "size_kb": 48904,
    "has_code": true,
    "commits": 1178,
    "first_seen": "2026-12-28T22:58:15Z",
@@ -452,6 +456,33 @@
     }
    ],
    "similarity": 0.065
+  },
+  {
+   "full_name": "cipriansimion2584-cmyk/gta6-ro",
+   "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
+   "stars": 11,
+   "created_at": "2026-12-15T20:28:23Z",
+   "pushed_at": "2026-12-29T02:19:17Z",
+   "age_days": 13,
+   "language": null,
+   "size_kb": 4,
+   "has_code": false,
+   "commits": 1,
+   "first_seen": "2026-12-29T04:56:28Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.025
   },
   {
    "full_name": "psyrax/child-of-eden-recomp",
@@ -478,7 +509,7 @@
    "pushed_at": "2026-12-29T01:43:22Z",
    "age_days": 14,
    "language": "Rust",
-   "size_kb": 87404,
+   "size_kb": 87420,
    "has_code": true,
    "commits": 25,
    "first_seen": "2026-12-29T01:59:13Z",
@@ -490,27 +521,6 @@
     }
    ],
    "similarity": 0.086
-  },
-  {
-   "full_name": "darkxex/SwanStationUWP",
-   "url": "https://github.com/darkxex/SwanStationUWP",
-   "stars": 8,
-   "created_at": "2026-10-29T01:46:45Z",
-   "pushed_at": "2026-12-23T03:47:14Z",
-   "age_days": 61,
-   "language": "C",
-   "size_kb": 74841,
-   "has_code": true,
-   "commits": 389,
-   "first_seen": "2026-12-29T00:58:46Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.05
   }
  ],
  "forks_flagged": [
