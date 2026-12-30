@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T23:43:35Z",
+ "generated": "2026-12-30T02:11:33Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3975,
+   "stars": 3978,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-29T23:43:45Z",
+   "pushed_at": "2026-12-30T01:39:00Z",
    "age_days": 34,
    "language": "C#",
-   "size_kb": 49464,
+   "size_kb": 49686,
    "has_code": true,
-   "commits": 1610,
+   "commits": 1614,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -25,14 +25,14 @@
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1696,
+   "stars": 1695,
    "created_at": "2026-11-23T12:57:17Z",
-   "pushed_at": "2026-12-29T23:39:53Z",
+   "pushed_at": "2026-12-30T02:02:47Z",
    "age_days": 36,
    "language": "Rust",
-   "size_kb": 43877,
+   "size_kb": 42815,
    "has_code": true,
-   "commits": 3931,
+   "commits": 3935,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -70,7 +70,7 @@
    "stars": 663,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2026-12-28T02:09:28Z",
-   "age_days": 56,
+   "age_days": 57,
    "language": "C",
    "size_kb": 17796,
    "has_code": true,
@@ -84,6 +84,30 @@
     }
    ],
    "similarity": 0.06
+  },
+  {
+   "full_name": "LuckyHead11/ViceLauncher",
+   "url": "https://github.com/LuckyHead11/ViceLauncher",
+   "stars": 658,
+   "created_at": "2026-11-28T17:12:27Z",
+   "pushed_at": "2026-12-30T01:50:31Z",
+   "age_days": 31,
+   "language": "Rust",
+   "size_kb": 50520,
+   "has_code": true,
+   "commits": 482,
+   "first_seen": "2026-12-30T02:13:16Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.083
   },
   {
    "full_name": "pixl27/ProjectReCity",
@@ -145,37 +169,16 @@
    "similarity": 0.047
   },
   {
-   "full_name": "emretascii/gta6-tr-yama",
-   "url": "https://github.com/emretascii/gta6-tr-yama",
-   "stars": 92,
-   "created_at": "2026-11-28T11:23:06Z",
-   "pushed_at": "2026-12-29T23:38:42Z",
-   "age_days": 31,
-   "language": "Rust",
-   "size_kb": 15228,
-   "has_code": true,
-   "commits": 21,
-   "first_seen": "2026-12-29T23:44:53Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.067
-  },
-  {
    "full_name": "HyperExtendedReality/strata",
    "url": "https://github.com/HyperExtendedReality/strata",
    "stars": 46,
    "created_at": "2026-11-26T17:36:59Z",
-   "pushed_at": "2026-12-29T22:59:54Z",
+   "pushed_at": "2026-12-29T23:59:23Z",
    "age_days": 33,
    "language": "Rust",
-   "size_kb": 14923,
+   "size_kb": 17095,
    "has_code": true,
-   "commits": 62,
+   "commits": 63,
    "first_seen": "2026-12-06T01:14:23Z",
    "flagged": false,
    "inspected": true,
@@ -249,27 +252,6 @@
    "similarity": 0.032
   },
   {
-   "full_name": "jazzbuzz/astraxo-modkit",
-   "url": "https://github.com/jazzbuzz/astraxo-modkit",
-   "stars": 19,
-   "created_at": "2026-12-26T10:10:41Z",
-   "pushed_at": "2026-12-29T23:27:21Z",
-   "age_days": 3,
-   "language": "Python",
-   "size_kb": 11789,
-   "has_code": true,
-   "commits": 46,
-   "first_seen": "2026-12-29T23:44:53Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.069
-  },
-  {
    "full_name": "Dathinel/victory-4gb",
    "url": "https://github.com/Dathinel/victory-4gb",
    "stars": 19,
@@ -316,12 +298,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-29T23:36:32Z",
+   "pushed_at": "2026-12-30T01:30:02Z",
    "age_days": 44,
    "language": "Rust",
-   "size_kb": 76713,
+   "size_kb": 77192,
    "has_code": true,
-   "commits": 3748,
+   "commits": 3751,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -372,7 +354,7 @@
    "stars": 9,
    "created_at": "2026-10-29T01:46:45Z",
    "pushed_at": "2026-12-23T03:47:14Z",
-   "age_days": 61,
+   "age_days": 62,
    "language": "C",
    "size_kb": 74841,
    "has_code": true,
@@ -434,7 +416,7 @@
    "url": "https://github.com/Wallsy19/scorpion-emu",
    "stars": 6,
    "created_at": "2026-11-29T04:07:29Z",
-   "pushed_at": "2026-12-28T18:32:53Z",
+   "pushed_at": "2026-12-30T02:04:39Z",
    "age_days": 30,
    "language": "Rust",
    "size_kb": 24951,
@@ -493,10 +475,10 @@
    "url": "https://github.com/1ilence/lasvegas-launcher",
    "stars": 5,
    "created_at": "2026-12-09T23:04:02Z",
-   "pushed_at": "2026-12-29T23:26:23Z",
+   "pushed_at": "2026-12-30T02:01:59Z",
    "age_days": 20,
    "language": "PowerShell",
-   "size_kb": 15633,
+   "size_kb": 15677,
    "has_code": true,
    "commits": 105,
    "first_seen": "2026-12-29T21:32:12Z",
@@ -511,6 +493,27 @@
     }
    ],
    "similarity": 0.053
+  },
+  {
+   "full_name": "lucasmulte/FAVELA",
+   "url": "https://github.com/lucasmulte/FAVELA",
+   "stars": 4,
+   "created_at": "2026-12-09T06:36:35Z",
+   "pushed_at": "2026-12-27T22:36:28Z",
+   "age_days": 20,
+   "language": "Rust",
+   "size_kb": 45590,
+   "has_code": true,
+   "commits": 65,
+   "first_seen": "2026-12-30T02:13:16Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.067
   }
  ],
  "forks_flagged": [
