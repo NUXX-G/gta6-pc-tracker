@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-30T19:24:26Z",
+ "generated": "2026-12-30T21:27:14Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 4003,
+   "stars": 4007,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-30T19:22:40Z",
+   "pushed_at": "2026-12-30T21:23:56Z",
    "age_days": 35,
    "language": "C#",
-   "size_kb": 48423,
+   "size_kb": 49251,
    "has_code": true,
-   "commits": 1658,
+   "commits": 1671,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -25,7 +25,7 @@
   {
    "full_name": "zortos293/XSEmu",
    "url": "https://github.com/zortos293/XSEmu",
-   "stars": 1694,
+   "stars": 1693,
    "created_at": "2026-11-23T12:57:17Z",
    "pushed_at": "2026-12-30T10:54:13Z",
    "age_days": 37,
@@ -46,7 +46,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1423,
+   "stars": 1425,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-29T11:24:21Z",
    "age_days": 39,
@@ -162,6 +162,23 @@
    "similarity": 0.049
   },
   {
+   "full_name": "soldsawn/ps5-gta6-rawaim",
+   "url": "https://github.com/soldsawn/ps5-gta6-rawaim",
+   "stars": 29,
+   "created_at": "2026-11-29T01:08:33Z",
+   "pushed_at": "2026-12-30T20:48:07Z",
+   "age_days": 31,
+   "language": "C",
+   "size_kb": 2840,
+   "has_code": true,
+   "commits": 29,
+   "first_seen": "2026-12-30T21:28:45Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.037
+  },
+  {
    "full_name": "sunsetcomp/LarpX",
    "url": "https://github.com/sunsetcomp/LarpX",
    "stars": 29,
@@ -233,7 +250,7 @@
    "stars": 18,
    "created_at": "2026-12-01T19:47:38Z",
    "pushed_at": "2026-12-29T14:52:39Z",
-   "age_days": 28,
+   "age_days": 29,
    "language": "Rust",
    "size_kb": 11160,
    "has_code": true,
@@ -271,7 +288,7 @@
    "stars": 12,
    "created_at": "2026-11-25T20:53:08Z",
    "pushed_at": "2026-12-25T21:31:12Z",
-   "age_days": 34,
+   "age_days": 35,
    "language": "C++",
    "size_kb": 800,
    "has_code": true,
@@ -304,39 +321,12 @@
    "similarity": 0.065
   },
   {
-   "full_name": "cipriansimion2584-cmyk/gta6-ro",
-   "url": "https://github.com/cipriansimion2584-cmyk/gta6-ro",
-   "stars": 11,
-   "created_at": "2026-12-15T20:28:23Z",
-   "pushed_at": "2026-12-30T19:22:43Z",
-   "age_days": 14,
-   "language": null,
-   "size_kb": 4,
-   "has_code": false,
-   "commits": 1,
-   "first_seen": "2026-12-30T19:25:48Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "setup"
-    },
-    {
-     "code": "external"
-    }
-   ],
-   "similarity": 0.029
-  },
-  {
    "full_name": "y4m3n09/SangriaVI",
    "url": "https://github.com/y4m3n09/SangriaVI",
    "stars": 11,
    "created_at": "2026-12-22T19:58:24Z",
    "pushed_at": "2026-12-30T00:23:29Z",
-   "age_days": 7,
+   "age_days": 8,
    "language": "Rust",
    "size_kb": 5317,
    "has_code": true,
@@ -373,6 +363,33 @@
    "similarity": 0.067
   },
   {
+   "full_name": "xuzxultue/Surfnida",
+   "url": "https://github.com/xuzxultue/Surfnida",
+   "stars": 9,
+   "created_at": "2026-12-25T22:41:32Z",
+   "pushed_at": "2026-12-30T21:00:17Z",
+   "age_days": 4,
+   "language": null,
+   "size_kb": 29711,
+   "has_code": false,
+   "commits": 11,
+   "first_seen": "2026-12-30T21:28:45Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "setup"
+    },
+    {
+     "code": "external"
+    }
+   ],
+   "similarity": 0.046
+  },
+  {
    "full_name": "darkxex/SwanStationUWP",
    "url": "https://github.com/darkxex/SwanStationUWP",
    "stars": 9,
@@ -392,23 +409,6 @@
     }
    ],
    "similarity": 0.05
-  },
-  {
-   "full_name": "XyraL/XS-GTA6-PS5",
-   "url": "https://github.com/XyraL/XS-GTA6-PS5",
-   "stars": 8,
-   "created_at": "2026-12-26T22:58:07Z",
-   "pushed_at": "2026-12-30T19:00:54Z",
-   "age_days": 3,
-   "language": "C++",
-   "size_kb": 10694,
-   "has_code": true,
-   "commits": 11,
-   "first_seen": "2026-12-30T19:25:48Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.08
   },
   {
    "full_name": "ihateturtles41sigma/larp-rdna1",
@@ -453,27 +453,6 @@
    "similarity": 0.081
   },
   {
-   "full_name": "qub3d2/gta6-radio-wheel",
-   "url": "https://github.com/qub3d2/gta6-radio-wheel",
-   "stars": 6,
-   "created_at": "2026-12-16T06:23:18Z",
-   "pushed_at": "2026-12-30T19:17:13Z",
-   "age_days": 14,
-   "language": "C++",
-   "size_kb": 10490,
-   "has_code": true,
-   "commits": 135,
-   "first_seen": "2026-12-30T19:25:48Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.043
-  },
-  {
    "full_name": "Wallsy19/scorpion-emu",
    "url": "https://github.com/Wallsy19/scorpion-emu",
    "stars": 6,
@@ -495,25 +474,49 @@
    "similarity": 0.049
   },
   {
-   "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
-   "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
+   "full_name": "ProjectReCity/ProjectReCity",
+   "url": "https://github.com/ProjectReCity/ProjectReCity",
    "stars": 5,
-   "created_at": "2026-11-24T17:37:26Z",
-   "pushed_at": "2026-12-30T19:13:46Z",
-   "age_days": 36,
-   "language": "HTML",
-   "size_kb": 282,
+   "created_at": "2026-12-17T15:14:17Z",
+   "pushed_at": "2026-12-17T15:20:02Z",
+   "age_days": 13,
+   "language": "Rust",
+   "size_kb": 278,
    "has_code": true,
-   "commits": 110,
-   "first_seen": "2026-12-30T19:25:48Z",
+   "commits": 4,
+   "first_seen": "2026-12-30T21:28:45Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
     {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.096
+  },
+  {
+   "full_name": "1ilence/lasvegas-launcher",
+   "url": "https://github.com/1ilence/lasvegas-launcher",
+   "stars": 5,
+   "created_at": "2026-12-09T23:04:02Z",
+   "pushed_at": "2026-12-30T21:25:15Z",
+   "age_days": 20,
+   "language": "PowerShell",
+   "size_kb": 15623,
+   "has_code": true,
+   "commits": 106,
+   "first_seen": "2026-12-30T21:28:45Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
      "code": "hosting"
     }
    ],
-   "similarity": 0.034
+   "similarity": 0.064
   }
  ],
  "forks_flagged": [
