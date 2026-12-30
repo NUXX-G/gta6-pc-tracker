@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-30T02:11:33Z",
+ "generated": "2026-12-30T03:26:44Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 3978,
+   "stars": 3979,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-30T01:39:00Z",
    "age_days": 34,
@@ -30,7 +30,7 @@
    "pushed_at": "2026-12-30T02:02:47Z",
    "age_days": 36,
    "language": "Rust",
-   "size_kb": 42815,
+   "size_kb": 43017,
    "has_code": true,
    "commits": 3935,
    "first_seen": "2026-11-26T19:20:59Z",
@@ -69,12 +69,12 @@
    "url": "https://github.com/crazyriddler/xbased",
    "stars": 663,
    "created_at": "2026-11-03T01:14:21Z",
-   "pushed_at": "2026-12-28T02:09:28Z",
+   "pushed_at": "2026-12-30T02:48:15Z",
    "age_days": 57,
    "language": "C",
-   "size_kb": 17796,
+   "size_kb": 19532,
    "has_code": true,
-   "commits": 208,
+   "commits": 210,
    "first_seen": "2026-12-21T18:18:34Z",
    "flagged": true,
    "inspected": true,
@@ -88,14 +88,14 @@
   {
    "full_name": "LuckyHead11/ViceLauncher",
    "url": "https://github.com/LuckyHead11/ViceLauncher",
-   "stars": 658,
+   "stars": 661,
    "created_at": "2026-11-28T17:12:27Z",
-   "pushed_at": "2026-12-30T01:50:31Z",
+   "pushed_at": "2026-12-30T03:15:37Z",
    "age_days": 31,
    "language": "Rust",
    "size_kb": 50520,
    "has_code": true,
-   "commits": 482,
+   "commits": 505,
    "first_seen": "2026-12-30T02:13:16Z",
    "flagged": true,
    "inspected": true,
@@ -107,7 +107,7 @@
      "code": "password"
     }
    ],
-   "similarity": 0.083
+   "similarity": 0.079
   },
   {
    "full_name": "pixl27/ProjectReCity",
@@ -207,6 +207,23 @@
    "similarity": 0.039
   },
   {
+   "full_name": "ChampionTyrant/gta-6-vodka-pc",
+   "url": "https://github.com/ChampionTyrant/gta-6-vodka-pc",
+   "stars": 28,
+   "created_at": "2026-12-29T13:29:50Z",
+   "pushed_at": "2026-12-30T02:30:40Z",
+   "age_days": 0,
+   "language": "Go",
+   "size_kb": 169,
+   "has_code": true,
+   "commits": 5,
+   "first_seen": "2026-12-30T03:28:01Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.0
+  },
+  {
    "full_name": "portwatch-6/portwatch",
    "url": "https://github.com/portwatch-6/portwatch",
    "stars": 24,
@@ -298,12 +315,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-30T01:30:02Z",
+   "pushed_at": "2026-12-30T03:13:22Z",
    "age_days": 44,
    "language": "Rust",
    "size_kb": 77192,
    "has_code": true,
-   "commits": 3751,
+   "commits": 3752,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -347,6 +364,27 @@
     }
    ],
    "similarity": 0.065
+  },
+  {
+   "full_name": "black-crow-dev/ModStore6",
+   "url": "https://github.com/black-crow-dev/ModStore6",
+   "stars": 9,
+   "created_at": "2026-12-24T02:14:52Z",
+   "pushed_at": "2026-12-30T02:40:11Z",
+   "age_days": 6,
+   "language": "C++",
+   "size_kb": 4208,
+   "has_code": true,
+   "commits": 80,
+   "first_seen": "2026-12-30T03:28:01Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.055
   },
   {
    "full_name": "darkxex/SwanStationUWP",
@@ -416,12 +454,12 @@
    "url": "https://github.com/Wallsy19/scorpion-emu",
    "stars": 6,
    "created_at": "2026-11-29T04:07:29Z",
-   "pushed_at": "2026-12-30T02:04:39Z",
+   "pushed_at": "2026-12-30T02:16:09Z",
    "age_days": 30,
    "language": "Rust",
-   "size_kb": 24951,
+   "size_kb": 25532,
    "has_code": true,
-   "commits": 59,
+   "commits": 60,
    "first_seen": "2026-12-29T13:57:27Z",
    "flagged": true,
    "inspected": true,
@@ -430,7 +468,28 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.048
+   "similarity": 0.049
+  },
+  {
+   "full_name": "JoseArranzSanchez/GTA6_PCPORT_INFO",
+   "url": "https://github.com/JoseArranzSanchez/GTA6_PCPORT_INFO",
+   "stars": 5,
+   "created_at": "2026-11-24T17:37:26Z",
+   "pushed_at": "2026-12-30T03:19:56Z",
+   "age_days": 35,
+   "language": "HTML",
+   "size_kb": 226,
+   "has_code": true,
+   "commits": 108,
+   "first_seen": "2026-12-30T03:28:01Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "hosting"
+    }
+   ],
+   "similarity": 0.034
   },
   {
    "full_name": "ProjectReCity/ProjectReCity",
@@ -452,68 +511,6 @@
     }
    ],
    "similarity": 0.096
-  },
-  {
-   "full_name": "amedevteam/AME",
-   "url": "https://github.com/amedevteam/AME",
-   "stars": 5,
-   "created_at": "2026-11-29T02:25:10Z",
-   "pushed_at": "2026-12-24T09:15:10Z",
-   "age_days": 30,
-   "language": "C++",
-   "size_kb": 64365,
-   "has_code": true,
-   "commits": 21,
-   "first_seen": "2026-12-29T21:32:12Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.057
-  },
-  {
-   "full_name": "1ilence/lasvegas-launcher",
-   "url": "https://github.com/1ilence/lasvegas-launcher",
-   "stars": 5,
-   "created_at": "2026-12-09T23:04:02Z",
-   "pushed_at": "2026-12-30T02:01:59Z",
-   "age_days": 20,
-   "language": "PowerShell",
-   "size_kb": 15677,
-   "has_code": true,
-   "commits": 105,
-   "first_seen": "2026-12-29T21:32:12Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "hosting"
-    }
-   ],
-   "similarity": 0.053
-  },
-  {
-   "full_name": "lucasmulte/FAVELA",
-   "url": "https://github.com/lucasmulte/FAVELA",
-   "stars": 4,
-   "created_at": "2026-12-09T06:36:35Z",
-   "pushed_at": "2026-12-27T22:36:28Z",
-   "age_days": 20,
-   "language": "Rust",
-   "size_kb": 45590,
-   "has_code": true,
-   "commits": 65,
-   "first_seen": "2026-12-30T02:13:16Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.067
   }
  ],
  "forks_flagged": [
