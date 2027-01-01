@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-01T10:20:07Z",
+ "generated": "2027-01-01T11:47:28Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 4067,
+   "stars": 4069,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2027-01-01T06:48:02Z",
-   "age_days": 36,
+   "age_days": 37,
    "language": "C#",
    "size_kb": 49666,
    "has_code": true,
@@ -72,7 +72,7 @@
    "pushed_at": "2027-01-01T09:25:11Z",
    "age_days": 144,
    "language": null,
-   "size_kb": 0,
+   "size_kb": 29,
    "has_code": false,
    "commits": 40,
    "first_seen": "2027-01-01T10:21:26Z",
@@ -92,33 +92,9 @@
    "similarity": 0.066
   },
   {
-   "full_name": "LuckyHead11/ViceLauncher",
-   "url": "https://github.com/LuckyHead11/ViceLauncher",
-   "stars": 730,
-   "created_at": "2026-11-28T17:12:27Z",
-   "pushed_at": "2027-01-01T07:43:42Z",
-   "age_days": 33,
-   "language": "Rust",
-   "size_kb": 53649,
-   "has_code": true,
-   "commits": 521,
-   "first_seen": "2027-01-01T02:15:50Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.076
-  },
-  {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
-   "stars": 679,
+   "stars": 680,
    "created_at": "2026-11-03T01:14:21Z",
    "pushed_at": "2027-01-01T00:07:51Z",
    "age_days": 59,
@@ -158,21 +134,25 @@
    "similarity": 0.057
   },
   {
-   "full_name": "knottyapartme/gta6-pc-port-launcher",
-   "url": "https://github.com/knottyapartme/gta6-pc-port-launcher",
-   "stars": 320,
-   "created_at": "2026-12-30T18:08:48Z",
-   "pushed_at": "2027-01-01T06:51:30Z",
-   "age_days": 1,
-   "language": "Rust",
-   "size_kb": 1783,
+   "full_name": "0x000NULL/vicehook",
+   "url": "https://github.com/0x000NULL/vicehook",
+   "stars": 292,
+   "created_at": "2026-11-30T21:45:36Z",
+   "pushed_at": "2027-01-01T09:31:50Z",
+   "age_days": 31,
+   "language": "C++",
+   "size_kb": 32017,
    "has_code": true,
-   "commits": 4,
-   "first_seen": "2027-01-01T08:30:01Z",
-   "flagged": false,
+   "commits": 1982,
+   "first_seen": "2027-01-01T11:48:43Z",
+   "flagged": true,
    "inspected": true,
-   "reasons": [],
-   "similarity": 0.053
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.047
   },
   {
    "full_name": "Noamb15/gta6-save-to-anything",
@@ -182,7 +162,7 @@
    "pushed_at": "2027-01-01T09:28:03Z",
    "age_days": 33,
    "language": "Rust",
-   "size_kb": 31679,
+   "size_kb": 31686,
    "has_code": true,
    "commits": 105,
    "first_seen": "2027-01-01T10:21:26Z",
@@ -216,6 +196,23 @@
    "similarity": 0.116
   },
   {
+   "full_name": "flashierpeak/VIModLoader",
+   "url": "https://github.com/flashierpeak/VIModLoader",
+   "stars": 192,
+   "created_at": "2026-12-28T12:46:13Z",
+   "pushed_at": "2027-01-01T10:51:30Z",
+   "age_days": 3,
+   "language": "C++",
+   "size_kb": 15117,
+   "has_code": true,
+   "commits": 18,
+   "first_seen": "2027-01-01T11:48:43Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.043
+  },
+  {
    "full_name": "VertexLand/FlamingoLauncher",
    "url": "https://github.com/VertexLand/FlamingoLauncher",
    "stars": 142,
@@ -242,7 +239,7 @@
    "stars": 96,
    "created_at": "2026-11-28T11:23:06Z",
    "pushed_at": "2027-01-01T09:46:45Z",
-   "age_days": 33,
+   "age_days": 34,
    "language": "Rust",
    "size_kb": 15228,
    "has_code": true,
@@ -258,16 +255,37 @@
    "similarity": 0.067
   },
   {
+   "full_name": "AntiDajjal/m0-mod-menu",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu",
+   "stars": 61,
+   "created_at": "2026-12-07T07:56:08Z",
+   "pushed_at": "2027-01-01T11:05:28Z",
+   "age_days": 25,
+   "language": "Rust",
+   "size_kb": 13608,
+   "has_code": true,
+   "commits": 86,
+   "first_seen": "2027-01-01T11:48:43Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.067
+  },
+  {
    "full_name": "KongQiYiJin/gta-6-gta6-vodka-pc-port",
    "url": "https://github.com/KongQiYiJin/gta-6-gta6-vodka-pc-port",
    "stars": 54,
    "created_at": "2026-12-30T12:04:38Z",
-   "pushed_at": "2027-01-01T09:42:53Z",
+   "pushed_at": "2027-01-01T11:37:00Z",
    "age_days": 1,
    "language": null,
-   "size_kb": 206,
+   "size_kb": 211,
    "has_code": false,
-   "commits": 53,
+   "commits": 55,
    "first_seen": "2026-12-31T00:00:28Z",
    "flagged": false,
    "inspected": true,
@@ -297,7 +315,7 @@
    "stars": 29,
    "created_at": "2026-12-10T11:28:32Z",
    "pushed_at": "2026-12-27T22:55:52Z",
-   "age_days": 21,
+   "age_days": 22,
    "language": "CSS",
    "size_kb": 62499,
    "has_code": true,
@@ -311,27 +329,6 @@
     }
    ],
    "similarity": 0.039
-  },
-  {
-   "full_name": "CrumbleCode/aVIary",
-   "url": "https://github.com/CrumbleCode/aVIary",
-   "stars": 25,
-   "created_at": "2026-12-12T10:20:23Z",
-   "pushed_at": "2027-01-01T03:38:52Z",
-   "age_days": 20,
-   "language": "Rust",
-   "size_kb": 7146,
-   "has_code": true,
-   "commits": 120,
-   "first_seen": "2027-01-01T08:30:01Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.04
   },
   {
    "full_name": "nirally/Vitox",
@@ -425,12 +422,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2027-01-01T10:21:00Z",
+   "pushed_at": "2027-01-01T11:36:01Z",
    "age_days": 46,
    "language": "Rust",
-   "size_kb": 77054,
+   "size_kb": 77413,
    "has_code": true,
-   "commits": 3867,
+   "commits": 3869,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -459,12 +456,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 12,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2027-01-01T03:32:51Z",
+   "pushed_at": "2027-01-01T10:53:51Z",
    "age_days": 37,
    "language": "HLSL",
-   "size_kb": 40348,
+   "size_kb": 40548,
    "has_code": true,
-   "commits": 1399,
+   "commits": 1424,
    "first_seen": "2026-12-31T21:37:42Z",
    "flagged": true,
    "inspected": true,
@@ -497,25 +494,25 @@
    "similarity": 0.028
   },
   {
-   "full_name": "darkxex/SwanStationUWP",
-   "url": "https://github.com/darkxex/SwanStationUWP",
+   "full_name": "TheImZguy/IMZMapEditor",
+   "url": "https://github.com/TheImZguy/IMZMapEditor",
    "stars": 9,
-   "created_at": "2026-10-29T01:46:45Z",
-   "pushed_at": "2026-12-23T03:47:14Z",
-   "age_days": 64,
-   "language": "C",
-   "size_kb": 74841,
+   "created_at": "2026-12-10T21:43:52Z",
+   "pushed_at": "2027-01-01T11:46:47Z",
+   "age_days": 21,
+   "language": "C++",
+   "size_kb": 12153,
    "has_code": true,
-   "commits": 389,
-   "first_seen": "2027-01-01T02:15:50Z",
+   "commits": 15,
+   "first_seen": "2027-01-01T11:48:43Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
     {
-     "code": "password"
+     "code": "binaries"
     }
    ],
-   "similarity": 0.05
+   "similarity": 0.037
   }
  ],
  "forks_flagged": [
