@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-31T22:36:43Z",
+ "generated": "2027-01-01T00:45:15Z",
  "candidates": [
   {
    "full_name": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
-   "stars": 4047,
+   "stars": 4053,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-31T20:47:07Z",
+   "pushed_at": "2027-01-01T00:46:19Z",
    "age_days": 36,
    "language": "C#",
    "size_kb": 49746,
    "has_code": true,
-   "commits": 1712,
+   "commits": 1716,
    "first_seen": "2026-11-26T19:20:59Z",
    "flagged": true,
    "inspected": true,
@@ -46,7 +46,7 @@
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-   "stars": 1434,
+   "stars": 1435,
    "created_at": "2026-11-21T17:08:48Z",
    "pushed_at": "2026-12-31T16:03:15Z",
    "age_days": 40,
@@ -65,33 +65,16 @@
    "similarity": 0.055
   },
   {
-   "full_name": "JadeTraderSlash/GTA-VI-PC-PORT",
-   "url": "https://github.com/JadeTraderSlash/GTA-VI-PC-PORT",
-   "stars": 1424,
-   "created_at": "2026-06-10T18:32:10Z",
-   "pushed_at": "2026-12-31T20:07:30Z",
-   "age_days": 204,
-   "language": "HTML",
-   "size_kb": 38,
-   "has_code": true,
-   "commits": 6,
-   "first_seen": "2026-12-31T21:37:42Z",
-   "flagged": false,
-   "inspected": true,
-   "reasons": [],
-   "similarity": 0.047
-  },
-  {
    "full_name": "crazyriddler/xbased",
    "url": "https://github.com/crazyriddler/xbased",
    "stars": 677,
    "created_at": "2026-11-03T01:14:21Z",
-   "pushed_at": "2026-12-31T18:09:06Z",
+   "pushed_at": "2027-01-01T00:07:51Z",
    "age_days": 58,
    "language": "C",
-   "size_kb": 20292,
+   "size_kb": 20880,
    "has_code": true,
-   "commits": 213,
+   "commits": 214,
    "first_seen": "2026-12-21T18:18:34Z",
    "flagged": true,
    "inspected": true,
@@ -126,14 +109,14 @@
   {
    "full_name": "0x000NULL/vicehook",
    "url": "https://github.com/0x000NULL/vicehook",
-   "stars": 285,
+   "stars": 286,
    "created_at": "2026-11-30T21:45:36Z",
-   "pushed_at": "2026-12-31T22:33:14Z",
+   "pushed_at": "2027-01-01T00:24:56Z",
    "age_days": 31,
    "language": "C++",
-   "size_kb": 32711,
+   "size_kb": 31708,
    "has_code": true,
-   "commits": 1961,
+   "commits": 1973,
    "first_seen": "2026-12-31T15:43:29Z",
    "flagged": true,
    "inspected": true,
@@ -145,21 +128,28 @@
    "similarity": 0.047
   },
   {
-   "full_name": "Clementine5555/GTA-6-PC",
-   "url": "https://github.com/Clementine5555/GTA-6-PC",
-   "stars": 225,
-   "created_at": "2026-12-31T21:49:07Z",
-   "pushed_at": "2026-12-31T21:55:04Z",
-   "age_days": 0,
-   "language": null,
-   "size_kb": 0,
-   "has_code": false,
-   "commits": 1,
-   "first_seen": "2026-12-31T22:37:55Z",
-   "flagged": false,
+   "full_name": "Noamb15/gta6-save-to-anything",
+   "url": "https://github.com/Noamb15/gta6-save-to-anything",
+   "stars": 260,
+   "created_at": "2026-11-28T16:22:05Z",
+   "pushed_at": "2026-12-31T23:47:44Z",
+   "age_days": 33,
+   "language": "Rust",
+   "size_kb": 31679,
+   "has_code": true,
+   "commits": 104,
+   "first_seen": "2027-01-01T00:46:35Z",
+   "flagged": true,
    "inspected": true,
-   "reasons": [],
-   "similarity": 0.056
+   "reasons": [
+    {
+     "code": "binaries"
+    },
+    {
+     "code": "password"
+    }
+   ],
+   "similarity": 0.049
   },
   {
    "full_name": "ranveersoni98/Xenora",
@@ -177,6 +167,23 @@
    "inspected": true,
    "reasons": [],
    "similarity": 0.116
+  },
+  {
+   "full_name": "ChampionTyrant/gta-6-vodka-pc",
+   "url": "https://github.com/ChampionTyrant/gta-6-vodka-pc",
+   "stars": 142,
+   "created_at": "2026-12-29T13:29:50Z",
+   "pushed_at": "2026-12-31T23:15:17Z",
+   "age_days": 2,
+   "language": "Go",
+   "size_kb": 175,
+   "has_code": true,
+   "commits": 11,
+   "first_seen": "2027-01-01T00:46:35Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.0
   },
   {
    "full_name": "VertexLand/FlamingoLauncher",
@@ -221,16 +228,33 @@
    "similarity": 0.067
   },
   {
+   "full_name": "heeeet111/gta2-seuko-vice-edition",
+   "url": "https://github.com/heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "created_at": "2026-09-21T21:27:16Z",
+   "pushed_at": "2026-12-31T22:34:12Z",
+   "age_days": 101,
+   "language": "HTML",
+   "size_kb": 1676,
+   "has_code": true,
+   "commits": 401,
+   "first_seen": "2027-01-01T00:46:35Z",
+   "flagged": false,
+   "inspected": true,
+   "reasons": [],
+   "similarity": 0.039
+  },
+  {
    "full_name": "KongQiYiJin/gta-6-gta6-vodka-pc-port",
    "url": "https://github.com/KongQiYiJin/gta-6-gta6-vodka-pc-port",
    "stars": 54,
    "created_at": "2026-12-30T12:04:38Z",
-   "pushed_at": "2026-12-31T22:29:01Z",
+   "pushed_at": "2027-01-01T00:40:28Z",
    "age_days": 1,
    "language": null,
-   "size_kb": 185,
+   "size_kb": 187,
    "has_code": false,
-   "commits": 43,
+   "commits": 45,
    "first_seen": "2026-12-31T00:00:28Z",
    "flagged": false,
    "inspected": true,
@@ -276,17 +300,17 @@
    "similarity": 0.039
   },
   {
-   "full_name": "CrumbleCode/aVIary",
-   "url": "https://github.com/CrumbleCode/aVIary",
-   "stars": 25,
-   "created_at": "2026-12-12T10:20:23Z",
-   "pushed_at": "2026-12-31T17:10:00Z",
-   "age_days": 19,
-   "language": "Rust",
-   "size_kb": 7086,
+   "full_name": "DracoZs/ViceX",
+   "url": "https://github.com/DracoZs/ViceX",
+   "stars": 24,
+   "created_at": "2026-12-08T16:42:09Z",
+   "pushed_at": "2026-12-31T22:45:26Z",
+   "age_days": 23,
+   "language": "C++",
+   "size_kb": 14599,
    "has_code": true,
-   "commits": 119,
-   "first_seen": "2026-12-31T18:52:40Z",
+   "commits": 27,
+   "first_seen": "2027-01-01T00:46:35Z",
    "flagged": true,
    "inspected": true,
    "reasons": [
@@ -294,7 +318,7 @@
      "code": "binaries"
     }
    ],
-   "similarity": 0.04
+   "similarity": 0.047
   },
   {
    "full_name": "nirally/Vitox",
@@ -321,6 +345,27 @@
    "similarity": 0.032
   },
   {
+   "full_name": "jazzbuzz/astraxo-modkit",
+   "url": "https://github.com/jazzbuzz/astraxo-modkit",
+   "stars": 21,
+   "created_at": "2026-12-26T10:10:41Z",
+   "pushed_at": "2026-12-31T22:46:29Z",
+   "age_days": 5,
+   "language": "Python",
+   "size_kb": 29224,
+   "has_code": true,
+   "commits": 74,
+   "first_seen": "2027-01-01T00:46:35Z",
+   "flagged": true,
+   "inspected": true,
+   "reasons": [
+    {
+     "code": "binaries"
+    }
+   ],
+   "similarity": 0.068
+  },
+  {
    "full_name": "Dathinel/victory-4gb",
    "url": "https://github.com/Dathinel/victory-4gb",
    "stars": 19,
@@ -340,30 +385,6 @@
     }
    ],
    "similarity": 0.027
-  },
-  {
-   "full_name": "MenfaMAN/auxvi",
-   "url": "https://github.com/MenfaMAN/auxvi",
-   "stars": 18,
-   "created_at": "2026-12-22T01:09:23Z",
-   "pushed_at": "2026-12-31T16:48:52Z",
-   "age_days": 9,
-   "language": "Rust",
-   "size_kb": 55366,
-   "has_code": true,
-   "commits": 40,
-   "first_seen": "2026-12-31T18:52:40Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    },
-    {
-     "code": "password"
-    }
-   ],
-   "similarity": 0.041
   },
   {
    "full_name": "lennix1337/butucas-build",
@@ -391,12 +412,12 @@
    "url": "https://github.com/Yeetbot159/Yeetshot",
    "stars": 16,
    "created_at": "2026-11-15T12:24:09Z",
-   "pushed_at": "2026-12-31T22:31:06Z",
+   "pushed_at": "2027-01-01T00:30:16Z",
    "age_days": 46,
    "language": "Rust",
-   "size_kb": 75862,
+   "size_kb": 76392,
    "has_code": true,
-   "commits": 3857,
+   "commits": 3860,
    "first_seen": "2026-12-13T17:26:20Z",
    "flagged": false,
    "inspected": true,
@@ -408,10 +429,10 @@
    "url": "https://github.com/BattleOnTheRock/VINCO",
    "stars": 13,
    "created_at": "2026-12-14T00:16:39Z",
-   "pushed_at": "2026-12-31T22:19:39Z",
-   "age_days": 17,
+   "pushed_at": "2026-12-31T23:47:00Z",
+   "age_days": 18,
    "language": "Lua",
-   "size_kb": 682449,
+   "size_kb": 681090,
    "has_code": true,
    "commits": 38,
    "first_seen": "2026-12-31T21:37:42Z",
@@ -423,27 +444,6 @@
     }
    ],
    "similarity": 0.049
-  },
-  {
-   "full_name": "black-crow-dev/ModStore6",
-   "url": "https://github.com/black-crow-dev/ModStore6",
-   "stars": 12,
-   "created_at": "2026-12-24T02:14:52Z",
-   "pushed_at": "2026-12-31T22:00:01Z",
-   "age_days": 7,
-   "language": "C++",
-   "size_kb": 4304,
-   "has_code": true,
-   "commits": 86,
-   "first_seen": "2026-12-31T22:37:55Z",
-   "flagged": true,
-   "inspected": true,
-   "reasons": [
-    {
-     "code": "binaries"
-    }
-   ],
-   "similarity": 0.055
   },
   {
    "full_name": "psyrax/child-of-eden-recomp",
@@ -467,12 +467,12 @@
    "url": "https://github.com/NitricAcidDev/Omega-VI",
    "stars": 12,
    "created_at": "2026-11-24T16:48:14Z",
-   "pushed_at": "2026-12-31T20:00:44Z",
+   "pushed_at": "2027-01-01T00:44:26Z",
    "age_days": 37,
    "language": "HLSL",
    "size_kb": 40011,
    "has_code": true,
-   "commits": 1375,
+   "commits": 1396,
    "first_seen": "2026-12-31T21:37:42Z",
    "flagged": true,
    "inspected": true,
